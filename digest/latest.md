@@ -1,11 +1,9 @@
 # OPMLWatch Digest
 
-Generated at: 2026-11-28 14:37:23 UTC
+Generated at: 2026-11-28 21:55:16 UTC
 
-- [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/) (`simonwillison.net`)
-- [OpenAI Countersues Apple for Stealing Trade Secrets](https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1) (`daringfireball.net`)
-- [Could we use the CoreApplication Properties to manage the lifetime of an object that refuses to be marshaled?](https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901/) (`devblogs.microsoft.com/oldnewthing`)
-- [This Week in Package Management: 28 November 2026](https://nesbitt.io/2026/11/28/this-week-in-package-management.html) (`nesbitt.io`)
-- [Pluralistic: Stop hitting yourself (28 Nov 2026)](https://pluralistic.net/2026/11/28/power-player/) (`pluralistic.net`)
-- [What a booter PC game is](https://dfarq.homeip.net/what-a-booter-pc-game-is/?utm_source=rss&utm_medium=rss&utm_campaign=what-a-booter-pc-game-is) (`dfarq.homeip.net`)
-- [How to easily measure temperature with a Raspberry Pi](https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/) (`berthub.eu`)
+- [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) (`simonwillison.net`)
+- [Cryptography in the Age of AI](https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/) (`johndcook.com`)
+- [Theatre Review: Angels in America Part Two - Perestroika ★★★★★](https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/) (`shkspr.mobi`)
+- [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026) (`construction-physics.com`)
+- [Use the built-in GELU, don't roll your own!](https://www.gilesthomas.com/2026/08/built-in-gelu) (`gilesthomas.com`)
