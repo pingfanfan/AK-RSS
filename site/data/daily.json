@@ -1,79 +1,151 @@
 {
-  "generated_at": "2026-11-27T23:46:51Z",
+  "generated_at": "2026-11-28T14:37:38Z",
   "days": [
     {
-      "date": "2026-11-27",
-      "total": 13,
+      "date": "2026-11-28",
+      "total": 4,
       "feeds": [
+        "berthub.eu (1)",
+        "dfarq.homeip.net (1)",
+        "nesbitt.io (1)",
+        "pluralistic.net (1)"
+      ],
+      "highlights": [
+        "pluralistic.net · Pluralistic: Stop hitting yourself (28 Nov 2026)",
+        "berthub.eu · How to easily measure temperature with a Raspberry Pi",
+        "dfarq.homeip.net · What a booter PC game is",
+        "nesbitt.io · This Week in Package Management: 28 November 2026"
+      ],
+      "key_points": [
+        "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+        "How to easily measure temperature with a Raspberry Pi",
+        "What a booter PC game is",
+        "This Week in Package Management: 28 November 2026"
+      ],
+      "key_points_zh": [
+        "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+        "How to easily measure temperature with a Raspberry Pi",
+        "What a booter PC game is",
+        "This Week in Package Management: 28 November 2026"
+      ],
+      "key_points_en": [
+        "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+        "How to easily measure temperature with a Raspberry Pi",
+        "What a booter PC game is",
+        "This Week in Package Management: 28 November 2026"
+      ],
+      "tweet_drafts": [
+        "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+        "How to easily measure temperature with a Raspberry Pi",
+        "What a booter PC game is"
+      ],
+      "sources": [
+        {
+          "feed_title": "pluralistic.net",
+          "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+          "link": "https://pluralistic.net/2026/11/28/power-player/"
+        },
+        {
+          "feed_title": "berthub.eu",
+          "title": "How to easily measure temperature with a Raspberry Pi",
+          "link": "https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/"
+        },
+        {
+          "feed_title": "dfarq.homeip.net",
+          "title": "What a booter PC game is",
+          "link": "https://dfarq.homeip.net/what-a-booter-pc-game-is/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=what-a-booter-pc-game-is"
+        }
+      ],
+      "summary_zh": "2026-11-28 技术日报：Pluralistic: Stop hitting yourself (28 Nov 2026)；How to easily measure temperature with a Raspberry Pi；What a booter PC game is。",
+      "summary_en": "Daily brief (2026-11-28): Pluralistic: Stop hitting yourself (28 Nov 2026); How to easily measure temperature with a Raspberry Pi; What a booter PC game is.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-11-28 日报】Pluralistic: Stop hitting yourself (28 Nov 2026)；How to easily measure temperature with a Raspberry Pi；What a booter PC game is。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-11-28): Pluralistic: Stop hitting yourself (28 Nov 2026); How to easily measure temperature with a Raspberry Pi; What a booter PC game is. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-11-28）\n- Pluralistic: Stop hitting yourself (28 Nov 2026)\n- How to easily measure temperature with a Raspberry Pi\n- What a booter PC game is\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://pluralistic.net/2026/11/28/power-player/\n- https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/\n- https://dfarq.homeip.net/what-a-booter-pc-game-is/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=what-a-booter-pc-game-is\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-11-28)\n- Pluralistic: Stop hitting yourself (28 Nov 2026)\n- How to easily measure temperature with a Raspberry Pi\n- What a booter PC game is\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://pluralistic.net/2026/11/28/power-player/\n- https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/\n- https://dfarq.homeip.net/what-a-booter-pc-game-is/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=what-a-booter-pc-game-is\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Pluralistic: Stop hitting yourself (28 Nov 2026)；How to easily measure temperature with a Raspberry Pi；What a booter PC game is。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Pluralistic: Stop hitting yourself (28 Nov 2026); How to easily measure temperature with a Raspberry Pi; What a booter PC game is.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "total": 16,
+      "feeds": [
+        "daringfireball.net (2)",
         "aresluna.org (1)",
         "berthub.eu (1)",
         "construction-physics.com (1)",
-        "daringfireball.net (1)",
-        "dwarkesh.com (1)",
-        "jeffgeerling.com (1)"
+        "devblogs.microsoft.com/oldnewthing (1)",
+        "dwarkesh.com (1)"
       ],
       "highlights": [
+        "simonwillison.net · datasette-charts 0.4a0",
+        "daringfireball.net · OpenAI Countersues Apple for Stealing Trade Secrets",
         "daringfireball.net · Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
         "aresluna.org · UI style guides",
         "minimaxir.com · Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
-        "dwarkesh.com · AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
-        "miguelgrinberg.com · Protect Your Web Forms Against Spam Bots",
-        "construction-physics.com · The Invention Algorithm"
+        "dwarkesh.com · AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil"
       ],
       "key_points": [
+        "datasette-charts 0.4a0",
+        "OpenAI Countersues Apple for Stealing Trade Secrets",
         "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
-        "UI style guides",
-        "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
-        "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil"
+        "UI style guides"
       ],
       "key_points_zh": [
+        "datasette-charts 0.4a0",
+        "OpenAI Countersues Apple for Stealing Trade Secrets",
         "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
-        "UI style guides",
-        "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
-        "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil"
+        "UI style guides"
       ],
       "key_points_en": [
+        "datasette-charts 0.4a0",
+        "OpenAI Countersues Apple for Stealing Trade Secrets",
         "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
-        "UI style guides",
-        "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
-        "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil"
+        "UI style guides"
       ],
       "tweet_drafts": [
-        "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
-        "UI style guides",
-        "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized"
+        "datasette-charts 0.4a0",
+        "OpenAI Countersues Apple for Stealing Trade Secrets",
+        "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed"
       ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "datasette-charts 0.4a0",
+          "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+        },
+        {
+          "feed_title": "daringfireball.net",
+          "title": "OpenAI Countersues Apple for Stealing Trade Secrets",
+          "link": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1"
+        },
         {
           "feed_title": "daringfireball.net",
           "title": "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
           "link": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q\u0026leadSource=article-gifting"
-        },
-        {
-          "feed_title": "aresluna.org",
-          "title": "UI style guides",
-          "link": "https://aresluna.org/ui-style-guides"
-        },
-        {
-          "feed_title": "minimaxir.com",
-          "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
-          "link": "https://minimaxir.com/2026/11/opus-fable/"
         }
       ],
-      "summary_zh": "2026-11-27 技术日报：Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed；UI style guides；Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overo",
-      "summary_en": "Daily brief (2026-11-27): Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed; UI style guides; Opus 5.5 and Fable 5.2 made my overoptimized Rust code eve",
+      "summary_zh": "2026-11-27 技术日报：datasette-charts 0.4a0；OpenAI Countersues Apple for Stealing Trade Secrets；Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed。",
+      "summary_en": "Daily brief (2026-11-27): datasette-charts 0.4a0; OpenAI Countersues Apple for Stealing Trade Secrets; Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
       "social_posts": {
         "x": {
-          "zh": "【2026-11-27 日报】Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed；UI style guides；Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overop",
-          "en": "AK-RSS Daily (2026-11-27): Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed; UI style guides; Opus 5.5 and Fable 5.2 made my overoptimized Rust code ev"
+          "zh": "【2026-11-27 日报】datasette-charts 0.4a0；OpenAI Countersues Apple for Stealing Trade Secrets；Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed。我把可执行建议整理好了，",
+          "en": "AK-RSS Daily (2026-11-27): datasette-charts 0.4a0; OpenAI Countersues Apple for Stealing Trade Secrets; Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspee"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-11-27）\n- Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed\n- UI style guides\n- Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q\u0026leadSource=article-gifting\n- https://aresluna.org/ui-style-guides\n- https://minimaxir.com/2026/11/opus-fable/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-27)\n- Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed\n- UI style guides\n- Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q\u0026leadSource=article-gifting\n- https://aresluna.org/ui-style-guides\n- https://minimaxir.com/2026/11/opus-fable/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-11-27）\n- datasette-charts 0.4a0\n- OpenAI Countersues Apple for Stealing Trade Secrets\n- Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Nov/27/datasette-charts/\n- https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1\n- https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q\u0026leadSource=article-gifting\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-11-27)\n- datasette-charts 0.4a0\n- OpenAI Countersues Apple for Stealing Trade Secrets\n- Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Nov/27/datasette-charts/\n- https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1\n- https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q\u0026leadSource=article-gifting\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed；UI style guides；Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed; UI style guides; Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized.\nI turned them into an"
+          "zh": "今天最值得看的 3 个点：datasette-charts 0.4a0；OpenAI Countersues Apple for Stealing Trade Secrets；Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: datasette-charts 0.4a0; OpenAI Countersues Apple for Stealing Trade Secrets; Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed.\nI turned them into an action-ready daily b"
         }
       }
     },
@@ -2202,82 +2274,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：College will only cost $20 a month；dbreunig/nesformer；The Only Good Easter Eggs Are Whole-Assed Easter Eggs。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: College will only cost $20 a month; dbreunig/nesformer; The Only Good Easter Eggs Are Whole-Assed Easter Eggs.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-10-29",
-      "total": 15,
-      "feeds": [
-        "daringfireball.net (3)",
-        "simonwillison.net (2)",
-        "blog.jim-nielsen.com (1)",
-        "construction-physics.com (1)",
-        "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)"
-      ],
-      "highlights": [
-        "simonwillison.net · API credits benefit for eligible ChatGPT subscriptions",
-        "daringfireball.net · Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan",
-        "blog.jim-nielsen.com · Celebrating SIM Cards",
-        "simonwillison.net · Building a multiplayer game world with autonomous Fable-class models",
-        "dwarkesh.com · What I learned about power from LBJ and Robert Moses",
-        "construction-physics.com · A New Kind of Chemistry"
-      ],
-      "key_points": [
-        "API credits benefit for eligible ChatGPT subscriptions",
-        "Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan",
-        "Celebrating SIM Cards",
-        "Building a multiplayer game world with autonomous Fable-class models"
-      ],
-      "key_points_zh": [
-        "API credits benefit for eligible ChatGPT subscriptions",
-        "Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan",
-        "Celebrating SIM Cards",
-        "Building a multiplayer game world with autonomous Fable-class models"
-      ],
-      "key_points_en": [
-        "API credits benefit for eligible ChatGPT subscriptions",
-        "Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan",
-        "Celebrating SIM Cards",
-        "Building a multiplayer game world with autonomous Fable-class models"
-      ],
-      "tweet_drafts": [
-        "API credits benefit for eligible ChatGPT subscriptions",
-        "Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan",
-        "Celebrating SIM Cards"
-      ],
-      "sources": [
-        {
-          "feed_title": "simonwillison.net",
-          "title": "API credits benefit for eligible ChatGPT subscriptions",
-          "link": "https://simonwillison.net/2026/Oct/29/api-credits/"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan",
-          "link": "https://developer.apple.com/news/?id=w9mxlhek"
-        },
-        {
-          "feed_title": "blog.jim-nielsen.com",
-          "title": "Celebrating SIM Cards",
-          "link": "https://blog.jim-nielsen.com/2026/celebrating-sim-cards/"
-        }
-      ],
-      "summary_zh": "2026-10-29 技术日报：API credits benefit for eligible ChatGPT subscriptions；Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan；Celebrating SIM Cards。",
-      "summary_en": "Daily brief (2026-10-29): API credits benefit for eligible ChatGPT subscriptions; Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan; Celebrating SIM Cards.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-10-29 日报】API credits benefit for eligible ChatGPT subscriptions；Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan；Celebrating SIM Cards。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-10-29): API credits benefit for eligible ChatGPT subscriptions; Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan; Celebrating SIM Cards. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPubl"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-10-29）\n- API credits benefit for eligible ChatGPT subscriptions\n- Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan\n- Celebrating SIM Cards\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Oct/29/api-credits/\n- https://developer.apple.com/news/?id=w9mxlhek\n- https://blog.jim-nielsen.com/2026/celebrating-sim-cards/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-10-29)\n- API credits benefit for eligible ChatGPT subscriptions\n- Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan\n- Celebrating SIM Cards\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Oct/29/api-credits/\n- https://developer.apple.com/news/?id=w9mxlhek\n- https://blog.jim-nielsen.com/2026/celebrating-sim-cards/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：API credits benefit for eligible ChatGPT subscriptions；Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan；Celebrating SIM Cards。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: API credits benefit for eligible ChatGPT subscriptions; Apple Drops App Store Commission by a Whopping 4 Percent in Taiwan; Celebrating SIM Cards.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }

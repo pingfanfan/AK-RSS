@@ -1,11 +1,11 @@
 # OPMLWatch Digest
 
-Generated at: 2026-11-27 23:46:39 UTC
+Generated at: 2026-11-28 14:37:23 UTC
 
-- [Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting) (`daringfireball.net`)
-- [The Invention Algorithm](https://www.construction-physics.com/p/the-invention-algorithm) (`construction-physics.com`)
-- [Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized](https://minimaxir.com/2026/11/opus-fable/) (`minimaxir.com`)
-- [AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil) (`dwarkesh.com`)
-- [The agent tax has arrived: Google Workspace's MCP pricing](https://martinalderson.com/posts/the-agent-tax-has-arrived/?utm_source=rss&utm_medium=rss&utm_campaign=feed) (`martinalderson.com`)
-- [UI style guides](https://aresluna.org/ui-style-guides) (`aresluna.org`)
-- [Protect Your Web Forms Against Spam Bots](https://blog.miguelgrinberg.com/post/protect-your-web-forms-against-spam-bots) (`miguelgrinberg.com`)
+- [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/) (`simonwillison.net`)
+- [OpenAI Countersues Apple for Stealing Trade Secrets](https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1) (`daringfireball.net`)
+- [Could we use the CoreApplication Properties to manage the lifetime of an object that refuses to be marshaled?](https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901/) (`devblogs.microsoft.com/oldnewthing`)
+- [This Week in Package Management: 28 November 2026](https://nesbitt.io/2026/11/28/this-week-in-package-management.html) (`nesbitt.io`)
+- [Pluralistic: Stop hitting yourself (28 Nov 2026)](https://pluralistic.net/2026/11/28/power-player/) (`pluralistic.net`)
+- [What a booter PC game is](https://dfarq.homeip.net/what-a-booter-pc-game-is/?utm_source=rss&utm_medium=rss&utm_campaign=what-a-booter-pc-game-is) (`dfarq.homeip.net`)
+- [How to easily measure temperature with a Raspberry Pi](https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/) (`berthub.eu`)
