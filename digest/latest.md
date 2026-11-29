@@ -1,8 +1,9 @@
 # OPMLWatch Digest
 
-Generated at: 2026-11-29 14:38:02 UTC
+Generated at: 2026-11-29 21:57:26 UTC
 
-- [How did pinwheel calculators work?](https://blog.coredump.cx/p/how-did-pinwheel-calculators-work) (`lcamtuf.substack.com`)
-- [BREAKING: Employees at OpenAI and Anthropic are panicking](https://garymarcus.substack.com/p/breaking-employees-at-openai-and) (`garymarcus.substack.com`)
-- [Dario Amodei](https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html) (`geohot.github.io`)
-- [Piracy on the Amiga: a memoir](https://dfarq.homeip.net/piracy-on-the-amiga-a-memoir/?utm_source=rss&utm_medium=rss&utm_campaign=piracy-on-the-amiga-a-memoir) (`dfarq.homeip.net`)
+- [Ladybird Is Now in Alpha](https://ladybird.org/posts/alpha/) (`daringfireball.net`)
+- [Bob’s Company](https://lucumr.pocoo.org/2026/11/28/bob/) (`lucumr.pocoo.org`)
+- [Block designs as matrices](https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/) (`johndcook.com`)
+- [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) (`shkspr.mobi`)
+- [Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser](https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html) (`jayd.ml`)
