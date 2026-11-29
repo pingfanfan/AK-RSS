@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:42:37Z",
+  "generated_at": "2026-11-29T14:38:07Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -47,46 +47,91 @@
       }
     },
     {
+      "date": "2026-11-29",
+      "total": 1,
+      "feeds": [
+        "dfarq.homeip.net (1)"
+      ],
+      "highlights": [
+        "dfarq.homeip.net · Piracy on the Amiga: a memoir"
+      ],
+      "key_points": [
+        "Piracy on the Amiga: a memoir"
+      ],
+      "key_points_zh": [
+        "Piracy on the Amiga: a memoir"
+      ],
+      "key_points_en": [
+        "Piracy on the Amiga: a memoir"
+      ],
+      "tweet_drafts": [
+        "Piracy on the Amiga: a memoir"
+      ],
+      "sources": [
+        {
+          "feed_title": "dfarq.homeip.net",
+          "title": "Piracy on the Amiga: a memoir",
+          "link": "https://dfarq.homeip.net/piracy-on-the-amiga-a-memoir/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=piracy-on-the-amiga-a-memoir"
+        }
+      ],
+      "summary_zh": "2026-11-29 技术日报：Piracy on the Amiga: a memoir。",
+      "summary_en": "Daily brief (2026-11-29): Piracy on the Amiga: a memoir.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-11-29 日报】Piracy on the Amiga: a memoir。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-11-29): Piracy on the Amiga: a memoir. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-11-29）\n- Piracy on the Amiga: a memoir\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://dfarq.homeip.net/piracy-on-the-amiga-a-memoir/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=piracy-on-the-amiga-a-memoir\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-11-29)\n- Piracy on the Amiga: a memoir\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://dfarq.homeip.net/piracy-on-the-amiga-a-memoir/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=piracy-on-the-amiga-a-memoir\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Piracy on the Amiga: a memoir。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Piracy on the Amiga: a memoir.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
       "date": "2026-11-28",
-      "total": 9,
+      "total": 10,
       "feeds": [
         "johndcook.com (2)",
         "berthub.eu (1)",
         "construction-physics.com (1)",
         "dfarq.homeip.net (1)",
-        "nesbitt.io (1)",
-        "pluralistic.net (1)"
+        "geohot.github.io (1)",
+        "nesbitt.io (1)"
       ],
       "highlights": [
         "johndcook.com · An elementary refutation of ETH",
+        "geohot.github.io · Dario Amodei",
         "johndcook.com · Cryptography in the Age of AI",
         "construction-physics.com · Reading List 11/28/2026",
         "simonwillison.net · Code-driven AI illustrations are more useful than images from dedicated image models",
-        "pluralistic.net · Pluralistic: Stop hitting yourself (28 Nov 2026)",
-        "berthub.eu · How to easily measure temperature with a Raspberry Pi"
+        "pluralistic.net · Pluralistic: Stop hitting yourself (28 Nov 2026)"
       ],
       "key_points": [
         "An elementary refutation of ETH",
+        "Dario Amodei",
         "Cryptography in the Age of AI",
-        "Reading List 11/28/2026",
-        "Code-driven AI illustrations are more useful than images from dedicated image models"
+        "Reading List 11/28/2026"
       ],
       "key_points_zh": [
         "An elementary refutation of ETH",
+        "Dario Amodei",
         "Cryptography in the Age of AI",
-        "Reading List 11/28/2026",
-        "Code-driven AI illustrations are more useful than images from dedicated image models"
+        "Reading List 11/28/2026"
       ],
       "key_points_en": [
         "An elementary refutation of ETH",
+        "Dario Amodei",
         "Cryptography in the Age of AI",
-        "Reading List 11/28/2026",
-        "Code-driven AI illustrations are more useful than images from dedicated image models"
+        "Reading List 11/28/2026"
       ],
       "tweet_drafts": [
         "An elementary refutation of ETH",
-        "Cryptography in the Age of AI",
-        "Reading List 11/28/2026"
+        "Dario Amodei",
+        "Cryptography in the Age of AI"
       ],
       "sources": [
         {
@@ -95,30 +140,30 @@
           "link": "https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/"
         },
         {
+          "feed_title": "geohot.github.io",
+          "title": "Dario Amodei",
+          "link": "https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html"
+        },
+        {
           "feed_title": "johndcook.com",
           "title": "Cryptography in the Age of AI",
           "link": "https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/"
-        },
-        {
-          "feed_title": "construction-physics.com",
-          "title": "Reading List 11/28/2026",
-          "link": "https://www.construction-physics.com/p/reading-list-11282026"
         }
       ],
-      "summary_zh": "2026-11-28 技术日报：An elementary refutation of ETH；Cryptography in the Age of AI；Reading List 11/28/2026。",
-      "summary_en": "Daily brief (2026-11-28): An elementary refutation of ETH; Cryptography in the Age of AI; Reading List 11/28/2026.",
+      "summary_zh": "2026-11-28 技术日报：An elementary refutation of ETH；Dario Amodei；Cryptography in the Age of AI。",
+      "summary_en": "Daily brief (2026-11-28): An elementary refutation of ETH; Dario Amodei; Cryptography in the Age of AI.",
       "social_posts": {
         "x": {
-          "zh": "【2026-11-28 日报】An elementary refutation of ETH；Cryptography in the Age of AI；Reading List 11/28/2026。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-28): An elementary refutation of ETH; Cryptography in the Age of AI; Reading List 11/28/2026. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-11-28 日报】An elementary refutation of ETH；Dario Amodei；Cryptography in the Age of AI。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-11-28): An elementary refutation of ETH; Dario Amodei; Cryptography in the Age of AI. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-11-28）\n- An elementary refutation of ETH\n- Cryptography in the Age of AI\n- Reading List 11/28/2026\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/\n- https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/\n- https://www.construction-physics.com/p/reading-list-11282026\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-28)\n- An elementary refutation of ETH\n- Cryptography in the Age of AI\n- Reading List 11/28/2026\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/\n- https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/\n- https://www.construction-physics.com/p/reading-list-11282026\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-11-28）\n- An elementary refutation of ETH\n- Dario Amodei\n- Cryptography in the Age of AI\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/\n- https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html\n- https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-11-28)\n- An elementary refutation of ETH\n- Dario Amodei\n- Cryptography in the Age of AI\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/\n- https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html\n- https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：An elementary refutation of ETH；Cryptography in the Age of AI；Reading List 11/28/2026。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: An elementary refutation of ETH; Cryptography in the Age of AI; Reading List 11/28/2026.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：An elementary refutation of ETH；Dario Amodei；Cryptography in the Age of AI。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: An elementary refutation of ETH; Dario Amodei; Cryptography in the Age of AI.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -276,14 +321,14 @@
     },
     {
       "date": "2026-11-25",
-      "total": 11,
+      "total": 12,
       "feeds": [
         "blog.jim-nielsen.com (1)",
         "devblogs.microsoft.com/oldnewthing (1)",
         "dfarq.homeip.net (1)",
         "jeffgeerling.com (1)",
         "johndcook.com (1)",
-        "lucumr.pocoo.org (1)"
+        "lcamtuf.substack.com (1)"
       ],
       "highlights": [
         "simonwillison.net · Quoting Scott Aaronson",
@@ -352,7 +397,7 @@
     },
     {
       "date": "2026-11-24",
-      "total": 16,
+      "total": 17,
       "feeds": [
         "daringfireball.net (3)",
         "simonwillison.net (2)",
@@ -2171,82 +2216,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：If in doubt, delete the uv.lock file；A unified view of poles and polars；Quoting Kyle Kingsbury。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: If in doubt, delete the uv.lock file; A unified view of poles and polars; Quoting Kyle Kingsbury.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-10-31",
-      "total": 8,
-      "feeds": [
-        "construction-physics.com (1)",
-        "dfarq.homeip.net (1)",
-        "evanhahn.com (1)",
-        "geohot.github.io (1)",
-        "nesbitt.io (1)",
-        "pluralistic.net (1)"
-      ],
-      "highlights": [
-        "simonwillison.net · How We Took Over ChatGPT Accounts",
-        "geohot.github.io · Pray for Chaos",
-        "pluralistic.net · Pluralistic: Formalities (31 Oct 2026)",
-        "construction-physics.com · Reading List 10/31/26",
-        "shkspr.mobi · Gig Review: The Witcher in Concert ★★★★☆",
-        "dfarq.homeip.net · Johnston’s Electric Trains, St. Louis"
-      ],
-      "key_points": [
-        "How We Took Over ChatGPT Accounts",
-        "Pray for Chaos",
-        "Pluralistic: Formalities (31 Oct 2026)",
-        "Reading List 10/31/26"
-      ],
-      "key_points_zh": [
-        "How We Took Over ChatGPT Accounts",
-        "Pray for Chaos",
-        "Pluralistic: Formalities (31 Oct 2026)",
-        "Reading List 10/31/26"
-      ],
-      "key_points_en": [
-        "How We Took Over ChatGPT Accounts",
-        "Pray for Chaos",
-        "Pluralistic: Formalities (31 Oct 2026)",
-        "Reading List 10/31/26"
-      ],
-      "tweet_drafts": [
-        "How We Took Over ChatGPT Accounts",
-        "Pray for Chaos",
-        "Pluralistic: Formalities (31 Oct 2026)"
-      ],
-      "sources": [
-        {
-          "feed_title": "simonwillison.net",
-          "title": "How We Took Over ChatGPT Accounts",
-          "link": "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/"
-        },
-        {
-          "feed_title": "geohot.github.io",
-          "title": "Pray for Chaos",
-          "link": "https://geohot.github.io//blog/jekyll/update/2026/11/01/pray-for-chaos.html"
-        },
-        {
-          "feed_title": "pluralistic.net",
-          "title": "Pluralistic: Formalities (31 Oct 2026)",
-          "link": "https://pluralistic.net/2026/10/31/burn-berne/"
-        }
-      ],
-      "summary_zh": "2026-10-31 技术日报：How We Took Over ChatGPT Accounts；Pray for Chaos；Pluralistic: Formalities (31 Oct 2026)。",
-      "summary_en": "Daily brief (2026-10-31): How We Took Over ChatGPT Accounts; Pray for Chaos; Pluralistic: Formalities (31 Oct 2026).",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-10-31 日报】How We Took Over ChatGPT Accounts；Pray for Chaos；Pluralistic: Formalities (31 Oct 2026)。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-10-31): How We Took Over ChatGPT Accounts; Pray for Chaos; Pluralistic: Formalities (31 Oct 2026). Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-10-31）\n- How We Took Over ChatGPT Accounts\n- Pray for Chaos\n- Pluralistic: Formalities (31 Oct 2026)\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/\n- https://geohot.github.io//blog/jekyll/update/2026/11/01/pray-for-chaos.html\n- https://pluralistic.net/2026/10/31/burn-berne/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-10-31)\n- How We Took Over ChatGPT Accounts\n- Pray for Chaos\n- Pluralistic: Formalities (31 Oct 2026)\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/\n- https://geohot.github.io//blog/jekyll/update/2026/11/01/pray-for-chaos.html\n- https://pluralistic.net/2026/10/31/burn-berne/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：How We Took Over ChatGPT Accounts；Pray for Chaos；Pluralistic: Formalities (31 Oct 2026)。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: How We Took Over ChatGPT Accounts; Pray for Chaos; Pluralistic: Formalities (31 Oct 2026).\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
