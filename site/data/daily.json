@@ -1,124 +1,146 @@
 {
-  "generated_at": "2026-11-30T17:32:29Z",
+  "generated_at": "2026-12-01T07:57:36Z",
   "days": [
     {
       "date": "2026-12-01",
-      "total": 1,
+      "total": 3,
       "feeds": [
-        "seangoedecke.com (1)"
+        "daringfireball.net (1)",
+        "seangoedecke.com (1)",
+        "tedium.co (1)"
       ],
       "highlights": [
+        "tedium.co · The Great Unlock",
+        "daringfireball.net · The Talk Show: ‘Lick Fewer Things’",
         "seangoedecke.com · Just pick the smarter model"
       ],
       "key_points": [
+        "The Great Unlock",
+        "The Talk Show: ‘Lick Fewer Things’",
         "Just pick the smarter model"
       ],
       "key_points_zh": [
+        "The Great Unlock",
+        "The Talk Show: ‘Lick Fewer Things’",
         "Just pick the smarter model"
       ],
       "key_points_en": [
+        "The Great Unlock",
+        "The Talk Show: ‘Lick Fewer Things’",
         "Just pick the smarter model"
       ],
       "tweet_drafts": [
+        "The Great Unlock",
+        "The Talk Show: ‘Lick Fewer Things’",
         "Just pick the smarter model"
       ],
       "sources": [
+        {
+          "feed_title": "tedium.co",
+          "title": "The Great Unlock",
+          "link": "https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback"
+        },
+        {
+          "feed_title": "daringfireball.net",
+          "title": "The Talk Show: ‘Lick Fewer Things’",
+          "link": "https://daringfireball.net/thetalkshow/2026/11/30/ep-458"
+        },
         {
           "feed_title": "seangoedecke.com",
           "title": "Just pick the smarter model",
           "link": "https://seangoedecke.com/just-pick-the-smarter-model/"
         }
       ],
-      "summary_zh": "2026-12-01 技术日报：Just pick the smarter model。",
-      "summary_en": "Daily brief (2026-12-01): Just pick the smarter model.",
+      "summary_zh": "2026-12-01 技术日报：The Great Unlock；The Talk Show: ‘Lick Fewer Things’；Just pick the smarter model。",
+      "summary_en": "Daily brief (2026-12-01): The Great Unlock; The Talk Show: ‘Lick Fewer Things’; Just pick the smarter model.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-01 日报】Just pick the smarter model。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-01): Just pick the smarter model. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-01 日报】The Great Unlock；The Talk Show: ‘Lick Fewer Things’；Just pick the smarter model。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-01): The Great Unlock; The Talk Show: ‘Lick Fewer Things’; Just pick the smarter model. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-01）\n- Just pick the smarter model\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://seangoedecke.com/just-pick-the-smarter-model/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-01)\n- Just pick the smarter model\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://seangoedecke.com/just-pick-the-smarter-model/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-01）\n- The Great Unlock\n- The Talk Show: ‘Lick Fewer Things’\n- Just pick the smarter model\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback\n- https://daringfireball.net/thetalkshow/2026/11/30/ep-458\n- https://seangoedecke.com/just-pick-the-smarter-model/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-01)\n- The Great Unlock\n- The Talk Show: ‘Lick Fewer Things’\n- Just pick the smarter model\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback\n- https://daringfireball.net/thetalkshow/2026/11/30/ep-458\n- https://seangoedecke.com/just-pick-the-smarter-model/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Just pick the smarter model。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Just pick the smarter model.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：The Great Unlock；The Talk Show: ‘Lick Fewer Things’；Just pick the smarter model。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: The Great Unlock; The Talk Show: ‘Lick Fewer Things’; Just pick the smarter model.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
     {
       "date": "2026-11-30",
-      "total": 10,
+      "total": 13,
       "feeds": [
         "berthub.eu (1)",
+        "blog.jim-nielsen.com (1)",
+        "borretti.me (1)",
         "devblogs.microsoft.com/oldnewthing (1)",
         "dfarq.homeip.net (1)",
-        "evanhahn.com (1)",
-        "johndcook.com (1)",
-        "nesbitt.io (1)"
+        "evanhahn.com (1)"
       ],
       "highlights": [
+        "simonwillison.net · Week Progress",
+        "blog.jim-nielsen.com · Little Blog Updates",
         "devblogs.microsoft.com/oldnewthing · Version control is not the same as version numbers",
+        "borretti.me · Notes on Alignment",
         "berthub.eu · DNA identificatie met het Y-chromosoom",
-        "shkspr.mobi · Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
-        "pluralistic.net · Pluralistic: Personal computing (30 Nov 2026)",
-        "dfarq.homeip.net · Pong introduced November 29, 1972",
-        "nesbitt.io · The Contributor Pledge"
+        "shkspr.mobi · Concert Review: in the dark PULSE under Cutty Sark ★★★★★"
       ],
       "key_points": [
+        "Week Progress",
+        "Little Blog Updates",
         "Version control is not the same as version numbers",
-        "DNA identificatie met het Y-chromosoom",
-        "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
-        "Pluralistic: Personal computing (30 Nov 2026)"
+        "Notes on Alignment"
       ],
       "key_points_zh": [
+        "Week Progress",
+        "Little Blog Updates",
         "Version control is not the same as version numbers",
-        "DNA identificatie met het Y-chromosoom",
-        "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
-        "Pluralistic: Personal computing (30 Nov 2026)"
+        "Notes on Alignment"
       ],
       "key_points_en": [
+        "Week Progress",
+        "Little Blog Updates",
         "Version control is not the same as version numbers",
-        "DNA identificatie met het Y-chromosoom",
-        "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
-        "Pluralistic: Personal computing (30 Nov 2026)"
+        "Notes on Alignment"
       ],
       "tweet_drafts": [
-        "Version control is not the same as version numbers",
-        "DNA identificatie met het Y-chromosoom",
-        "Concert Review: in the dark PULSE under Cutty Sark ★★★★★"
+        "Week Progress",
+        "Little Blog Updates",
+        "Version control is not the same as version numbers"
       ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Week Progress",
+          "link": "https://simonwillison.net/2026/Nov/30/week-progress/"
+        },
+        {
+          "feed_title": "blog.jim-nielsen.com",
+          "title": "Little Blog Updates",
+          "link": "https://blog.jim-nielsen.com/2026/lil-blog-updates/"
+        },
         {
           "feed_title": "devblogs.microsoft.com/oldnewthing",
           "title": "Version control is not the same as version numbers",
           "link": "https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/"
-        },
-        {
-          "feed_title": "berthub.eu",
-          "title": "DNA identificatie met het Y-chromosoom",
-          "link": "https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/"
-        },
-        {
-          "feed_title": "shkspr.mobi",
-          "title": "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
-          "link": "https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/"
         }
       ],
-      "summary_zh": "2026-11-30 技术日报：Version control is not the same as version numbers；DNA identificatie met het Y-chromosoom；Concert Review: in the dark PULSE under Cutty Sark ★★★★★。",
-      "summary_en": "Daily brief (2026-11-30): Version control is not the same as version numbers; DNA identificatie met het Y-chromosoom; Concert Review: in the dark PULSE under Cutty Sark ★★★★★.",
+      "summary_zh": "2026-11-30 技术日报：Week Progress；Little Blog Updates；Version control is not the same as version numbers。",
+      "summary_en": "Daily brief (2026-11-30): Week Progress; Little Blog Updates; Version control is not the same as version numbers.",
       "social_posts": {
         "x": {
-          "zh": "【2026-11-30 日报】Version control is not the same as version numbers；DNA identificatie met het Y-chromosoom；Concert Review: in the dark PULSE under Cutty Sark ★★★★★。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-30): Version control is not the same as version numbers; DNA identificatie met het Y-chromosoom; Concert Review: in the dark PULSE under Cutty Sark ★★★★★. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInP"
+          "zh": "【2026-11-30 日报】Week Progress；Little Blog Updates；Version control is not the same as version numbers。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-11-30): Week Progress; Little Blog Updates; Version control is not the same as version numbers. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-11-30）\n- Version control is not the same as version numbers\n- DNA identificatie met het Y-chromosoom\n- Concert Review: in the dark PULSE under Cutty Sark ★★★★★\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/\n- https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/\n- https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-30)\n- Version control is not the same as version numbers\n- DNA identificatie met het Y-chromosoom\n- Concert Review: in the dark PULSE under Cutty Sark ★★★★★\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/\n- https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/\n- https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-11-30）\n- Week Progress\n- Little Blog Updates\n- Version control is not the same as version numbers\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Nov/30/week-progress/\n- https://blog.jim-nielsen.com/2026/lil-blog-updates/\n- https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-11-30)\n- Week Progress\n- Little Blog Updates\n- Version control is not the same as version numbers\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Nov/30/week-progress/\n- https://blog.jim-nielsen.com/2026/lil-blog-updates/\n- https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Version control is not the same as version numbers；DNA identificatie met het Y-chromosoom；Concert Review: in the dark PULSE under Cutty Sark ★★★★★。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Version control is not the same as version numbers; DNA identificatie met het Y-chromosoom; Concert Review: in the dark PULSE under Cutty Sark ★★★★★.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Week Progress；Little Blog Updates；Version control is not the same as version numbers。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Week Progress; Little Blog Updates; Version control is not the same as version numbers.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -1051,7 +1073,7 @@
         "daringfireball.net · SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
         "geohot.github.io · My Empire of Sunshine and Roses",
         "wheresyoured.at · The NVIDIA Bubble",
-        "devblogs.microsoft.com/oldnewthing · In the Microsoft employee price list, why did the BASIC compiler cost less than the BASIC interpreter?"
+        "jeffgeerling.com · I joined the NTP Pool, but not with my Stratum 1 Pi"
       ],
       "key_points": [
         "External sandboxes for coding agents",
