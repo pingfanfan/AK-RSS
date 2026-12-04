@@ -1,10 +1,9 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-04 15:09:35 UTC
+Generated at: 2026-12-04 22:38:21 UTC
 
-- [Conjugacy class sizes](https://www.johndcook.com/blog/2026/12/04/markel-s3/) (`johndcook.com`)
-- [Why Did Big Pharmaceutical Companies Abandon Antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies) (`construction-physics.com`)
-- [Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆](https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/) (`shkspr.mobi`)
-- [Pluralistic: Regulating, fast and slow (04 Dec 2026)](https://pluralistic.net/2026/12/04/quick-fixes/) (`pluralistic.net`)
-- [The death star that blew up IBM’s hard drive business](https://dfarq.homeip.net/the-death-star-that-killed-ibms-hard-drive-business/?utm_source=rss&utm_medium=rss&utm_campaign=the-death-star-that-killed-ibms-hard-drive-business) (`dfarq.homeip.net`)
-- [I Have Post-Quantum Depression](https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression) (`miguelgrinberg.com`)
+- [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/) (`simonwillison.net`)
+- [Visualizing post-quantum key sizes](https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/) (`johndcook.com`)
+- [Premium: The Applied Digital Files](https://www.wheresyoured.at/premium-the-applied-digital-files/) (`wheresyoured.at`)
+- [Adding diagrams to my static site generator with D2](https://www.gilesthomas.com/2026/08/adding-d2) (`gilesthomas.com`)
+- [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/) (`filfre.net`)
