@@ -1,116 +1,175 @@
 {
-  "generated_at": "2026-12-03T05:43:49Z",
+  "generated_at": "2026-12-04T06:26:40Z",
   "days": [
     {
-      "date": "2026-12-03",
-      "total": 3,
+      "date": "2026-12-04",
+      "total": 1,
       "feeds": [
-        "daringfireball.net (1)",
-        "johndcook.com (1)",
-        "simonwillison.net (1)"
+        "seangoedecke.com (1)"
       ],
       "highlights": [
-        "simonwillison.net · Quoting Matthew Prince",
-        "johndcook.com · Privacy horse trading",
-        "daringfireball.net · Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers"
+        "seangoedecke.com · AI mathematics does not rely on brute force"
       ],
       "key_points": [
-        "Quoting Matthew Prince",
-        "Privacy horse trading",
-        "Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers"
+        "AI mathematics does not rely on brute force"
       ],
       "key_points_zh": [
-        "Quoting Matthew Prince",
-        "Privacy horse trading",
-        "Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers"
+        "AI mathematics does not rely on brute force"
       ],
       "key_points_en": [
-        "Quoting Matthew Prince",
-        "Privacy horse trading",
-        "Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers"
+        "AI mathematics does not rely on brute force"
       ],
       "tweet_drafts": [
-        "Quoting Matthew Prince",
-        "Privacy horse trading",
-        "Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers"
+        "AI mathematics does not rely on brute force"
+      ],
+      "sources": [
+        {
+          "feed_title": "seangoedecke.com",
+          "title": "AI mathematics does not rely on brute force",
+          "link": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/"
+        }
+      ],
+      "summary_zh": "2026-12-04 技术日报：AI mathematics does not rely on brute force。",
+      "summary_en": "Daily brief (2026-12-04): AI mathematics does not rely on brute force.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-04 日报】AI mathematics does not rely on brute force。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-04): AI mathematics does not rely on brute force. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-04）\n- AI mathematics does not rely on brute force\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-04)\n- AI mathematics does not rely on brute force\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：AI mathematics does not rely on brute force。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: AI mathematics does not rely on brute force.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "total": 13,
+      "feeds": [
+        "daringfireball.net (2)",
+        "johndcook.com (2)",
+        "simonwillison.net (2)",
+        "borretti.me (1)",
+        "computer.rip (1)",
+        "devblogs.microsoft.com/oldnewthing (1)"
+      ],
+      "highlights": [
+        "simonwillison.net · Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "daringfireball.net · Joint Statement on Transition to Post-Quantum Cryptography",
+        "devblogs.microsoft.com/oldnewthing · What does Windows “posix-style delete” mean, and how do I get it?",
+        "johndcook.com · The rehabilitation of a curve",
+        "borretti.me · The LessWrong House Style",
+        "shkspr.mobi · The Internet of Letterboxes - ZG-102ZM review ★★★☆☆"
+      ],
+      "key_points": [
+        "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "Joint Statement on Transition to Post-Quantum Cryptography",
+        "What does Windows “posix-style delete” mean, and how do I get it?",
+        "The rehabilitation of a curve"
+      ],
+      "key_points_zh": [
+        "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "Joint Statement on Transition to Post-Quantum Cryptography",
+        "What does Windows “posix-style delete” mean, and how do I get it?",
+        "The rehabilitation of a curve"
+      ],
+      "key_points_en": [
+        "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "Joint Statement on Transition to Post-Quantum Cryptography",
+        "What does Windows “posix-style delete” mean, and how do I get it?",
+        "The rehabilitation of a curve"
+      ],
+      "tweet_drafts": [
+        "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "Joint Statement on Transition to Post-Quantum Cryptography",
+        "What does Windows “posix-style delete” mean, and how do I get it?"
       ],
       "sources": [
         {
           "feed_title": "simonwillison.net",
-          "title": "Quoting Matthew Prince",
-          "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
-        },
-        {
-          "feed_title": "johndcook.com",
-          "title": "Privacy horse trading",
-          "link": "https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/"
+          "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+          "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
         },
         {
           "feed_title": "daringfireball.net",
-          "title": "Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers",
-          "link": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers"
+          "title": "Joint Statement on Transition to Post-Quantum Cryptography",
+          "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "feed_title": "devblogs.microsoft.com/oldnewthing",
+          "title": "What does Windows “posix-style delete” mean, and how do I get it?",
+          "link": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/"
         }
       ],
-      "summary_zh": "2026-12-03 技术日报：Quoting Matthew Prince；Privacy horse trading；Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers。",
-      "summary_en": "Daily brief (2026-12-03): Quoting Matthew Prince; Privacy horse trading; Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers.",
+      "summary_zh": "2026-12-03 技术日报：Creating tables and data entry in Datasette (Datasette Advent Day 3)；Joint Statement on Transition to Post-Quantum Cryptography；What does Windows “posix-style delete” mean, and how do I get it?。",
+      "summary_en": "Daily brief (2026-12-03): Creating tables and data entry in Datasette (Datasette Advent Day 3); Joint Statement on Transition to Post-Quantum Cryptography; What does Windows “posix-style delete” mean, and how do I get it?.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-03 日报】Quoting Matthew Prince；Privacy horse trading；Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-03): Quoting Matthew Prince; Privacy horse trading; Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-03 日报】Creating tables and data entry in Datasette (Datasette Advent Day 3)；Joint Statement on Transition to Post-Quantum Cryptography；What does Windows “posix-style delete” mean, and how do I get it?。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-03): Creating tables and data entry in Datasette (Datasette Advent Day 3); Joint Statement on Transition to Post-Quantum Cryptography; What does Windows “posix-style delete” mean, and how do I get it?. Actionable takeaways included. What"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-03）\n- Quoting Matthew Prince\n- Privacy horse trading\n- Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/3/matthew-prince/\n- https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/\n- https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-03)\n- Quoting Matthew Prince\n- Privacy horse trading\n- Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/3/matthew-prince/\n- https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/\n- https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-03）\n- Creating tables and data entry in Datasette (Datasette Advent Day 3)\n- Joint Statement on Transition to Post-Quantum Cryptography\n- What does Windows “posix-style delete” mean, and how do I get it?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n- https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-03)\n- Creating tables and data entry in Datasette (Datasette Advent Day 3)\n- Joint Statement on Transition to Post-Quantum Cryptography\n- What does Windows “posix-style delete” mean, and how do I get it?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n- https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Quoting Matthew Prince；Privacy horse trading；Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Quoting Matthew Prince; Privacy horse trading; Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Creating tables and data entry in Datasette (Datasette Advent Day 3)；Joint Statement on Transition to Post-Quantum Cryptography；What does Windows “posix-style delete” mean, and how do I get it?。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Creating tables and data entry in Datasette (Datasette Advent Day 3); Joint Statement on Transition to Post-Quantum Cryptography; What does Windows “posix-style delete” mean, and how do I get it?.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
     {
       "date": "2026-12-02",
-      "total": 9,
+      "total": 10,
       "feeds": [
         "blog.jim-nielsen.com (1)",
         "devblogs.microsoft.com/oldnewthing (1)",
         "dfarq.homeip.net (1)",
         "dwarkesh.com (1)",
-        "evanhahn.com (1)",
-        "krebsonsecurity.com (1)"
+        "entropicthoughts.com (1)",
+        "evanhahn.com (1)"
       ],
       "highlights": [
+        "entropicthoughts.com · Stable element ids in blog article lists",
         "dwarkesh.com · Anthropic \u0026 OpenAI should release their secret internal models",
         "blog.jim-nielsen.com · A(I)rt-Directed Blog Posts",
         "krebsonsecurity.com · Lawmakers Probe Data Security at ID Verification Firms",
         "devblogs.microsoft.com/oldnewthing · The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs",
-        "shkspr.mobi · ",
-        "dfarq.homeip.net · Fairchild Channel F: First of its kind"
+        "shkspr.mobi · "
       ],
       "key_points": [
-        "Anthropic \u0026 OpenAI should release their secret internal models",
-        "A(I)rt-Directed Blog Posts",
-        "Lawmakers Probe Data Security at ID Verification Firms",
-        "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs"
-      ],
-      "key_points_zh": [
-        "Anthropic \u0026 OpenAI should release their secret internal models",
-        "A(I)rt-Directed Blog Posts",
-        "Lawmakers Probe Data Security at ID Verification Firms",
-        "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs"
-      ],
-      "key_points_en": [
-        "Anthropic \u0026 OpenAI should release their secret internal models",
-        "A(I)rt-Directed Blog Posts",
-        "Lawmakers Probe Data Security at ID Verification Firms",
-        "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs"
-      ],
-      "tweet_drafts": [
+        "Stable element ids in blog article lists",
         "Anthropic \u0026 OpenAI should release their secret internal models",
         "A(I)rt-Directed Blog Posts",
         "Lawmakers Probe Data Security at ID Verification Firms"
       ],
+      "key_points_zh": [
+        "Stable element ids in blog article lists",
+        "Anthropic \u0026 OpenAI should release their secret internal models",
+        "A(I)rt-Directed Blog Posts",
+        "Lawmakers Probe Data Security at ID Verification Firms"
+      ],
+      "key_points_en": [
+        "Stable element ids in blog article lists",
+        "Anthropic \u0026 OpenAI should release their secret internal models",
+        "A(I)rt-Directed Blog Posts",
+        "Lawmakers Probe Data Security at ID Verification Firms"
+      ],
+      "tweet_drafts": [
+        "Stable element ids in blog article lists",
+        "Anthropic \u0026 OpenAI should release their secret internal models",
+        "A(I)rt-Directed Blog Posts"
+      ],
       "sources": [
+        {
+          "feed_title": "entropicthoughts.com",
+          "title": "Stable element ids in blog article lists",
+          "link": "https://entropicthoughts.com/stable-element-ids-in-article-list"
+        },
         {
           "feed_title": "dwarkesh.com",
           "title": "Anthropic \u0026 OpenAI should release their secret internal models",
@@ -120,27 +179,22 @@
           "feed_title": "blog.jim-nielsen.com",
           "title": "A(I)rt-Directed Blog Posts",
           "link": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/"
-        },
-        {
-          "feed_title": "krebsonsecurity.com",
-          "title": "Lawmakers Probe Data Security at ID Verification Firms",
-          "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
         }
       ],
-      "summary_zh": "2026-12-02 技术日报：Anthropic \u0026 OpenAI should release their secret internal models；A(I)rt-Directed Blog Posts；Lawmakers Probe Data Security at ID Verification Firms。",
-      "summary_en": "Daily brief (2026-12-02): Anthropic \u0026 OpenAI should release their secret internal models; A(I)rt-Directed Blog Posts; Lawmakers Probe Data Security at ID Verification Firms.",
+      "summary_zh": "2026-12-02 技术日报：Stable element ids in blog article lists；Anthropic \u0026 OpenAI should release their secret internal models；A(I)rt-Directed Blog Posts。",
+      "summary_en": "Daily brief (2026-12-02): Stable element ids in blog article lists; Anthropic \u0026 OpenAI should release their secret internal models; A(I)rt-Directed Blog Posts.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-02 日报】Anthropic \u0026 OpenAI should release their secret internal models；A(I)rt-Directed Blog Posts；Lawmakers Probe Data Security at ID Verification Firms。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-02): Anthropic \u0026 OpenAI should release their secret internal models; A(I)rt-Directed Blog Posts; Lawmakers Probe Data Security at ID Verification Firms. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPub"
+          "zh": "【2026-12-02 日报】Stable element ids in blog article lists；Anthropic \u0026 OpenAI should release their secret internal models；A(I)rt-Directed Blog Posts。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-02): Stable element ids in blog article lists; Anthropic \u0026 OpenAI should release their secret internal models; A(I)rt-Directed Blog Posts. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-02）\n- Anthropic \u0026 OpenAI should release their secret internal models\n- A(I)rt-Directed Blog Posts\n- Lawmakers Probe Data Security at ID Verification Firms\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.dwarkesh.com/p/no-internal-external-gap\n- https://blog.jim-nielsen.com/2026/art-directed-blog-posts/\n- https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-02)\n- Anthropic \u0026 OpenAI should release their secret internal models\n- A(I)rt-Directed Blog Posts\n- Lawmakers Probe Data Security at ID Verification Firms\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.dwarkesh.com/p/no-internal-external-gap\n- https://blog.jim-nielsen.com/2026/art-directed-blog-posts/\n- https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-02）\n- Stable element ids in blog article lists\n- Anthropic \u0026 OpenAI should release their secret internal models\n- A(I)rt-Directed Blog Posts\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://entropicthoughts.com/stable-element-ids-in-article-list\n- https://www.dwarkesh.com/p/no-internal-external-gap\n- https://blog.jim-nielsen.com/2026/art-directed-blog-posts/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-02)\n- Stable element ids in blog article lists\n- Anthropic \u0026 OpenAI should release their secret internal models\n- A(I)rt-Directed Blog Posts\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://entropicthoughts.com/stable-element-ids-in-article-list\n- https://www.dwarkesh.com/p/no-internal-external-gap\n- https://blog.jim-nielsen.com/2026/art-directed-blog-posts/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Anthropic \u0026 OpenAI should release their secret internal models；A(I)rt-Directed Blog Posts；Lawmakers Probe Data Security at ID Verification Firms。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Anthropic \u0026 OpenAI should release their secret internal models; A(I)rt-Directed Blog Posts; Lawmakers Probe Data Security at ID Verification Firms.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Stable element ids in blog article lists；Anthropic \u0026 OpenAI should release their secret internal models；A(I)rt-Directed Blog Posts。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Stable element ids in blog article lists; Anthropic \u0026 OpenAI should release their secret internal models; A(I)rt-Directed Blog Posts.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -2193,82 +2247,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：Salon Ceases Publication；The benchmark where AIs have to lie to win；Meta Releases Mac Version of Edits。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: Salon Ceases Publication; The benchmark where AIs have to lie to win; Meta Releases Mac Version of Edits.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-04",
-      "total": 9,
-      "feeds": [
-        "blog.jim-nielsen.com (1)",
-        "daringfireball.net (1)",
-        "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)",
-        "idiallo.com (1)",
-        "nesbitt.io (1)"
-      ],
-      "highlights": [
-        "blog.jim-nielsen.com · “It Gives Great Demo”",
-        "simonwillison.net · datasette-llm 0.1a10",
-        "daringfireball.net · This Election Will Not Look Surprising in History",
-        "devblogs.microsoft.com/oldnewthing · There are things with ranks, but it’s not always clear what the ranks mean",
-        "shkspr.mobi · Book Review: Practice by Rosalind Brown ★★★★☆",
-        "dfarq.homeip.net · The first Compaq computer"
-      ],
-      "key_points": [
-        "“It Gives Great Demo”",
-        "datasette-llm 0.1a10",
-        "This Election Will Not Look Surprising in History",
-        "There are things with ranks, but it’s not always clear what the ranks mean"
-      ],
-      "key_points_zh": [
-        "“It Gives Great Demo”",
-        "datasette-llm 0.1a10",
-        "This Election Will Not Look Surprising in History",
-        "There are things with ranks, but it’s not always clear what the ranks mean"
-      ],
-      "key_points_en": [
-        "“It Gives Great Demo”",
-        "datasette-llm 0.1a10",
-        "This Election Will Not Look Surprising in History",
-        "There are things with ranks, but it’s not always clear what the ranks mean"
-      ],
-      "tweet_drafts": [
-        "“It Gives Great Demo”",
-        "datasette-llm 0.1a10",
-        "This Election Will Not Look Surprising in History"
-      ],
-      "sources": [
-        {
-          "feed_title": "blog.jim-nielsen.com",
-          "title": "“It Gives Great Demo”",
-          "link": "https://blog.jim-nielsen.com/2026/it-gives-great-demo/"
-        },
-        {
-          "feed_title": "simonwillison.net",
-          "title": "datasette-llm 0.1a10",
-          "link": "https://simonwillison.net/2026/Nov/4/datasette-llm/"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "This Election Will Not Look Surprising in History",
-          "link": "https://apple.news/Afq6SKrYkTcCEHrCEQmxm5A?web_embed_link=aHR0cHM6Ly9uZXdzLWFzc2V0cy5hcHBsZS5jb20vZW1iZWRzLzY2ZDQzYzg0LTMyMWYtNGQ0Ny05Mzk4LWE3NjE3NDgwZWE2Yi9pbmRleC5odG1sI2NvbnRleHQ9TU9EQUwmc3RpY2t5PWZhbHNlJmVmZmVjdD1ub25lJmxpZ2h0X2JnX2NvbG9yPWU5ZWNmMiZkYXJrX2JnX2NvbG9yPTJkM2Q1NCZzY29wZT11cyZvcmlnaW49c2hhcnJvdyZsaXZlYWN0aXZpdGllcz10cnVlJm5mZl9jaWQ9NTZjMjQ1OTQtNDIxNC00NDM0LTlhNTgtNWE1YTIxM2ZkMTBi"
-        }
-      ],
-      "summary_zh": "2026-11-04 技术日报：“It Gives Great Demo”；datasette-llm 0.1a10；This Election Will Not Look Surprising in History。",
-      "summary_en": "Daily brief (2026-11-04): “It Gives Great Demo”; datasette-llm 0.1a10; This Election Will Not Look Surprising in History.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-04 日报】“It Gives Great Demo”；datasette-llm 0.1a10；This Election Will Not Look Surprising in History。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-04): “It Gives Great Demo”; datasette-llm 0.1a10; This Election Will Not Look Surprising in History. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-04）\n- “It Gives Great Demo”\n- datasette-llm 0.1a10\n- This Election Will Not Look Surprising in History\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://blog.jim-nielsen.com/2026/it-gives-great-demo/\n- https://simonwillison.net/2026/Nov/4/datasette-llm/\n- https://apple.news/Afq6SKrYkTcCEHrCEQmxm5A?web_embed_link=aHR0cHM6Ly9uZXdzLWFzc2V0cy5hcHBsZS5jb20vZW1iZWRzLzY2ZDQzYzg0LTMyMWYtNGQ0Ny05Mzk4LWE3NjE3NDgwZWE2Yi9pbmRleC5odG1sI2NvbnRleHQ9TU9EQUwmc3RpY2t5PWZhbHNlJmVmZmVjdD1ub25lJmxpZ2h0X2JnX2NvbG9yPWU5ZWNmMiZkYXJrX2JnX2NvbG9yPTJkM2Q1NCZzY29wZT11cyZvcmlnaW49c2hhcnJvdyZsaXZlYWN0aXZpdGllcz10cnVlJm5mZl9jaWQ9NTZjMjQ1OTQtNDIxNC00NDM0LTlhNTgtNWE1YTIxM2ZkMTBi\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-04)\n- “It Gives Great Demo”\n- datasette-llm 0.1a10\n- This Election Will Not Look Surprising in History\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://blog.jim-nielsen.com/2026/it-gives-great-demo/\n- https://simonwillison.net/2026/Nov/4/datasette-llm/\n- https://apple.news/Afq6SKrYkTcCEHrCEQmxm5A?web_embed_link=aHR0cHM6Ly9uZXdzLWFzc2V0cy5hcHBsZS5jb20vZW1iZWRzLzY2ZDQzYzg0LTMyMWYtNGQ0Ny05Mzk4LWE3NjE3NDgwZWE2Yi9pbmRleC5odG1sI2NvbnRleHQ9TU9EQUwmc3RpY2t5PWZhbHNlJmVmZmVjdD1ub25lJmxpZ2h0X2JnX2NvbG9yPWU5ZWNmMiZkYXJrX2JnX2NvbG9yPTJkM2Q1NCZzY29wZT11cyZvcmlnaW49c2hhcnJvdyZsaXZlYWN0aXZpdGllcz10cnVlJm5mZl9jaWQ9NTZjMjQ1OTQtNDIxNC00NDM0LTlhNTgtNWE1YTIxM2ZkMTBi\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：“It Gives Great Demo”；datasette-llm 0.1a10；This Election Will Not Look Surprising in History。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: “It Gives Great Demo”; datasette-llm 0.1a10; This Election Will Not Look Surprising in History.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }

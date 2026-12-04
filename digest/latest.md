@@ -1,16 +1,16 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-03 05:43:43 UTC
+Generated at: 2026-12-04 06:26:33 UTC
 
-- [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/) (`simonwillison.net`)
-- [Privacy horse trading](https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/) (`johndcook.com`)
-- [Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers](https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers) (`daringfireball.net`)
-- [Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) (`dwarkesh.com`)
-- [A(I)rt-Directed Blog Posts](https://blog.jim-nielsen.com/2026/art-directed-blog-posts/) (`blog.jim-nielsen.com`)
-- [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/) (`krebsonsecurity.com`)
-- [The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs](https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/) (`devblogs.microsoft.com/oldnewthing`)
-- [](https://shkspr.mobi/blog/2026/12/invisible-blog-posts/) (`shkspr.mobi`)
-- [Fairchild Channel F: First of its kind](https://dfarq.homeip.net/fairchild-channel-f-first-of-its-kind/?utm_source=rss&utm_medium=rss&utm_campaign=fairchild-channel-f-first-of-its-kind) (`dfarq.homeip.net`)
-- [Pluralistic: Every book I reviewed in 2026 (02 Dec 2026)](https://pluralistic.net/2026/12/02/too-busy-writing/) (`pluralistic.net`)
-- [This Week in Source Control: 2 December 2026](https://nesbitt.io/2026/12/02/this-week-in-source-control.html) (`nesbitt.io`)
-- [Java and JavaScript are similar, actually](https://evanhahn.com/java-and-javascript-are-similar-actually/) (`evanhahn.com`)
+- [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) (`simonwillison.net`)
+- [Joint Statement on Transition to Post-Quantum Cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) (`daringfireball.net`)
+- [AI mathematics does not rely on brute force](https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/) (`seangoedecke.com`)
+- [What does Windows “posix-style delete” mean, and how do I get it?](https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/) (`devblogs.microsoft.com/oldnewthing`)
+- [The rehabilitation of a curve](https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/) (`johndcook.com`)
+- [PURL and VERS in Practice](https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html) (`nesbitt.io`)
+- [The Internet of Letterboxes - ZG-102ZM review ★★★☆☆](https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/) (`shkspr.mobi`)
+- [The LessWrong House Style](https://borretti.me/article/the-lesswrong-house-style) (`borretti.me`)
+- [Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)](https://pluralistic.net/2026/12/03/eating-the-elephant/) (`pluralistic.net`)
+- [Stable element ids in blog article lists](https://entropicthoughts.com/stable-element-ids-in-article-list) (`entropicthoughts.com`)
+- [Apple IIGS discontinued December 1992](https://dfarq.homeip.net/apple-iigs-released-september-1986/?utm_source=rss&utm_medium=rss&utm_campaign=apple-iigs-released-september-1986) (`dfarq.homeip.net`)
+- [advent of places - the GAPA site](https://computer.rip/2026-12-03-advent-3.html) (`computer.rip`)
