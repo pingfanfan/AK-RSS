@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-06T03:20:34Z",
+  "generated_at": "2026-12-06T14:45:46Z",
   "days": [
+    {
+      "date": "2026-12-06",
+      "total": 4,
+      "feeds": [
+        "berthub.eu (1)",
+        "dfarq.homeip.net (1)",
+        "johndcook.com (1)",
+        "shkspr.mobi (1)"
+      ],
+      "highlights": [
+        "johndcook.com · Goldilocks and Elliptic Curve Cryptography",
+        "shkspr.mobi · Every Book I Read in the Last Year",
+        "dfarq.homeip.net · Running Tenable and Qualys agents together at the same time",
+        "berthub.eu · If Europe does not support the ICC, then what good is Europe?"
+      ],
+      "key_points": [
+        "Goldilocks and Elliptic Curve Cryptography",
+        "Every Book I Read in the Last Year",
+        "Running Tenable and Qualys agents together at the same time",
+        "If Europe does not support the ICC, then what good is Europe?"
+      ],
+      "key_points_zh": [
+        "Goldilocks and Elliptic Curve Cryptography",
+        "Every Book I Read in the Last Year",
+        "Running Tenable and Qualys agents together at the same time",
+        "If Europe does not support the ICC, then what good is Europe?"
+      ],
+      "key_points_en": [
+        "Goldilocks and Elliptic Curve Cryptography",
+        "Every Book I Read in the Last Year",
+        "Running Tenable and Qualys agents together at the same time",
+        "If Europe does not support the ICC, then what good is Europe?"
+      ],
+      "tweet_drafts": [
+        "Goldilocks and Elliptic Curve Cryptography",
+        "Every Book I Read in the Last Year",
+        "Running Tenable and Qualys agents together at the same time"
+      ],
+      "sources": [
+        {
+          "feed_title": "johndcook.com",
+          "title": "Goldilocks and Elliptic Curve Cryptography",
+          "link": "https://www.johndcook.com/blog/2026/12/06/ed448/"
+        },
+        {
+          "feed_title": "shkspr.mobi",
+          "title": "Every Book I Read in the Last Year",
+          "link": "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/"
+        },
+        {
+          "feed_title": "dfarq.homeip.net",
+          "title": "Running Tenable and Qualys agents together at the same time",
+          "link": "https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time"
+        }
+      ],
+      "summary_zh": "2026-12-06 技术日报：Goldilocks and Elliptic Curve Cryptography；Every Book I Read in the Last Year；Running Tenable and Qualys agents together at the same time。",
+      "summary_en": "Daily brief (2026-12-06): Goldilocks and Elliptic Curve Cryptography; Every Book I Read in the Last Year; Running Tenable and Qualys agents together at the same time.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-06 日报】Goldilocks and Elliptic Curve Cryptography；Every Book I Read in the Last Year；Running Tenable and Qualys agents together at the same time。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-06): Goldilocks and Elliptic Curve Cryptography; Every Book I Read in the Last Year; Running Tenable and Qualys agents together at the same time. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-06）\n- Goldilocks and Elliptic Curve Cryptography\n- Every Book I Read in the Last Year\n- Running Tenable and Qualys agents together at the same time\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.johndcook.com/blog/2026/12/06/ed448/\n- https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/\n- https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-06)\n- Goldilocks and Elliptic Curve Cryptography\n- Every Book I Read in the Last Year\n- Running Tenable and Qualys agents together at the same time\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.johndcook.com/blog/2026/12/06/ed448/\n- https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/\n- https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Goldilocks and Elliptic Curve Cryptography；Every Book I Read in the Last Year；Running Tenable and Qualys agents together at the same time。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Goldilocks and Elliptic Curve Cryptography; Every Book I Read in the Last Year; Running Tenable and Qualys agents together at the same time.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
     {
       "date": "2026-12-05",
       "total": 12,
@@ -2202,82 +2274,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages；Yours Truly on Full Stack Creator, Talking About the New MacBook Pros With PROLED XDR Displays；Reading List 11/7/2026。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages; Yours Truly on Full Stack Creator, Talking About the New MacBook Pros With PROLED XDR Displays; Reading List 11/7/2026.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-06",
-      "total": 14,
-      "feeds": [
-        "construction-physics.com (1)",
-        "daringfireball.net (1)",
-        "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)",
-        "evanhahn.com (1)",
-        "filfre.net (1)"
-      ],
-      "highlights": [
-        "daringfireball.net · ★ Touch and Glow",
-        "simonwillison.net · Quoting Nilay Patel",
-        "evanhahn.com · Static site generators are weird",
-        "wheresyoured.at · Premium: Fault Lines",
-        "filfre.net · Deus Ex",
-        "devblogs.microsoft.com/oldnewthing · Why are we all worked up about atomicity when applying hot-patches if we can just suspend all the threads?"
-      ],
-      "key_points": [
-        "★ Touch and Glow",
-        "Quoting Nilay Patel",
-        "Static site generators are weird",
-        "Premium: Fault Lines"
-      ],
-      "key_points_zh": [
-        "★ Touch and Glow",
-        "Quoting Nilay Patel",
-        "Static site generators are weird",
-        "Premium: Fault Lines"
-      ],
-      "key_points_en": [
-        "★ Touch and Glow",
-        "Quoting Nilay Patel",
-        "Static site generators are weird",
-        "Premium: Fault Lines"
-      ],
-      "tweet_drafts": [
-        "★ Touch and Glow",
-        "Quoting Nilay Patel",
-        "Static site generators are weird"
-      ],
-      "sources": [
-        {
-          "feed_title": "daringfireball.net",
-          "title": "★ Touch and Glow",
-          "link": "https://daringfireball.net/2026/11/touch_and_glow"
-        },
-        {
-          "feed_title": "simonwillison.net",
-          "title": "Quoting Nilay Patel",
-          "link": "https://simonwillison.net/2026/Nov/6/nilay-patel/"
-        },
-        {
-          "feed_title": "evanhahn.com",
-          "title": "Static site generators are weird",
-          "link": "https://evanhahn.com/static-site-generators-are-weird/"
-        }
-      ],
-      "summary_zh": "2026-11-06 技术日报：★ Touch and Glow；Quoting Nilay Patel；Static site generators are weird。",
-      "summary_en": "Daily brief (2026-11-06): ★ Touch and Glow; Quoting Nilay Patel; Static site generators are weird.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-06 日报】★ Touch and Glow；Quoting Nilay Patel；Static site generators are weird。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-06): ★ Touch and Glow; Quoting Nilay Patel; Static site generators are weird. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-06）\n- ★ Touch and Glow\n- Quoting Nilay Patel\n- Static site generators are weird\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://daringfireball.net/2026/11/touch_and_glow\n- https://simonwillison.net/2026/Nov/6/nilay-patel/\n- https://evanhahn.com/static-site-generators-are-weird/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-06)\n- ★ Touch and Glow\n- Quoting Nilay Patel\n- Static site generators are weird\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://daringfireball.net/2026/11/touch_and_glow\n- https://simonwillison.net/2026/Nov/6/nilay-patel/\n- https://evanhahn.com/static-site-generators-are-weird/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：★ Touch and Glow；Quoting Nilay Patel；Static site generators are weird。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: ★ Touch and Glow; Quoting Nilay Patel; Static site generators are weird.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
