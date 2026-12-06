@@ -1,75 +1,79 @@
 {
-  "generated_at": "2026-12-06T14:45:46Z",
+  "generated_at": "2026-12-06T22:06:44Z",
   "days": [
     {
       "date": "2026-12-06",
-      "total": 4,
+      "total": 7,
       "feeds": [
         "berthub.eu (1)",
+        "daringfireball.net (1)",
         "dfarq.homeip.net (1)",
         "johndcook.com (1)",
-        "shkspr.mobi (1)"
+        "shkspr.mobi (1)",
+        "simonwillison.net (1)"
       ],
       "highlights": [
+        "simonwillison.net · Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "daringfireball.net · WorkOS: Internal Apps, Protected From Day One",
         "johndcook.com · Goldilocks and Elliptic Curve Cryptography",
         "shkspr.mobi · Every Book I Read in the Last Year",
         "dfarq.homeip.net · Running Tenable and Qualys agents together at the same time",
         "berthub.eu · If Europe does not support the ICC, then what good is Europe?"
       ],
       "key_points": [
+        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "WorkOS: Internal Apps, Protected From Day One",
         "Goldilocks and Elliptic Curve Cryptography",
-        "Every Book I Read in the Last Year",
-        "Running Tenable and Qualys agents together at the same time",
-        "If Europe does not support the ICC, then what good is Europe?"
+        "Every Book I Read in the Last Year"
       ],
       "key_points_zh": [
+        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "WorkOS: Internal Apps, Protected From Day One",
         "Goldilocks and Elliptic Curve Cryptography",
-        "Every Book I Read in the Last Year",
-        "Running Tenable and Qualys agents together at the same time",
-        "If Europe does not support the ICC, then what good is Europe?"
+        "Every Book I Read in the Last Year"
       ],
       "key_points_en": [
+        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "WorkOS: Internal Apps, Protected From Day One",
         "Goldilocks and Elliptic Curve Cryptography",
-        "Every Book I Read in the Last Year",
-        "Running Tenable and Qualys agents together at the same time",
-        "If Europe does not support the ICC, then what good is Europe?"
+        "Every Book I Read in the Last Year"
       ],
       "tweet_drafts": [
-        "Goldilocks and Elliptic Curve Cryptography",
-        "Every Book I Read in the Last Year",
-        "Running Tenable and Qualys agents together at the same time"
+        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "WorkOS: Internal Apps, Protected From Day One",
+        "Goldilocks and Elliptic Curve Cryptography"
       ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+          "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+        },
+        {
+          "feed_title": "daringfireball.net",
+          "title": "WorkOS: Internal Apps, Protected From Day One",
+          "link": "http://www.workos.com/atlas?utm_source=daringfireball\u0026utm_medium=newsletter\u0026utm_campaign=q42026"
+        },
         {
           "feed_title": "johndcook.com",
           "title": "Goldilocks and Elliptic Curve Cryptography",
           "link": "https://www.johndcook.com/blog/2026/12/06/ed448/"
-        },
-        {
-          "feed_title": "shkspr.mobi",
-          "title": "Every Book I Read in the Last Year",
-          "link": "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/"
-        },
-        {
-          "feed_title": "dfarq.homeip.net",
-          "title": "Running Tenable and Qualys agents together at the same time",
-          "link": "https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time"
         }
       ],
-      "summary_zh": "2026-12-06 技术日报：Goldilocks and Elliptic Curve Cryptography；Every Book I Read in the Last Year；Running Tenable and Qualys agents together at the same time。",
-      "summary_en": "Daily brief (2026-12-06): Goldilocks and Elliptic Curve Cryptography; Every Book I Read in the Last Year; Running Tenable and Qualys agents together at the same time.",
+      "summary_zh": "2026-12-06 技术日报：Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)；WorkOS: Internal Apps, Protected From Day One；Goldilocks and Elliptic Curve Cryptography。",
+      "summary_en": "Daily brief (2026-12-06): Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6); WorkOS: Internal Apps, Protected From Day One; Goldilocks and Elliptic Curve Cryptography.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-06 日报】Goldilocks and Elliptic Curve Cryptography；Every Book I Read in the Last Year；Running Tenable and Qualys agents together at the same time。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-06): Goldilocks and Elliptic Curve Cryptography; Every Book I Read in the Last Year; Running Tenable and Qualys agents together at the same time. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-06 日报】Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)；WorkOS: Internal Apps, Protected From Day One；Goldilocks and Elliptic Curve Cryptography。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-06): Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6); WorkOS: Internal Apps, Protected From Day One; Goldilocks and Elliptic Curve Cryptography. Actionable takeaways included. What would"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-06）\n- Goldilocks and Elliptic Curve Cryptography\n- Every Book I Read in the Last Year\n- Running Tenable and Qualys agents together at the same time\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.johndcook.com/blog/2026/12/06/ed448/\n- https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/\n- https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-06)\n- Goldilocks and Elliptic Curve Cryptography\n- Every Book I Read in the Last Year\n- Running Tenable and Qualys agents together at the same time\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.johndcook.com/blog/2026/12/06/ed448/\n- https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/\n- https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-06）\n- Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n- WorkOS: Internal Apps, Protected From Day One\n- Goldilocks and Elliptic Curve Cryptography\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/6/datasette-apps/\n- http://www.workos.com/atlas?utm_source=daringfireball\u0026utm_medium=newsletter\u0026utm_campaign=q42026\n- https://www.johndcook.com/blog/2026/12/06/ed448/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-06)\n- Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n- WorkOS: Internal Apps, Protected From Day One\n- Goldilocks and Elliptic Curve Cryptography\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/6/datasette-apps/\n- http://www.workos.com/atlas?utm_source=daringfireball\u0026utm_medium=newsletter\u0026utm_campaign=q42026\n- https://www.johndcook.com/blog/2026/12/06/ed448/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Goldilocks and Elliptic Curve Cryptography；Every Book I Read in the Last Year；Running Tenable and Qualys agents together at the same time。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Goldilocks and Elliptic Curve Cryptography; Every Book I Read in the Last Year; Running Tenable and Qualys agents together at the same time.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)；WorkOS: Internal Apps, Protected From Day One；Goldilocks and Elliptic Curve Cryptography。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6); WorkOS: Internal Apps, Protected From Day One; Goldilocks and Elliptic Curve Cryptography.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
