@@ -1,9 +1,12 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-07 03:39:04 UTC
+Generated at: 2026-12-07 17:40:21 UTC
 
-- [Cursed circuits #7: incandescent gain control](https://blog.coredump.cx/p/cursed-circuits-7-incandescent-gain) (`lcamtuf.substack.com`)
-- [Jensen Huang’s timeline may be falling apart](https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling) (`garymarcus.substack.com`)
-- [Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?](https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/) (`downtowndougbrown.com`)
-- [Seeing Red](https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform) (`tedium.co`)
-- [advent of places - the taos gorge bridge](https://computer.rip/2026-12-06-advent-6.html) (`computer.rip`)
+- [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) (`simonwillison.net`)
+- [We Are Still Trying to Hire Software Engineers](https://idiallo.com/blog/we-are-still-hiring-software-engineers) (`idiallo.com`)
+- [Relentless positivity in big tech companies](https://seangoedecke.com/relentless-positivity-in-big-tech-companies/) (`seangoedecke.com`)
+- [Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪](https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/) (`shkspr.mobi`)
+- [Born Against](https://borretti.me/article/born-against) (`borretti.me`)
+- [Pluralistic: Ben Hatke's "Home/World" (07 Dec 2026)](https://pluralistic.net/2026/12/07/phineas-fogged/) (`pluralistic.net`)
+- [What happened to CompUSA?](https://dfarq.homeip.net/what-happened-to-compusa/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-compusa) (`dfarq.homeip.net`)
+- [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/) (`refactoringenglish.com`)
