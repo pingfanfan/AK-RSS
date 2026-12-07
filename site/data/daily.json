@@ -1,49 +1,54 @@
 {
-  "generated_at": "2026-12-06T22:06:44Z",
+  "generated_at": "2026-12-07T03:39:14Z",
   "days": [
     {
       "date": "2026-12-06",
-      "total": 7,
+      "total": 10,
       "feeds": [
         "berthub.eu (1)",
+        "computer.rip (1)",
         "daringfireball.net (1)",
         "dfarq.homeip.net (1)",
-        "johndcook.com (1)",
-        "shkspr.mobi (1)",
-        "simonwillison.net (1)"
+        "downtowndougbrown.com (1)",
+        "johndcook.com (1)"
       ],
       "highlights": [
+        "downtowndougbrown.com · Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
         "simonwillison.net · Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
         "daringfireball.net · WorkOS: Internal Apps, Protected From Day One",
         "johndcook.com · Goldilocks and Elliptic Curve Cryptography",
         "shkspr.mobi · Every Book I Read in the Last Year",
-        "dfarq.homeip.net · Running Tenable and Qualys agents together at the same time",
-        "berthub.eu · If Europe does not support the ICC, then what good is Europe?"
+        "dfarq.homeip.net · Running Tenable and Qualys agents together at the same time"
       ],
       "key_points": [
-        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-        "WorkOS: Internal Apps, Protected From Day One",
-        "Goldilocks and Elliptic Curve Cryptography",
-        "Every Book I Read in the Last Year"
-      ],
-      "key_points_zh": [
-        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-        "WorkOS: Internal Apps, Protected From Day One",
-        "Goldilocks and Elliptic Curve Cryptography",
-        "Every Book I Read in the Last Year"
-      ],
-      "key_points_en": [
-        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-        "WorkOS: Internal Apps, Protected From Day One",
-        "Goldilocks and Elliptic Curve Cryptography",
-        "Every Book I Read in the Last Year"
-      ],
-      "tweet_drafts": [
+        "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
         "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
         "WorkOS: Internal Apps, Protected From Day One",
         "Goldilocks and Elliptic Curve Cryptography"
       ],
+      "key_points_zh": [
+        "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
+        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "WorkOS: Internal Apps, Protected From Day One",
+        "Goldilocks and Elliptic Curve Cryptography"
+      ],
+      "key_points_en": [
+        "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
+        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "WorkOS: Internal Apps, Protected From Day One",
+        "Goldilocks and Elliptic Curve Cryptography"
+      ],
+      "tweet_drafts": [
+        "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
+        "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "WorkOS: Internal Apps, Protected From Day One"
+      ],
       "sources": [
+        {
+          "feed_title": "downtowndougbrown.com",
+          "title": "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
+          "link": "https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/"
+        },
         {
           "feed_title": "simonwillison.net",
           "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
@@ -53,33 +58,28 @@
           "feed_title": "daringfireball.net",
           "title": "WorkOS: Internal Apps, Protected From Day One",
           "link": "http://www.workos.com/atlas?utm_source=daringfireball\u0026utm_medium=newsletter\u0026utm_campaign=q42026"
-        },
-        {
-          "feed_title": "johndcook.com",
-          "title": "Goldilocks and Elliptic Curve Cryptography",
-          "link": "https://www.johndcook.com/blog/2026/12/06/ed448/"
         }
       ],
-      "summary_zh": "2026-12-06 技术日报：Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)；WorkOS: Internal Apps, Protected From Day One；Goldilocks and Elliptic Curve Cryptography。",
-      "summary_en": "Daily brief (2026-12-06): Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6); WorkOS: Internal Apps, Protected From Day One; Goldilocks and Elliptic Curve Cryptography.",
+      "summary_zh": "2026-12-06 技术日报：Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?；Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)；WorkOS: Internal Apps, Protected From Day One。",
+      "summary_en": "Daily brief (2026-12-06): Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?; Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6); WorkOS: Internal Apps, Protected From Day",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-06 日报】Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)；WorkOS: Internal Apps, Protected From Day One；Goldilocks and Elliptic Curve Cryptography。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-06): Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6); WorkOS: Internal Apps, Protected From Day One; Goldilocks and Elliptic Curve Cryptography. Actionable takeaways included. What would"
+          "zh": "【2026-12-06 日报】Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?；Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)；WorkOS: Internal Apps, Protected From Day One。我把可执行建议整理",
+          "en": "AK-RSS Daily (2026-12-06): Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?; Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6); WorkOS: Internal Apps, Protected From Day"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-06）\n- Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n- WorkOS: Internal Apps, Protected From Day One\n- Goldilocks and Elliptic Curve Cryptography\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/6/datasette-apps/\n- http://www.workos.com/atlas?utm_source=daringfireball\u0026utm_medium=newsletter\u0026utm_campaign=q42026\n- https://www.johndcook.com/blog/2026/12/06/ed448/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-06)\n- Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n- WorkOS: Internal Apps, Protected From Day One\n- Goldilocks and Elliptic Curve Cryptography\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/6/datasette-apps/\n- http://www.workos.com/atlas?utm_source=daringfireball\u0026utm_medium=newsletter\u0026utm_campaign=q42026\n- https://www.johndcook.com/blog/2026/12/06/ed448/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-06）\n- Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?\n- Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n- WorkOS: Internal Apps, Protected From Day One\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/\n- https://simonwillison.net/2026/Dec/6/datasette-apps/\n- http://www.workos.com/atlas?utm_source=daringfireball\u0026utm_medium=newsletter\u0026utm_campaign=q42026\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-06)\n- Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?\n- Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n- WorkOS: Internal Apps, Protected From Day One\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/\n- https://simonwillison.net/2026/Dec/6/datasette-apps/\n- http://www.workos.com/atlas?utm_source=daringfireball\u0026utm_medium=newsletter\u0026utm_campaign=q42026\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)；WorkOS: Internal Apps, Protected From Day One；Goldilocks and Elliptic Curve Cryptography。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6); WorkOS: Internal Apps, Protected From Day One; Goldilocks and Elliptic Curve Cryptography.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?；Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)；WorkOS: Internal Apps, Protected From Day One。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?; Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6); WorkOS: Internal Apps, Protected From Day One.\nI turned them into an action-ready dail"
         }
       }
     },
     {
       "date": "2026-12-05",
-      "total": 12,
+      "total": 13,
       "feeds": [
         "simonwillison.net (3)",
         "daringfireball.net (2)",
@@ -231,7 +231,7 @@
     },
     {
       "date": "2026-12-03",
-      "total": 13,
+      "total": 14,
       "feeds": [
         "daringfireball.net (2)",
         "johndcook.com (2)",
@@ -242,34 +242,34 @@
       ],
       "highlights": [
         "simonwillison.net · Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "garymarcus.substack.com · Jensen Huang’s timeline may be falling apart",
         "daringfireball.net · Joint Statement on Transition to Post-Quantum Cryptography",
         "devblogs.microsoft.com/oldnewthing · What does Windows “posix-style delete” mean, and how do I get it?",
         "johndcook.com · The rehabilitation of a curve",
-        "borretti.me · The LessWrong House Style",
-        "shkspr.mobi · The Internet of Letterboxes - ZG-102ZM review ★★★☆☆"
+        "borretti.me · The LessWrong House Style"
       ],
       "key_points": [
         "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "Jensen Huang’s timeline may be falling apart",
         "Joint Statement on Transition to Post-Quantum Cryptography",
-        "What does Windows “posix-style delete” mean, and how do I get it?",
-        "The rehabilitation of a curve"
+        "What does Windows “posix-style delete” mean, and how do I get it?"
       ],
       "key_points_zh": [
         "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "Jensen Huang’s timeline may be falling apart",
         "Joint Statement on Transition to Post-Quantum Cryptography",
-        "What does Windows “posix-style delete” mean, and how do I get it?",
-        "The rehabilitation of a curve"
+        "What does Windows “posix-style delete” mean, and how do I get it?"
       ],
       "key_points_en": [
         "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+        "Jensen Huang’s timeline may be falling apart",
         "Joint Statement on Transition to Post-Quantum Cryptography",
-        "What does Windows “posix-style delete” mean, and how do I get it?",
-        "The rehabilitation of a curve"
+        "What does Windows “posix-style delete” mean, and how do I get it?"
       ],
       "tweet_drafts": [
         "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-        "Joint Statement on Transition to Post-Quantum Cryptography",
-        "What does Windows “posix-style delete” mean, and how do I get it?"
+        "Jensen Huang’s timeline may be falling apart",
+        "Joint Statement on Transition to Post-Quantum Cryptography"
       ],
       "sources": [
         {
@@ -278,30 +278,30 @@
           "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
         },
         {
+          "feed_title": "garymarcus.substack.com",
+          "title": "Jensen Huang’s timeline may be falling apart",
+          "link": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling"
+        },
+        {
           "feed_title": "daringfireball.net",
           "title": "Joint Statement on Transition to Post-Quantum Cryptography",
           "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-        },
-        {
-          "feed_title": "devblogs.microsoft.com/oldnewthing",
-          "title": "What does Windows “posix-style delete” mean, and how do I get it?",
-          "link": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/"
         }
       ],
-      "summary_zh": "2026-12-03 技术日报：Creating tables and data entry in Datasette (Datasette Advent Day 3)；Joint Statement on Transition to Post-Quantum Cryptography；What does Windows “posix-style delete” mean, and how do I get it?。",
-      "summary_en": "Daily brief (2026-12-03): Creating tables and data entry in Datasette (Datasette Advent Day 3); Joint Statement on Transition to Post-Quantum Cryptography; What does Windows “posix-style delete” mean, and how do I get it?.",
+      "summary_zh": "2026-12-03 技术日报：Creating tables and data entry in Datasette (Datasette Advent Day 3)；Jensen Huang’s timeline may be falling apart；Joint Statement on Transition to Post-Quantum Cryptography。",
+      "summary_en": "Daily brief (2026-12-03): Creating tables and data entry in Datasette (Datasette Advent Day 3); Jensen Huang’s timeline may be falling apart; Joint Statement on Transition to Post-Quantum Cryptography.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-03 日报】Creating tables and data entry in Datasette (Datasette Advent Day 3)；Joint Statement on Transition to Post-Quantum Cryptography；What does Windows “posix-style delete” mean, and how do I get it?。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-03): Creating tables and data entry in Datasette (Datasette Advent Day 3); Joint Statement on Transition to Post-Quantum Cryptography; What does Windows “posix-style delete” mean, and how do I get it?. Actionable takeaways included. What"
+          "zh": "【2026-12-03 日报】Creating tables and data entry in Datasette (Datasette Advent Day 3)；Jensen Huang’s timeline may be falling apart；Joint Statement on Transition to Post-Quantum Cryptography。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-03): Creating tables and data entry in Datasette (Datasette Advent Day 3); Jensen Huang’s timeline may be falling apart; Joint Statement on Transition to Post-Quantum Cryptography. Actionable takeaways included. What would you ship next?"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-03）\n- Creating tables and data entry in Datasette (Datasette Advent Day 3)\n- Joint Statement on Transition to Post-Quantum Cryptography\n- What does Windows “posix-style delete” mean, and how do I get it?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n- https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-03)\n- Creating tables and data entry in Datasette (Datasette Advent Day 3)\n- Joint Statement on Transition to Post-Quantum Cryptography\n- What does Windows “posix-style delete” mean, and how do I get it?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n- https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-03）\n- Creating tables and data entry in Datasette (Datasette Advent Day 3)\n- Jensen Huang’s timeline may be falling apart\n- Joint Statement on Transition to Post-Quantum Cryptography\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/\n- https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-03)\n- Creating tables and data entry in Datasette (Datasette Advent Day 3)\n- Jensen Huang’s timeline may be falling apart\n- Joint Statement on Transition to Post-Quantum Cryptography\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/\n- https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Creating tables and data entry in Datasette (Datasette Advent Day 3)；Joint Statement on Transition to Post-Quantum Cryptography；What does Windows “posix-style delete” mean, and how do I get it?。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Creating tables and data entry in Datasette (Datasette Advent Day 3); Joint Statement on Transition to Post-Quantum Cryptography; What does Windows “posix-style delete” mean, and how do I get it?.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Creating tables and data entry in Datasette (Datasette Advent Day 3)；Jensen Huang’s timeline may be falling apart；Joint Statement on Transition to Post-Quantum Cryptography。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Creating tables and data entry in Datasette (Datasette Advent Day 3); Jensen Huang’s timeline may be falling apart; Joint Statement on Transition to Post-Quantum Cryptography.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -1462,7 +1462,7 @@
         "daringfireball.net · SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
         "geohot.github.io · My Empire of Sunshine and Roses",
         "wheresyoured.at · The NVIDIA Bubble",
-        "jeffgeerling.com · I joined the NTP Pool, but not with my Stratum 1 Pi"
+        "devblogs.microsoft.com/oldnewthing · In the Microsoft employee price list, why did the BASIC compiler cost less than the BASIC interpreter?"
       ],
       "key_points": [
         "External sandboxes for coding agents",
