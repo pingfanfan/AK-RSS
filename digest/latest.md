@@ -1,12 +1,10 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-08 05:49:29 UTC
+Generated at: 2026-12-08 17:16:52 UTC
 
-- [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) (`simonwillison.net`)
-- [The Raspberry Pi 5 can FINALLY go to sleep](https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/) (`jeffgeerling.com`)
-- [API design note: Avoiding the mutex trap](https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/) (`devblogs.microsoft.com/oldnewthing`)
-- [Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change](https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO) (`daringfireball.net`)
-- [Goldilocks and Solinas Primes](https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/) (`johndcook.com`)
-- [In Defence of Lockfiles](https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html) (`nesbitt.io`)
-- [Netlitics: Mentions for My Netlify Sites](https://blog.jim-nielsen.com/2026/netlitics/) (`blog.jim-nielsen.com`)
-- [advent of places - sugarite canyon](https://computer.rip/2026-12-07-advent-7.html) (`computer.rip`)
+- [Gig Review: BareNaked Ladies - Yuletide Ride London ★★★★⯪](https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/) (`shkspr.mobi`)
+- [Atari’s earnings miss in December 1982](https://dfarq.homeip.net/ataris-earnings-miss-in-december-1982/?utm_source=rss&utm_medium=rss&utm_campaign=ataris-earnings-miss-in-december-1982) (`dfarq.homeip.net`)
+- [Who Paid for Your Assistant's Opinion?](https://simone.org/seeding/) (`simone.org`)
+- [Weekly Update 533: The LifeStance Breach](https://www.troyhunt.com/weekly-update-533/) (`troyhunt.com`)
+- [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can) (`experimental-history.com`)
+- [The Links We Leave Behind](https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/) (`it-notes.dragas.net`)
