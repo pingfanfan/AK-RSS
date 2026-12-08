@@ -1,12 +1,12 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-07 17:40:21 UTC
+Generated at: 2026-12-08 05:49:29 UTC
 
-- [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) (`simonwillison.net`)
-- [We Are Still Trying to Hire Software Engineers](https://idiallo.com/blog/we-are-still-hiring-software-engineers) (`idiallo.com`)
-- [Relentless positivity in big tech companies](https://seangoedecke.com/relentless-positivity-in-big-tech-companies/) (`seangoedecke.com`)
-- [Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪](https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/) (`shkspr.mobi`)
-- [Born Against](https://borretti.me/article/born-against) (`borretti.me`)
-- [Pluralistic: Ben Hatke's "Home/World" (07 Dec 2026)](https://pluralistic.net/2026/12/07/phineas-fogged/) (`pluralistic.net`)
-- [What happened to CompUSA?](https://dfarq.homeip.net/what-happened-to-compusa/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-compusa) (`dfarq.homeip.net`)
-- [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/) (`refactoringenglish.com`)
+- [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) (`simonwillison.net`)
+- [The Raspberry Pi 5 can FINALLY go to sleep](https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/) (`jeffgeerling.com`)
+- [API design note: Avoiding the mutex trap](https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/) (`devblogs.microsoft.com/oldnewthing`)
+- [Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change](https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO) (`daringfireball.net`)
+- [Goldilocks and Solinas Primes](https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/) (`johndcook.com`)
+- [In Defence of Lockfiles](https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html) (`nesbitt.io`)
+- [Netlitics: Mentions for My Netlify Sites](https://blog.jim-nielsen.com/2026/netlitics/) (`blog.jim-nielsen.com`)
+- [advent of places - sugarite canyon](https://computer.rip/2026-12-07-advent-7.html) (`computer.rip`)
