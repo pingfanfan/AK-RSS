@@ -1,79 +1,135 @@
 {
-  "generated_at": "2026-12-09T19:30:40Z",
+  "generated_at": "2026-12-10T08:37:30Z",
   "days": [
     {
-      "date": "2026-12-09",
-      "total": 8,
+      "date": "2026-12-10",
+      "total": 2,
       "feeds": [
-        "daringfireball.net (1)",
-        "dfarq.homeip.net (1)",
-        "johndcook.com (1)",
-        "krebsonsecurity.com (1)",
-        "nesbitt.io (1)",
-        "pluralistic.net (1)"
+        "jeffgeerling.com (1)",
+        "simonwillison.net (1)"
       ],
       "highlights": [
+        "simonwillison.net · Quoting Claude Model 4",
+        "jeffgeerling.com · Can we improve macOS System Settings?"
+      ],
+      "key_points": [
+        "Quoting Claude Model 4",
+        "Can we improve macOS System Settings?"
+      ],
+      "key_points_zh": [
+        "Quoting Claude Model 4",
+        "Can we improve macOS System Settings?"
+      ],
+      "key_points_en": [
+        "Quoting Claude Model 4",
+        "Can we improve macOS System Settings?"
+      ],
+      "tweet_drafts": [
+        "Quoting Claude Model 4",
+        "Can we improve macOS System Settings?"
+      ],
+      "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Quoting Claude Model 4",
+          "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
+        },
+        {
+          "feed_title": "jeffgeerling.com",
+          "title": "Can we improve macOS System Settings?",
+          "link": "https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/"
+        }
+      ],
+      "summary_zh": "2026-12-10 技术日报：Quoting Claude Model 4；Can we improve macOS System Settings?。",
+      "summary_en": "Daily brief (2026-12-10): Quoting Claude Model 4; Can we improve macOS System Settings?.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-10 日报】Quoting Claude Model 4；Can we improve macOS System Settings?。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-10): Quoting Claude Model 4; Can we improve macOS System Settings?. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-10）\n- Quoting Claude Model 4\n- Can we improve macOS System Settings?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/10/claude-model-4/\n- https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-10)\n- Quoting Claude Model 4\n- Can we improve macOS System Settings?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/10/claude-model-4/\n- https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Quoting Claude Model 4；Can we improve macOS System Settings?。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Quoting Claude Model 4; Can we improve macOS System Settings?.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "total": 11,
+      "feeds": [
+        "daringfireball.net (2)",
+        "blog.jim-nielsen.com (1)",
+        "computer.rip (1)",
+        "dfarq.homeip.net (1)",
+        "johndcook.com (1)",
+        "krebsonsecurity.com (1)"
+      ],
+      "highlights": [
+        "daringfireball.net · NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+        "blog.jim-nielsen.com · Becoming",
         "johndcook.com · Completing a partial finite projective plane",
         "shkspr.mobi · Simple Self-Sovereign OpenBadges (V2)",
         "dfarq.homeip.net · VA Linux: The biggest dotcom IPO",
-        "pluralistic.net · Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)",
-        "nesbitt.io · This Week in Source Control: 9 December 2026",
-        "simonwillison.net · datasette 1.0a48"
+        "pluralistic.net · Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)"
       ],
       "key_points": [
+        "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+        "Becoming",
         "Completing a partial finite projective plane",
-        "Simple Self-Sovereign OpenBadges (V2)",
-        "VA Linux: The biggest dotcom IPO",
-        "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)"
+        "Simple Self-Sovereign OpenBadges (V2)"
       ],
       "key_points_zh": [
+        "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+        "Becoming",
         "Completing a partial finite projective plane",
-        "Simple Self-Sovereign OpenBadges (V2)",
-        "VA Linux: The biggest dotcom IPO",
-        "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)"
+        "Simple Self-Sovereign OpenBadges (V2)"
       ],
       "key_points_en": [
+        "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+        "Becoming",
         "Completing a partial finite projective plane",
-        "Simple Self-Sovereign OpenBadges (V2)",
-        "VA Linux: The biggest dotcom IPO",
-        "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)"
+        "Simple Self-Sovereign OpenBadges (V2)"
       ],
       "tweet_drafts": [
-        "Completing a partial finite projective plane",
-        "Simple Self-Sovereign OpenBadges (V2)",
-        "VA Linux: The biggest dotcom IPO"
+        "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+        "Becoming",
+        "Completing a partial finite projective plane"
       ],
       "sources": [
+        {
+          "feed_title": "daringfireball.net",
+          "title": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+          "link": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+        },
+        {
+          "feed_title": "blog.jim-nielsen.com",
+          "title": "Becoming",
+          "link": "https://blog.jim-nielsen.com/2026/becoming/"
+        },
         {
           "feed_title": "johndcook.com",
           "title": "Completing a partial finite projective plane",
           "link": "https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/"
-        },
-        {
-          "feed_title": "shkspr.mobi",
-          "title": "Simple Self-Sovereign OpenBadges (V2)",
-          "link": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/"
-        },
-        {
-          "feed_title": "dfarq.homeip.net",
-          "title": "VA Linux: The biggest dotcom IPO",
-          "link": "https://dfarq.homeip.net/va-linux-the-biggest-dotcom-ipo/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=va-linux-the-biggest-dotcom-ipo"
         }
       ],
-      "summary_zh": "2026-12-09 技术日报：Completing a partial finite projective plane；Simple Self-Sovereign OpenBadges (V2)；VA Linux: The biggest dotcom IPO。",
-      "summary_en": "Daily brief (2026-12-09): Completing a partial finite projective plane; Simple Self-Sovereign OpenBadges (V2); VA Linux: The biggest dotcom IPO.",
+      "summary_zh": "2026-12-09 技术日报：NASA Releases First Photos From Nancy Grace Roman Space Telescope；Becoming；Completing a partial finite projective plane。",
+      "summary_en": "Daily brief (2026-12-09): NASA Releases First Photos From Nancy Grace Roman Space Telescope; Becoming; Completing a partial finite projective plane.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-09 日报】Completing a partial finite projective plane；Simple Self-Sovereign OpenBadges (V2)；VA Linux: The biggest dotcom IPO。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-09): Completing a partial finite projective plane; Simple Self-Sovereign OpenBadges (V2); VA Linux: The biggest dotcom IPO. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-09 日报】NASA Releases First Photos From Nancy Grace Roman Space Telescope；Becoming；Completing a partial finite projective plane。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-09): NASA Releases First Photos From Nancy Grace Roman Space Telescope; Becoming; Completing a partial finite projective plane. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-09）\n- Completing a partial finite projective plane\n- Simple Self-Sovereign OpenBadges (V2)\n- VA Linux: The biggest dotcom IPO\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/\n- https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/\n- https://dfarq.homeip.net/va-linux-the-biggest-dotcom-ipo/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=va-linux-the-biggest-dotcom-ipo\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-09)\n- Completing a partial finite projective plane\n- Simple Self-Sovereign OpenBadges (V2)\n- VA Linux: The biggest dotcom IPO\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/\n- https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/\n- https://dfarq.homeip.net/va-linux-the-biggest-dotcom-ipo/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=va-linux-the-biggest-dotcom-ipo\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-09）\n- NASA Releases First Photos From Nancy Grace Roman Space Telescope\n- Becoming\n- Completing a partial finite projective plane\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://science.nasa.gov/mission/roman-space-telescope/first-images/\n- https://blog.jim-nielsen.com/2026/becoming/\n- https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-09)\n- NASA Releases First Photos From Nancy Grace Roman Space Telescope\n- Becoming\n- Completing a partial finite projective plane\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://science.nasa.gov/mission/roman-space-telescope/first-images/\n- https://blog.jim-nielsen.com/2026/becoming/\n- https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Completing a partial finite projective plane；Simple Self-Sovereign OpenBadges (V2)；VA Linux: The biggest dotcom IPO。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Completing a partial finite projective plane; Simple Self-Sovereign OpenBadges (V2); VA Linux: The biggest dotcom IPO.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：NASA Releases First Photos From Nancy Grace Roman Space Telescope；Becoming；Completing a partial finite projective plane。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: NASA Releases First Photos From Nancy Grace Roman Space Telescope; Becoming; Completing a partial finite projective plane.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -1690,7 +1746,7 @@
         "daringfireball.net · SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
         "geohot.github.io · My Empire of Sunshine and Roses",
         "wheresyoured.at · The NVIDIA Bubble",
-        "jeffgeerling.com · I joined the NTP Pool, but not with my Stratum 1 Pi"
+        "devblogs.microsoft.com/oldnewthing · In the Microsoft employee price list, why did the BASIC compiler cost less than the BASIC interpreter?"
       ],
       "key_points": [
         "External sandboxes for coding agents",
@@ -2202,82 +2258,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：Gemini Decisions API；Apple Shutters Their Longstanding ‘Apple Support Community’；Browse tools.simonwillison.net by tag。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: Gemini Decisions API; Apple Shutters Their Longstanding ‘Apple Support Community’; Browse tools.simonwillison.net by tag.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-10",
-      "total": 19,
-      "feeds": [
-        "daringfireball.net (3)",
-        "johndcook.com (2)",
-        "simonwillison.net (2)",
-        "troyhunt.com (2)",
-        "berthub.eu (1)",
-        "blog.jim-nielsen.com (1)"
-      ],
-      "highlights": [
-        "daringfireball.net · Gary Marcus: ‘Just Say No to Anthropic’s IPO’",
-        "krebsonsecurity.com · Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-        "troyhunt.com · Finally, Payment by Bank Transfer Comes to Have I Been Pwned",
-        "simonwillison.net · llm-gemini 0.36",
-        "berthub.eu · Revisiting Leander v Sweden and Big Brother Watch",
-        "blog.jim-nielsen.com · Making a Website in 2026"
-      ],
-      "key_points": [
-        "Gary Marcus: ‘Just Say No to Anthropic’s IPO’",
-        "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-        "Finally, Payment by Bank Transfer Comes to Have I Been Pwned",
-        "llm-gemini 0.36"
-      ],
-      "key_points_zh": [
-        "Gary Marcus: ‘Just Say No to Anthropic’s IPO’",
-        "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-        "Finally, Payment by Bank Transfer Comes to Have I Been Pwned",
-        "llm-gemini 0.36"
-      ],
-      "key_points_en": [
-        "Gary Marcus: ‘Just Say No to Anthropic’s IPO’",
-        "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-        "Finally, Payment by Bank Transfer Comes to Have I Been Pwned",
-        "llm-gemini 0.36"
-      ],
-      "tweet_drafts": [
-        "Gary Marcus: ‘Just Say No to Anthropic’s IPO’",
-        "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-        "Finally, Payment by Bank Transfer Comes to Have I Been Pwned"
-      ],
-      "sources": [
-        {
-          "feed_title": "daringfireball.net",
-          "title": "Gary Marcus: ‘Just Say No to Anthropic’s IPO’",
-          "link": "https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo?r=3k69a0"
-        },
-        {
-          "feed_title": "krebsonsecurity.com",
-          "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-          "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/"
-        },
-        {
-          "feed_title": "troyhunt.com",
-          "title": "Finally, Payment by Bank Transfer Comes to Have I Been Pwned",
-          "link": "https://www.troyhunt.com/finally-payment-by-bank-transfer-comes-to-have-i-been-pwned/"
-        }
-      ],
-      "summary_zh": "2026-11-10 技术日报：Gary Marcus: ‘Just Say No to Anthropic’s IPO’；Microsoft Fixes Nearly 1,100 Security Vulnerabilities；Finally, Payment by Bank Transfer Comes to Have I Been Pwned。",
-      "summary_en": "Daily brief (2026-11-10): Gary Marcus: ‘Just Say No to Anthropic’s IPO’; Microsoft Fixes Nearly 1,100 Security Vulnerabilities; Finally, Payment by Bank Transfer Comes to Have I Been Pwned.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-10 日报】Gary Marcus: ‘Just Say No to Anthropic’s IPO’；Microsoft Fixes Nearly 1,100 Security Vulnerabilities；Finally, Payment by Bank Transfer Comes to Have I Been Pwned。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-10): Gary Marcus: ‘Just Say No to Anthropic’s IPO’; Microsoft Fixes Nearly 1,100 Security Vulnerabilities; Finally, Payment by Bank Transfer Comes to Have I Been Pwned. Actionable takeaways included. What would you ship next? #AI #Enginee"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-10）\n- Gary Marcus: ‘Just Say No to Anthropic’s IPO’\n- Microsoft Fixes Nearly 1,100 Security Vulnerabilities\n- Finally, Payment by Bank Transfer Comes to Have I Been Pwned\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo?r=3k69a0\n- https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/\n- https://www.troyhunt.com/finally-payment-by-bank-transfer-comes-to-have-i-been-pwned/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-10)\n- Gary Marcus: ‘Just Say No to Anthropic’s IPO’\n- Microsoft Fixes Nearly 1,100 Security Vulnerabilities\n- Finally, Payment by Bank Transfer Comes to Have I Been Pwned\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo?r=3k69a0\n- https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/\n- https://www.troyhunt.com/finally-payment-by-bank-transfer-comes-to-have-i-been-pwned/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：Gary Marcus: ‘Just Say No to Anthropic’s IPO’；Microsoft Fixes Nearly 1,100 Security Vulnerabilities；Finally, Payment by Bank Transfer Comes to Have I Been Pwned。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Gary Marcus: ‘Just Say No to Anthropic’s IPO’; Microsoft Fixes Nearly 1,100 Security Vulnerabilities; Finally, Payment by Bank Transfer Comes to Have I Been Pwned.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
