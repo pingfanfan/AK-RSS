@@ -1,16 +1,16 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-11 02:05:31 UTC
+Generated at: 2026-12-11 22:30:53 UTC
 
-- [Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume/) (`seangoedecke.com`)
-- [Are we ever gonna have open source AI?](https://idiallo.com/byte-size/where-is-open-source-ai) (`idiallo.com`)
-- [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) (`simonwillison.net`)
-- [Why was the undefined opcode fault defined as a fault rather than a trap?](https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/) (`devblogs.microsoft.com/oldnewthing`)
-- [‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) (`daringfireball.net`)
-- [uvx livereload is the easiest server for testing static HTML pages](https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/) (`shkspr.mobi`)
-- [Pluralistic: Swindle or scam (10 Dec 2026)](https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/) (`pluralistic.net`)
-- [The Structure of Technological Search](https://www.construction-physics.com/p/the-structure-of-technological-search) (`construction-physics.com`)
-- [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) (`buttondown.com/hillelwayne`)
-- [Video Toaster introduced December 1990](https://dfarq.homeip.net/video-toaster-introduced-december-1990/?utm_source=rss&utm_medium=rss&utm_campaign=video-toaster-introduced-december-1990) (`dfarq.homeip.net`)
-- [VC isn’t VC anymore — understanding the rise of Cancer Capital](https://www.anildash.com/2026/09/02/cancer-capital/) (`anildash.com`)
-- [advent of places - AT&T searchlight](https://computer.rip/2026-12-10-advent-10.html) (`computer.rip`)
+- [Flashing the NanoVNA DipStick Firmware for a modern VNA UI](https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/) (`jeffgeerling.com`)
+- [‘Rebuild What, Exactly?’](https://samhenri.gold/blog/20261209-rebuild-what-exactly/) (`daringfireball.net`)
+- [Loud](https://idiallo.com/blog/loud) (`idiallo.com`)
+- [Premium: Did SoftBank Work With Alice Huang?](https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/) (`wheresyoured.at`)
+- [This Week on The Analog Antiquarian](https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/) (`filfre.net`)
+- [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/) (`krebsonsecurity.com`)
+- [Simple Self-Sovereign OpenBadges (V3)](https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/) (`shkspr.mobi`)
+- [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) (`matduggan.com`)
+- [65c816 CPU: The chip in the Apple IIgs, SNES, and more](https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more) (`dfarq.homeip.net`)
+- [Package Management Devroom at FOSDEM 2027: Schedule Announced](https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html) (`nesbitt.io`)
+- [Maar waarom toch niet onze cloud?](https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/) (`berthub.eu`)
+- [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) (`simonwillison.net`)
