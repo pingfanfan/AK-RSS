@@ -1,98 +1,163 @@
 {
-  "generated_at": "2026-12-10T08:37:30Z",
+  "generated_at": "2026-12-11T02:05:36Z",
   "days": [
     {
-      "date": "2026-12-10",
-      "total": 2,
+      "date": "2026-12-11",
+      "total": 1,
       "feeds": [
-        "jeffgeerling.com (1)",
-        "simonwillison.net (1)"
+        "seangoedecke.com (1)"
       ],
       "highlights": [
-        "simonwillison.net · Quoting Claude Model 4",
-        "jeffgeerling.com · Can we improve macOS System Settings?"
+        "seangoedecke.com · Software factories should have a low output volume"
       ],
       "key_points": [
-        "Quoting Claude Model 4",
-        "Can we improve macOS System Settings?"
+        "Software factories should have a low output volume"
       ],
       "key_points_zh": [
-        "Quoting Claude Model 4",
-        "Can we improve macOS System Settings?"
+        "Software factories should have a low output volume"
       ],
       "key_points_en": [
-        "Quoting Claude Model 4",
-        "Can we improve macOS System Settings?"
+        "Software factories should have a low output volume"
       ],
       "tweet_drafts": [
-        "Quoting Claude Model 4",
-        "Can we improve macOS System Settings?"
+        "Software factories should have a low output volume"
+      ],
+      "sources": [
+        {
+          "feed_title": "seangoedecke.com",
+          "title": "Software factories should have a low output volume",
+          "link": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/"
+        }
+      ],
+      "summary_zh": "2026-12-11 技术日报：Software factories should have a low output volume。",
+      "summary_en": "Daily brief (2026-12-11): Software factories should have a low output volume.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-11 日报】Software factories should have a low output volume。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-11): Software factories should have a low output volume. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-11）\n- Software factories should have a low output volume\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://seangoedecke.com/software-factories-should-have-a-low-output-volume/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-11)\n- Software factories should have a low output volume\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://seangoedecke.com/software-factories-should-have-a-low-output-volume/\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Software factories should have a low output volume。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Software factories should have a low output volume.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "total": 11,
+      "feeds": [
+        "simonwillison.net (2)",
+        "buttondown.com/hillelwayne (1)",
+        "computer.rip (1)",
+        "construction-physics.com (1)",
+        "daringfireball.net (1)",
+        "dfarq.homeip.net (1)"
+      ],
+      "highlights": [
+        "simonwillison.net · sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "daringfireball.net · ‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+        "idiallo.com · Are we ever gonna have open source AI?",
+        "buttondown.com/hillelwayne · Formal Methods Theater",
+        "construction-physics.com · The Structure of Technological Search",
+        "shkspr.mobi · uvx livereload is the easiest server for testing static HTML pages"
+      ],
+      "key_points": [
+        "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+        "Are we ever gonna have open source AI?",
+        "Formal Methods Theater"
+      ],
+      "key_points_zh": [
+        "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+        "Are we ever gonna have open source AI?",
+        "Formal Methods Theater"
+      ],
+      "key_points_en": [
+        "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+        "Are we ever gonna have open source AI?",
+        "Formal Methods Theater"
+      ],
+      "tweet_drafts": [
+        "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+        "Are we ever gonna have open source AI?"
       ],
       "sources": [
         {
           "feed_title": "simonwillison.net",
-          "title": "Quoting Claude Model 4",
-          "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
+          "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+          "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
         },
         {
-          "feed_title": "jeffgeerling.com",
-          "title": "Can we improve macOS System Settings?",
-          "link": "https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/"
+          "feed_title": "daringfireball.net",
+          "title": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+          "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+        },
+        {
+          "feed_title": "idiallo.com",
+          "title": "Are we ever gonna have open source AI?",
+          "link": "https://idiallo.com/byte-size/where-is-open-source-ai"
         }
       ],
-      "summary_zh": "2026-12-10 技术日报：Quoting Claude Model 4；Can we improve macOS System Settings?。",
-      "summary_en": "Daily brief (2026-12-10): Quoting Claude Model 4; Can we improve macOS System Settings?.",
+      "summary_zh": "2026-12-10 技术日报：sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)；‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’；Are we ever gonna have open source AI?",
+      "summary_en": "Daily brief (2026-12-10): sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10); ‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’; Are we ever gonna have ope",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-10 日报】Quoting Claude Model 4；Can we improve macOS System Settings?。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-10): Quoting Claude Model 4; Can we improve macOS System Settings?. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-10 日报】sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)；‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’；Are we ever gonna have open source AI?。",
+          "en": "AK-RSS Daily (2026-12-10): sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10); ‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’; Are we ever gonna have op"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-10）\n- Quoting Claude Model 4\n- Can we improve macOS System Settings?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/10/claude-model-4/\n- https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-10)\n- Quoting Claude Model 4\n- Can we improve macOS System Settings?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/10/claude-model-4/\n- https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-10）\n- sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)\n- ‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’\n- Are we ever gonna have open source AI?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/\n- https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/\n- https://idiallo.com/byte-size/where-is-open-source-ai\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-10)\n- sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)\n- ‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’\n- Are we ever gonna have open source AI?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/\n- https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/\n- https://idiallo.com/byte-size/where-is-open-source-ai\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Quoting Claude Model 4；Can we improve macOS System Settings?。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Quoting Claude Model 4; Can we improve macOS System Settings?.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)；‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’；Are we ever gonna have open source AI?。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10); ‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’; Are we ever gonna have open source AI?.\nI turned them into an action-r"
         }
       }
     },
     {
       "date": "2026-12-09",
-      "total": 11,
+      "total": 12,
       "feeds": [
         "daringfireball.net (2)",
         "blog.jim-nielsen.com (1)",
         "computer.rip (1)",
+        "devblogs.microsoft.com/oldnewthing (1)",
         "dfarq.homeip.net (1)",
-        "johndcook.com (1)",
-        "krebsonsecurity.com (1)"
+        "johndcook.com (1)"
       ],
       "highlights": [
         "daringfireball.net · NASA Releases First Photos From Nancy Grace Roman Space Telescope",
         "blog.jim-nielsen.com · Becoming",
         "johndcook.com · Completing a partial finite projective plane",
+        "devblogs.microsoft.com/oldnewthing · Why was the undefined opcode fault defined as a fault rather than a trap?",
         "shkspr.mobi · Simple Self-Sovereign OpenBadges (V2)",
-        "dfarq.homeip.net · VA Linux: The biggest dotcom IPO",
-        "pluralistic.net · Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)"
+        "dfarq.homeip.net · VA Linux: The biggest dotcom IPO"
       ],
       "key_points": [
         "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
         "Becoming",
         "Completing a partial finite projective plane",
-        "Simple Self-Sovereign OpenBadges (V2)"
+        "Why was the undefined opcode fault defined as a fault rather than a trap?"
       ],
       "key_points_zh": [
         "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
         "Becoming",
         "Completing a partial finite projective plane",
-        "Simple Self-Sovereign OpenBadges (V2)"
+        "Why was the undefined opcode fault defined as a fault rather than a trap?"
       ],
       "key_points_en": [
         "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
         "Becoming",
         "Completing a partial finite projective plane",
-        "Simple Self-Sovereign OpenBadges (V2)"
+        "Why was the undefined opcode fault defined as a fault rather than a trap?"
       ],
       "tweet_drafts": [
         "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
@@ -1746,7 +1811,7 @@
         "daringfireball.net · SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
         "geohot.github.io · My Empire of Sunshine and Roses",
         "wheresyoured.at · The NVIDIA Bubble",
-        "devblogs.microsoft.com/oldnewthing · In the Microsoft employee price list, why did the BASIC compiler cost less than the BASIC interpreter?"
+        "jeffgeerling.com · I joined the NTP Pool, but not with my Stratum 1 Pi"
       ],
       "key_points": [
         "External sandboxes for coding agents",
@@ -2182,82 +2247,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：llm-gemini 0.37；Jensen Huang Agrees to Testify Before Congress, But Not Publicly (Yet)；Scott Colom Flips Mississippi。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: llm-gemini 0.37; Jensen Huang Agrees to Testify Before Congress, But Not Publicly (Yet); Scott Colom Flips Mississippi.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-11",
-      "total": 13,
-      "feeds": [
-        "simonwillison.net (2)",
-        "borretti.me (1)",
-        "daringfireball.net (1)",
-        "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)",
-        "eli.thegreenplace.net (1)"
-      ],
-      "highlights": [
-        "simonwillison.net · Gemini Decisions API",
-        "daringfireball.net · Apple Shutters Their Longstanding ‘Apple Support Community’",
-        "simonwillison.net · Browse tools.simonwillison.net by tag",
-        "terriblesoftware.org · Why Am I So Tired If AI Is Doing All the Work?",
-        "krebsonsecurity.com · Who Runs the Ransomware Group Qilin?",
-        "devblogs.microsoft.com/oldnewthing · I didn’t write a program with emoji, but I did use a control character"
-      ],
-      "key_points": [
-        "Gemini Decisions API",
-        "Apple Shutters Their Longstanding ‘Apple Support Community’",
-        "Browse tools.simonwillison.net by tag",
-        "Why Am I So Tired If AI Is Doing All the Work?"
-      ],
-      "key_points_zh": [
-        "Gemini Decisions API",
-        "Apple Shutters Their Longstanding ‘Apple Support Community’",
-        "Browse tools.simonwillison.net by tag",
-        "Why Am I So Tired If AI Is Doing All the Work?"
-      ],
-      "key_points_en": [
-        "Gemini Decisions API",
-        "Apple Shutters Their Longstanding ‘Apple Support Community’",
-        "Browse tools.simonwillison.net by tag",
-        "Why Am I So Tired If AI Is Doing All the Work?"
-      ],
-      "tweet_drafts": [
-        "Gemini Decisions API",
-        "Apple Shutters Their Longstanding ‘Apple Support Community’",
-        "Browse tools.simonwillison.net by tag"
-      ],
-      "sources": [
-        {
-          "feed_title": "simonwillison.net",
-          "title": "Gemini Decisions API",
-          "link": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "Apple Shutters Their Longstanding ‘Apple Support Community’",
-          "link": "https://sixcolors.com/link/2026/11/ding-dong-the-apple-support-community-is-dead/"
-        },
-        {
-          "feed_title": "simonwillison.net",
-          "title": "Browse tools.simonwillison.net by tag",
-          "link": "https://simonwillison.net/2026/Nov/11/tools-tags/"
-        }
-      ],
-      "summary_zh": "2026-11-11 技术日报：Gemini Decisions API；Apple Shutters Their Longstanding ‘Apple Support Community’；Browse tools.simonwillison.net by tag。",
-      "summary_en": "Daily brief (2026-11-11): Gemini Decisions API; Apple Shutters Their Longstanding ‘Apple Support Community’; Browse tools.simonwillison.net by tag.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-11 日报】Gemini Decisions API；Apple Shutters Their Longstanding ‘Apple Support Community’；Browse tools.simonwillison.net by tag。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-11): Gemini Decisions API; Apple Shutters Their Longstanding ‘Apple Support Community’; Browse tools.simonwillison.net by tag. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-11）\n- Gemini Decisions API\n- Apple Shutters Their Longstanding ‘Apple Support Community’\n- Browse tools.simonwillison.net by tag\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Nov/11/gemini-decisions-api/\n- https://sixcolors.com/link/2026/11/ding-dong-the-apple-support-community-is-dead/\n- https://simonwillison.net/2026/Nov/11/tools-tags/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-11)\n- Gemini Decisions API\n- Apple Shutters Their Longstanding ‘Apple Support Community’\n- Browse tools.simonwillison.net by tag\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Nov/11/gemini-decisions-api/\n- https://sixcolors.com/link/2026/11/ding-dong-the-apple-support-community-is-dead/\n- https://simonwillison.net/2026/Nov/11/tools-tags/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：Gemini Decisions API；Apple Shutters Their Longstanding ‘Apple Support Community’；Browse tools.simonwillison.net by tag。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Gemini Decisions API; Apple Shutters Their Longstanding ‘Apple Support Community’; Browse tools.simonwillison.net by tag.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
