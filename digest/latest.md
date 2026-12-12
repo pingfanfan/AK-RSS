@@ -1,16 +1,14 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-11 22:30:53 UTC
+Generated at: 2026-12-12 21:07:33 UTC
 
-- [Flashing the NanoVNA DipStick Firmware for a modern VNA UI](https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/) (`jeffgeerling.com`)
-- [‘Rebuild What, Exactly?’](https://samhenri.gold/blog/20261209-rebuild-what-exactly/) (`daringfireball.net`)
-- [Loud](https://idiallo.com/blog/loud) (`idiallo.com`)
-- [Premium: Did SoftBank Work With Alice Huang?](https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/) (`wheresyoured.at`)
-- [This Week on The Analog Antiquarian](https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/) (`filfre.net`)
-- [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/) (`krebsonsecurity.com`)
-- [Simple Self-Sovereign OpenBadges (V3)](https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/) (`shkspr.mobi`)
-- [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) (`matduggan.com`)
-- [65c816 CPU: The chip in the Apple IIgs, SNES, and more](https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more) (`dfarq.homeip.net`)
-- [Package Management Devroom at FOSDEM 2027: Schedule Announced](https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html) (`nesbitt.io`)
-- [Maar waarom toch niet onze cloud?](https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/) (`berthub.eu`)
-- [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) (`simonwillison.net`)
+- [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) (`simonwillison.net`)
+- [SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/) (`daringfireball.net`)
+- [Debugging Routers](https://lucumr.pocoo.org/2026/12/12/debugging-routers/) (`lucumr.pocoo.org`)
+- [Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★](https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/) (`shkspr.mobi`)
+- [Reading List 12/12/26](https://www.construction-physics.com/p/reading-list-121226) (`construction-physics.com`)
+- [This Week in Package Management: 12 December 2026](https://nesbitt.io/2026/12/12/this-week-in-package-management.html) (`nesbitt.io`)
+- [Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)](https://pluralistic.net/2026/12/12/vaderism/) (`pluralistic.net`)
+- [Rebuilding Dallas DS1287 and similar RTC modules](https://dfarq.homeip.net/rebuilding-dallas-ds1287-and-similar-rtc-modules/?utm_source=rss&utm_medium=rss&utm_campaign=rebuilding-dallas-ds1287-and-similar-rtc-modules) (`dfarq.homeip.net`)
+- [re: Infecting](https://blog.jim-nielsen.com/2026/re-infecting/) (`blog.jim-nielsen.com`)
+- [advent of places - the monarch pass tram](https://computer.rip/2026-12-11-advent-11.html) (`computer.rip`)
