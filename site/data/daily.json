@@ -1,61 +1,92 @@
 {
-  "generated_at": "2026-12-13T09:11:05Z",
+  "generated_at": "2026-12-14T01:10:06Z",
   "days": [
     {
       "date": "2026-12-13",
-      "total": 1,
+      "total": 7,
       "feeds": [
-        "seangoedecke.com (1)"
+        "computer.rip (1)",
+        "dfarq.homeip.net (1)",
+        "lucumr.pocoo.org (1)",
+        "seangoedecke.com (1)",
+        "shkspr.mobi (1)",
+        "simonwillison.net (1)"
       ],
       "highlights": [
+        "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "shkspr.mobi · RSS to LinkedIn",
+        "dfarq.homeip.net · Connect electric train track easily with simple tools",
+        "computer.rip · advent of places - sun sites",
+        "lucumr.pocoo.org · A Language For Nobody",
         "seangoedecke.com · Software bugs are socially constructed"
       ],
       "key_points": [
-        "Software bugs are socially constructed"
+        "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "RSS to LinkedIn",
+        "Connect electric train track easily with simple tools",
+        "advent of places - sun sites"
       ],
       "key_points_zh": [
-        "Software bugs are socially constructed"
+        "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "RSS to LinkedIn",
+        "Connect electric train track easily with simple tools",
+        "advent of places - sun sites"
       ],
       "key_points_en": [
-        "Software bugs are socially constructed"
+        "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "RSS to LinkedIn",
+        "Connect electric train track easily with simple tools",
+        "advent of places - sun sites"
       ],
       "tweet_drafts": [
-        "Software bugs are socially constructed"
+        "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "RSS to LinkedIn",
+        "Connect electric train track easily with simple tools"
       ],
       "sources": [
         {
-          "feed_title": "seangoedecke.com",
-          "title": "Software bugs are socially constructed",
-          "link": "https://seangoedecke.com/software-bugs-are-socially-constructed/"
+          "feed_title": "simonwillison.net",
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+        },
+        {
+          "feed_title": "shkspr.mobi",
+          "title": "RSS to LinkedIn",
+          "link": "https://shkspr.mobi/blog/2026/12/rss-to-linkedin/"
+        },
+        {
+          "feed_title": "dfarq.homeip.net",
+          "title": "Connect electric train track easily with simple tools",
+          "link": "https://dfarq.homeip.net/connect-electric-train-track-easily-with-simple-tools/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=connect-electric-train-track-easily-with-simple-tools"
         }
       ],
-      "summary_zh": "2026-12-13 技术日报：Software bugs are socially constructed。",
-      "summary_en": "Daily brief (2026-12-13): Software bugs are socially constructed.",
+      "summary_zh": "2026-12-13 技术日报：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)；RSS to LinkedIn；Connect electric train track easily with simple tools。",
+      "summary_en": "Daily brief (2026-12-13): shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13); RSS to LinkedIn; Connect electric train track easily with simple tools.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-13 日报】Software bugs are socially constructed。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-13): Software bugs are socially constructed. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-13 日报】shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)；RSS to LinkedIn；Connect electric train track easily with simple tools。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-13): shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13); RSS to LinkedIn; Connect electric train track easily with simple tools. Actionable takeaways included. What would you ship next? #AI #Engineering"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-13）\n- Software bugs are socially constructed\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://seangoedecke.com/software-bugs-are-socially-constructed/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-13)\n- Software bugs are socially constructed\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://seangoedecke.com/software-bugs-are-socially-constructed/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-13）\n- shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)\n- RSS to LinkedIn\n- Connect electric train track easily with simple tools\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/13/shot-scraper-video/\n- https://shkspr.mobi/blog/2026/12/rss-to-linkedin/\n- https://dfarq.homeip.net/connect-electric-train-track-easily-with-simple-tools/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=connect-electric-train-track-easily-with-simple-tools\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-13)\n- shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)\n- RSS to LinkedIn\n- Connect electric train track easily with simple tools\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/13/shot-scraper-video/\n- https://shkspr.mobi/blog/2026/12/rss-to-linkedin/\n- https://dfarq.homeip.net/connect-electric-train-track-easily-with-simple-tools/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=connect-electric-train-track-easily-with-simple-tools\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Software bugs are socially constructed。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Software bugs are socially constructed.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)；RSS to LinkedIn；Connect electric train track easily with simple tools。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13); RSS to LinkedIn; Connect electric train track easily with simple tools.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
     {
       "date": "2026-12-12",
-      "total": 11,
+      "total": 12,
       "feeds": [
         "daringfireball.net (2)",
         "computer.rip (1)",
         "construction-physics.com (1)",
         "dfarq.homeip.net (1)",
         "johndcook.com (1)",
-        "lucumr.pocoo.org (1)"
+        "jyn.dev (1)"
       ],
       "highlights": [
         "simonwillison.net · Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -137,27 +168,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "idiallo.com · Loud",
         "blog.jim-nielsen.com · re: Infecting",
+        "idiallo.com · Loud",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -1963,7 +1994,7 @@
         "daringfireball.net · SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
         "geohot.github.io · My Empire of Sunshine and Roses",
         "wheresyoured.at · The NVIDIA Bubble",
-        "devblogs.microsoft.com/oldnewthing · In the Microsoft employee price list, why did the BASIC compiler cost less than the BASIC interpreter?"
+        "jeffgeerling.com · I joined the NTP Pool, but not with my Stratum 1 Pi"
       ],
       "key_points": [
         "External sandboxes for coding agents",
