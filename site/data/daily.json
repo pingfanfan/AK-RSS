@@ -1,47 +1,168 @@
 {
-  "generated_at": "2026-12-14T23:39:35Z",
+  "generated_at": "2026-12-16T01:39:12Z",
   "days": [
     {
+      "date": "2026-12-16",
+      "total": 1,
+      "feeds": [
+        "johndcook.com (1)"
+      ],
+      "highlights": [
+        "johndcook.com · New discrete logarithm algorithm for elliptic curves"
+      ],
+      "key_points": [
+        "New discrete logarithm algorithm for elliptic curves"
+      ],
+      "key_points_zh": [
+        "New discrete logarithm algorithm for elliptic curves"
+      ],
+      "key_points_en": [
+        "New discrete logarithm algorithm for elliptic curves"
+      ],
+      "tweet_drafts": [
+        "New discrete logarithm algorithm for elliptic curves"
+      ],
+      "sources": [
+        {
+          "feed_title": "johndcook.com",
+          "title": "New discrete logarithm algorithm for elliptic curves",
+          "link": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/"
+        }
+      ],
+      "summary_zh": "2026-12-16 技术日报：New discrete logarithm algorithm for elliptic curves。",
+      "summary_en": "Daily brief (2026-12-16): New discrete logarithm algorithm for elliptic curves.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-16 日报】New discrete logarithm algorithm for elliptic curves。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-16): New discrete logarithm algorithm for elliptic curves. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-16）\n- New discrete logarithm algorithm for elliptic curves\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-16)\n- New discrete logarithm algorithm for elliptic curves\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：New discrete logarithm algorithm for elliptic curves。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: New discrete logarithm algorithm for elliptic curves.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "total": 9,
+      "feeds": [
+        "blog.jim-nielsen.com (1)",
+        "daringfireball.net (1)",
+        "dfarq.homeip.net (1)",
+        "geohot.github.io (1)",
+        "pluralistic.net (1)",
+        "shkspr.mobi (1)"
+      ],
+      "highlights": [
+        "simonwillison.net · Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "pluralistic.net · Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+        "daringfireball.net · Apple Begins Mac Mini Final Assembly in Houston",
+        "blog.jim-nielsen.com · re: Motivated Explanations",
+        "wheresyoured.at · SkyVault Doesn't Want You Reading This Article",
+        "troyhunt.com · Introducing Pwned Rewind: Your Data Breach History in Review"
+      ],
+      "key_points": [
+        "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+        "Apple Begins Mac Mini Final Assembly in Houston",
+        "re: Motivated Explanations"
+      ],
+      "key_points_zh": [
+        "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+        "Apple Begins Mac Mini Final Assembly in Houston",
+        "re: Motivated Explanations"
+      ],
+      "key_points_en": [
+        "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+        "Apple Begins Mac Mini Final Assembly in Houston",
+        "re: Motivated Explanations"
+      ],
+      "tweet_drafts": [
+        "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+        "Apple Begins Mac Mini Final Assembly in Houston"
+      ],
+      "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+        },
+        {
+          "feed_title": "pluralistic.net",
+          "title": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+          "link": "https://pluralistic.net/2026/12/15/hoa/"
+        },
+        {
+          "feed_title": "daringfireball.net",
+          "title": "Apple Begins Mac Mini Final Assembly in Houston",
+          "link": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+        }
+      ],
+      "summary_zh": "2026-12-15 技术日报：Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)；Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)；Apple Begins Mac Mini Final Assembly in Houston。",
+      "summary_en": "Daily brief (2026-12-15): Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15); Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026); Apple Begins Mac Mini Final Assembly in Houston.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-15 日报】Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)；Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)；Apple Begins Mac Mini Final Assembly in Houston。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程",
+          "en": "AK-RSS Daily (2026-12-15): Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15); Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026); Apple Begins Mac Mini Final Assembly in Houston. Actionable takeaw"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-15）\n- Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)\n- Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)\n- Apple Begins Mac Mini Final Assembly in Houston\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/\n- https://pluralistic.net/2026/12/15/hoa/\n- https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-15)\n- Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)\n- Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)\n- Apple Begins Mac Mini Final Assembly in Houston\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/\n- https://pluralistic.net/2026/12/15/hoa/\n- https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)；Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)；Apple Begins Mac Mini Final Assembly in Houston。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15); Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026); Apple Begins Mac Mini Final Assembly in Houston.\nI turned them into an action-ready daily brief you can use rig"
+        }
+      }
+    },
+    {
       "date": "2026-12-14",
-      "total": 12,
+      "total": 14,
       "feeds": [
         "abortretry.fail (1)",
         "daringfireball.net (1)",
+        "devblogs.microsoft.com/oldnewthing (1)",
         "dfarq.homeip.net (1)",
         "dynomight.net (1)",
-        "it-notes.dragas.net (1)",
-        "jeffgeerling.com (1)"
+        "entropicthoughts.com (1)"
       ],
       "highlights": [
         "simonwillison.net · Quoting Sarah Drasner",
+        "entropicthoughts.com · LLMs set alert thresholds",
         "jeffgeerling.com · The Xserve RAID Battery Module has an iBook G3 battery inside",
         "daringfireball.net · Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
         "matduggan.com · How Can I Prove This Wasn’t Written by an LLM?",
-        "pluralistic.net · Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
-        "johndcook.com · Asymptotic of Asymptotic Coefficients"
+        "pluralistic.net · Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)"
       ],
       "key_points": [
         "Quoting Sarah Drasner",
+        "LLMs set alert thresholds",
         "The Xserve RAID Battery Module has an iBook G3 battery inside",
-        "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
-        "How Can I Prove This Wasn’t Written by an LLM?"
+        "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’"
       ],
       "key_points_zh": [
         "Quoting Sarah Drasner",
+        "LLMs set alert thresholds",
         "The Xserve RAID Battery Module has an iBook G3 battery inside",
-        "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
-        "How Can I Prove This Wasn’t Written by an LLM?"
+        "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’"
       ],
       "key_points_en": [
         "Quoting Sarah Drasner",
+        "LLMs set alert thresholds",
         "The Xserve RAID Battery Module has an iBook G3 battery inside",
-        "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
-        "How Can I Prove This Wasn’t Written by an LLM?"
+        "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’"
       ],
       "tweet_drafts": [
         "Quoting Sarah Drasner",
-        "The Xserve RAID Battery Module has an iBook G3 battery inside",
-        "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’"
+        "LLMs set alert thresholds",
+        "The Xserve RAID Battery Module has an iBook G3 battery inside"
       ],
       "sources": [
         {
@@ -50,30 +171,30 @@
           "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
         },
         {
+          "feed_title": "entropicthoughts.com",
+          "title": "LLMs set alert thresholds",
+          "link": "https://entropicthoughts.com/llms-set-alert-thresholds"
+        },
+        {
           "feed_title": "jeffgeerling.com",
           "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
           "link": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
-          "link": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
         }
       ],
-      "summary_zh": "2026-12-14 技术日报：Quoting Sarah Drasner；The Xserve RAID Battery Module has an iBook G3 battery inside；Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’。",
-      "summary_en": "Daily brief (2026-12-14): Quoting Sarah Drasner; The Xserve RAID Battery Module has an iBook G3 battery inside; Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’.",
+      "summary_zh": "2026-12-14 技术日报：Quoting Sarah Drasner；LLMs set alert thresholds；The Xserve RAID Battery Module has an iBook G3 battery inside。",
+      "summary_en": "Daily brief (2026-12-14): Quoting Sarah Drasner; LLMs set alert thresholds; The Xserve RAID Battery Module has an iBook G3 battery inside.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-14 日报】Quoting Sarah Drasner；The Xserve RAID Battery Module has an iBook G3 battery inside；Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-14): Quoting Sarah Drasner; The Xserve RAID Battery Module has an iBook G3 battery inside; Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’. Actionable takeaways included. What would you ship next"
+          "zh": "【2026-12-14 日报】Quoting Sarah Drasner；LLMs set alert thresholds；The Xserve RAID Battery Module has an iBook G3 battery inside。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-14): Quoting Sarah Drasner; LLMs set alert thresholds; The Xserve RAID Battery Module has an iBook G3 battery inside. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-14）\n- Quoting Sarah Drasner\n- The Xserve RAID Battery Module has an iBook G3 battery inside\n- Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/14/sarah-drasner/\n- https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/\n- https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-14)\n- Quoting Sarah Drasner\n- The Xserve RAID Battery Module has an iBook G3 battery inside\n- Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/14/sarah-drasner/\n- https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/\n- https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-14）\n- Quoting Sarah Drasner\n- LLMs set alert thresholds\n- The Xserve RAID Battery Module has an iBook G3 battery inside\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/14/sarah-drasner/\n- https://entropicthoughts.com/llms-set-alert-thresholds\n- https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-14)\n- Quoting Sarah Drasner\n- LLMs set alert thresholds\n- The Xserve RAID Battery Module has an iBook G3 battery inside\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/14/sarah-drasner/\n- https://entropicthoughts.com/llms-set-alert-thresholds\n- https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Quoting Sarah Drasner；The Xserve RAID Battery Module has an iBook G3 battery inside；Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Quoting Sarah Drasner; The Xserve RAID Battery Module has an iBook G3 battery inside; Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Quoting Sarah Drasner；LLMs set alert thresholds；The Xserve RAID Battery Module has an iBook G3 battery inside。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Quoting Sarah Drasner; LLMs set alert thresholds; The Xserve RAID Battery Module has an iBook G3 battery inside.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -92,27 +213,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "xeiaso.net · Bullying works",
         "seangoedecke.com · Software bugs are socially constructed",
+        "xeiaso.net · Bullying works",
         "computer.rip · advent of places - sun sites"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "Software bugs are socially constructed"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "Software bugs are socially constructed"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "Software bugs are socially constructed"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -244,27 +365,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "blog.jim-nielsen.com · re: Infecting",
         "idiallo.com · Loud",
+        "blog.jim-nielsen.com · re: Infecting",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -2070,7 +2191,7 @@
         "daringfireball.net · SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
         "geohot.github.io · My Empire of Sunshine and Roses",
         "wheresyoured.at · The NVIDIA Bubble",
-        "jeffgeerling.com · I joined the NTP Pool, but not with my Stratum 1 Pi"
+        "devblogs.microsoft.com/oldnewthing · In the Microsoft employee price list, why did the BASIC compiler cost less than the BASIC interpreter?"
       ],
       "key_points": [
         "External sandboxes for coding agents",
@@ -2126,158 +2247,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：External sandboxes for coding agents；GPT‑6.2 Astra and GPT‑6.2 Sol；SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: External sandboxes for coding agents; GPT‑6.2 Astra and GPT‑6.2 Sol; SetShot 1.0 (and a Personal Tale of Defaults System Spelunking).\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "total": 11,
-      "feeds": [
-        "johndcook.com (2)",
-        "daringfireball.net (1)",
-        "dfarq.homeip.net (1)",
-        "dwarkesh.com (1)",
-        "entropicthoughts.com (1)",
-        "geohot.github.io (1)"
-      ],
-      "highlights": [
-        "daringfireball.net · [Sponsor] Ivy: The To-do List That Ends",
-        "entropicthoughts.com · Stacked diffs with Maiao",
-        "dwarkesh.com · Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
-        "micahflee.com · Here's how anyone can easily use private, open weight models",
-        "geohot.github.io · My Empire of Dirt",
-        "johndcook.com · Taxis and hash functions"
-      ],
-      "key_points": [
-        "[Sponsor] Ivy: The To-do List That Ends",
-        "Stacked diffs with Maiao",
-        "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
-        "Here's how anyone can easily use private, open weight models"
-      ],
-      "key_points_zh": [
-        "[Sponsor] Ivy: The To-do List That Ends",
-        "Stacked diffs with Maiao",
-        "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
-        "Here's how anyone can easily use private, open weight models"
-      ],
-      "key_points_en": [
-        "[Sponsor] Ivy: The To-do List That Ends",
-        "Stacked diffs with Maiao",
-        "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
-        "Here's how anyone can easily use private, open weight models"
-      ],
-      "tweet_drafts": [
-        "[Sponsor] Ivy: The To-do List That Ends",
-        "Stacked diffs with Maiao",
-        "Paul Christiano – We could be 12 months away from AIs that can overthrow the government"
-      ],
-      "sources": [
-        {
-          "feed_title": "daringfireball.net",
-          "title": "[Sponsor] Ivy: The To-do List That Ends",
-          "link": "https://apps.apple.com/app/apple-store/id6747921058?pt=1363339\u0026ct=Daring-Fireball-Post\u0026mt=8"
-        },
-        {
-          "feed_title": "entropicthoughts.com",
-          "title": "Stacked diffs with Maiao",
-          "link": "https://entropicthoughts.com/stacked-diffs-with-maiao"
-        },
-        {
-          "feed_title": "dwarkesh.com",
-          "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
-          "link": "https://www.dwarkesh.com/p/paul-christiano-2"
-        }
-      ],
-      "summary_zh": "2026-11-16 技术日报：[Sponsor] Ivy: The To-do List That Ends；Stacked diffs with Maiao；Paul Christiano – We could be 12 months away from AIs that can overthrow the government。",
-      "summary_en": "Daily brief (2026-11-16): [Sponsor] Ivy: The To-do List That Ends; Stacked diffs with Maiao; Paul Christiano – We could be 12 months away from AIs that can overthrow the government.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-16 日报】[Sponsor] Ivy: The To-do List That Ends；Stacked diffs with Maiao；Paul Christiano – We could be 12 months away from AIs that can overthrow the government。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-16): [Sponsor] Ivy: The To-do List That Ends; Stacked diffs with Maiao; Paul Christiano – We could be 12 months away from AIs that can overthrow the government. Actionable takeaways included. What would you ship next? #AI #Engineering #Bu"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-16）\n- [Sponsor] Ivy: The To-do List That Ends\n- Stacked diffs with Maiao\n- Paul Christiano – We could be 12 months away from AIs that can overthrow the government\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://apps.apple.com/app/apple-store/id6747921058?pt=1363339\u0026ct=Daring-Fireball-Post\u0026mt=8\n- https://entropicthoughts.com/stacked-diffs-with-maiao\n- https://www.dwarkesh.com/p/paul-christiano-2\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-16)\n- [Sponsor] Ivy: The To-do List That Ends\n- Stacked diffs with Maiao\n- Paul Christiano – We could be 12 months away from AIs that can overthrow the government\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://apps.apple.com/app/apple-store/id6747921058?pt=1363339\u0026ct=Daring-Fireball-Post\u0026mt=8\n- https://entropicthoughts.com/stacked-diffs-with-maiao\n- https://www.dwarkesh.com/p/paul-christiano-2\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：[Sponsor] Ivy: The To-do List That Ends；Stacked diffs with Maiao；Paul Christiano – We could be 12 months away from AIs that can overthrow the government。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: [Sponsor] Ivy: The To-do List That Ends; Stacked diffs with Maiao; Paul Christiano – We could be 12 months away from AIs that can overthrow the government.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "total": 6,
-      "feeds": [
-        "borretti.me (1)",
-        "daringfireball.net (1)",
-        "dfarq.homeip.net (1)",
-        "shkspr.mobi (1)",
-        "simonwillison.net (1)",
-        "steveblank.com (1)"
-      ],
-      "highlights": [
-        "simonwillison.net · datasette-maplibre 0.1a0",
-        "steveblank.com · What’s Next For Nvidia?",
-        "daringfireball.net · The Legion of PCAST",
-        "borretti.me · ASI as a Black Box",
-        "shkspr.mobi · Variable Electricity Pricing - the Highs and the Lows",
-        "dfarq.homeip.net · Date codes on cardboard boxes"
-      ],
-      "key_points": [
-        "datasette-maplibre 0.1a0",
-        "What’s Next For Nvidia?",
-        "The Legion of PCAST",
-        "ASI as a Black Box"
-      ],
-      "key_points_zh": [
-        "datasette-maplibre 0.1a0",
-        "What’s Next For Nvidia?",
-        "The Legion of PCAST",
-        "ASI as a Black Box"
-      ],
-      "key_points_en": [
-        "datasette-maplibre 0.1a0",
-        "What’s Next For Nvidia?",
-        "The Legion of PCAST",
-        "ASI as a Black Box"
-      ],
-      "tweet_drafts": [
-        "datasette-maplibre 0.1a0",
-        "What’s Next For Nvidia?",
-        "The Legion of PCAST"
-      ],
-      "sources": [
-        {
-          "feed_title": "simonwillison.net",
-          "title": "datasette-maplibre 0.1a0",
-          "link": "https://simonwillison.net/2026/Nov/15/datasette-maplibre/"
-        },
-        {
-          "feed_title": "steveblank.com",
-          "title": "What’s Next For Nvidia?",
-          "link": "https://steveblank.com/2026/11/15/whats-next-for-nvidia/"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "The Legion of PCAST",
-          "link": "https://www.whitehouse.gov/ostp/presidents-council-of-advisors-on-science-and-technology/"
-        }
-      ],
-      "summary_zh": "2026-11-15 技术日报：datasette-maplibre 0.1a0；What’s Next For Nvidia?；The Legion of PCAST。",
-      "summary_en": "Daily brief (2026-11-15): datasette-maplibre 0.1a0; What’s Next For Nvidia?; The Legion of PCAST.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-15 日报】datasette-maplibre 0.1a0；What’s Next For Nvidia?；The Legion of PCAST。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-15): datasette-maplibre 0.1a0; What’s Next For Nvidia?; The Legion of PCAST. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-15）\n- datasette-maplibre 0.1a0\n- What’s Next For Nvidia?\n- The Legion of PCAST\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Nov/15/datasette-maplibre/\n- https://steveblank.com/2026/11/15/whats-next-for-nvidia/\n- https://www.whitehouse.gov/ostp/presidents-council-of-advisors-on-science-and-technology/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-15)\n- datasette-maplibre 0.1a0\n- What’s Next For Nvidia?\n- The Legion of PCAST\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Nov/15/datasette-maplibre/\n- https://steveblank.com/2026/11/15/whats-next-for-nvidia/\n- https://www.whitehouse.gov/ostp/presidents-council-of-advisors-on-science-and-technology/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：datasette-maplibre 0.1a0；What’s Next For Nvidia?；The Legion of PCAST。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: datasette-maplibre 0.1a0; What’s Next For Nvidia?; The Legion of PCAST.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
