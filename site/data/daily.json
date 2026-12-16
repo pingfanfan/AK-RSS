@@ -1,61 +1,92 @@
 {
-  "generated_at": "2026-12-16T01:39:12Z",
+  "generated_at": "2026-12-16T16:22:25Z",
   "days": [
     {
       "date": "2026-12-16",
-      "total": 1,
+      "total": 8,
       "feeds": [
-        "johndcook.com (1)"
+        "berthub.eu (1)",
+        "dfarq.homeip.net (1)",
+        "jeffgeerling.com (1)",
+        "johndcook.com (1)",
+        "krebsonsecurity.com (1)",
+        "nesbitt.io (1)"
       ],
       "highlights": [
-        "johndcook.com · New discrete logarithm algorithm for elliptic curves"
+        "shkspr.mobi · Variable Tab Widths in Pure CSS",
+        "dfarq.homeip.net · What happened to 3dfx",
+        "nesbitt.io · This Week in Source Control: 16 December 2026",
+        "berthub.eu · Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
+        "simonwillison.net · datasette 1.0a49",
+        "jeffgeerling.com · macOS 27 runs on Raspberry Pi 5 (bare metal XNU)"
       ],
       "key_points": [
-        "New discrete logarithm algorithm for elliptic curves"
+        "Variable Tab Widths in Pure CSS",
+        "What happened to 3dfx",
+        "This Week in Source Control: 16 December 2026",
+        "Handen uit de mouwen, voordat we compleet de moeder gehackt worden"
       ],
       "key_points_zh": [
-        "New discrete logarithm algorithm for elliptic curves"
+        "Variable Tab Widths in Pure CSS",
+        "What happened to 3dfx",
+        "This Week in Source Control: 16 December 2026",
+        "Handen uit de mouwen, voordat we compleet de moeder gehackt worden"
       ],
       "key_points_en": [
-        "New discrete logarithm algorithm for elliptic curves"
+        "Variable Tab Widths in Pure CSS",
+        "What happened to 3dfx",
+        "This Week in Source Control: 16 December 2026",
+        "Handen uit de mouwen, voordat we compleet de moeder gehackt worden"
       ],
       "tweet_drafts": [
-        "New discrete logarithm algorithm for elliptic curves"
+        "Variable Tab Widths in Pure CSS",
+        "What happened to 3dfx",
+        "This Week in Source Control: 16 December 2026"
       ],
       "sources": [
         {
-          "feed_title": "johndcook.com",
-          "title": "New discrete logarithm algorithm for elliptic curves",
-          "link": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/"
+          "feed_title": "shkspr.mobi",
+          "title": "Variable Tab Widths in Pure CSS",
+          "link": "https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/"
+        },
+        {
+          "feed_title": "dfarq.homeip.net",
+          "title": "What happened to 3dfx",
+          "link": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=why-3dfx-failed-in-the-year-2000"
+        },
+        {
+          "feed_title": "nesbitt.io",
+          "title": "This Week in Source Control: 16 December 2026",
+          "link": "https://nesbitt.io/2026/12/16/this-week-in-source-control.html"
         }
       ],
-      "summary_zh": "2026-12-16 技术日报：New discrete logarithm algorithm for elliptic curves。",
-      "summary_en": "Daily brief (2026-12-16): New discrete logarithm algorithm for elliptic curves.",
+      "summary_zh": "2026-12-16 技术日报：Variable Tab Widths in Pure CSS；What happened to 3dfx；This Week in Source Control: 16 December 2026。",
+      "summary_en": "Daily brief (2026-12-16): Variable Tab Widths in Pure CSS; What happened to 3dfx; This Week in Source Control: 16 December 2026.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-16 日报】New discrete logarithm algorithm for elliptic curves。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-16): New discrete logarithm algorithm for elliptic curves. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-16 日报】Variable Tab Widths in Pure CSS；What happened to 3dfx；This Week in Source Control: 16 December 2026。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-16): Variable Tab Widths in Pure CSS; What happened to 3dfx; This Week in Source Control: 16 December 2026. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-16）\n- New discrete logarithm algorithm for elliptic curves\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-16)\n- New discrete logarithm algorithm for elliptic curves\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-16）\n- Variable Tab Widths in Pure CSS\n- What happened to 3dfx\n- This Week in Source Control: 16 December 2026\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/\n- https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=why-3dfx-failed-in-the-year-2000\n- https://nesbitt.io/2026/12/16/this-week-in-source-control.html\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-16)\n- Variable Tab Widths in Pure CSS\n- What happened to 3dfx\n- This Week in Source Control: 16 December 2026\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/\n- https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=why-3dfx-failed-in-the-year-2000\n- https://nesbitt.io/2026/12/16/this-week-in-source-control.html\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：New discrete logarithm algorithm for elliptic curves。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: New discrete logarithm algorithm for elliptic curves.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Variable Tab Widths in Pure CSS；What happened to 3dfx；This Week in Source Control: 16 December 2026。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Variable Tab Widths in Pure CSS; What happened to 3dfx; This Week in Source Control: 16 December 2026.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
     {
       "date": "2026-12-15",
-      "total": 9,
+      "total": 10,
       "feeds": [
         "blog.jim-nielsen.com (1)",
+        "computer.rip (1)",
         "daringfireball.net (1)",
         "dfarq.homeip.net (1)",
         "geohot.github.io (1)",
-        "pluralistic.net (1)",
-        "shkspr.mobi (1)"
+        "pluralistic.net (1)"
       ],
       "highlights": [
         "simonwillison.net · Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -213,27 +244,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "seangoedecke.com · Software bugs are socially constructed",
         "xeiaso.net · Bullying works",
+        "lucumr.pocoo.org · A Language For Nobody",
         "computer.rip · advent of places - sun sites"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Software bugs are socially constructed"
+        "Bullying works"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Software bugs are socially constructed"
+        "Bullying works"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Software bugs are socially constructed"
+        "Bullying works"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -365,27 +396,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "idiallo.com · Loud",
         "blog.jim-nielsen.com · re: Infecting",
+        "idiallo.com · Loud",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -2191,7 +2222,7 @@
         "daringfireball.net · SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
         "geohot.github.io · My Empire of Sunshine and Roses",
         "wheresyoured.at · The NVIDIA Bubble",
-        "devblogs.microsoft.com/oldnewthing · In the Microsoft employee price list, why did the BASIC compiler cost less than the BASIC interpreter?"
+        "jeffgeerling.com · I joined the NTP Pool, but not with my Stratum 1 Pi"
       ],
       "key_points": [
         "External sandboxes for coding agents",
