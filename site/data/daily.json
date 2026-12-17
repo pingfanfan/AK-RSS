@@ -1,79 +1,135 @@
 {
-  "generated_at": "2026-12-16T23:09:02Z",
+  "generated_at": "2026-12-17T11:58:27Z",
   "days": [
     {
-      "date": "2026-12-16",
-      "total": 12,
+      "date": "2026-12-17",
+      "total": 2,
       "feeds": [
-        "simonwillison.net (2)",
-        "berthub.eu (1)",
-        "daringfireball.net (1)",
-        "dfarq.homeip.net (1)",
-        "jeffgeerling.com (1)",
-        "johndcook.com (1)"
+        "borretti.me (1)",
+        "eli.thegreenplace.net (1)"
       ],
       "highlights": [
+        "eli.thegreenplace.net · A Lean introduction to dependent types",
+        "borretti.me · Superintelligence Is Not a Useful Concept"
+      ],
+      "key_points": [
+        "A Lean introduction to dependent types",
+        "Superintelligence Is Not a Useful Concept"
+      ],
+      "key_points_zh": [
+        "A Lean introduction to dependent types",
+        "Superintelligence Is Not a Useful Concept"
+      ],
+      "key_points_en": [
+        "A Lean introduction to dependent types",
+        "Superintelligence Is Not a Useful Concept"
+      ],
+      "tweet_drafts": [
+        "A Lean introduction to dependent types",
+        "Superintelligence Is Not a Useful Concept"
+      ],
+      "sources": [
+        {
+          "feed_title": "eli.thegreenplace.net",
+          "title": "A Lean introduction to dependent types",
+          "link": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/"
+        },
+        {
+          "feed_title": "borretti.me",
+          "title": "Superintelligence Is Not a Useful Concept",
+          "link": "https://borretti.me/article/superintelligence-is-not-a-useful-concept"
+        }
+      ],
+      "summary_zh": "2026-12-17 技术日报：A Lean introduction to dependent types；Superintelligence Is Not a Useful Concept。",
+      "summary_en": "Daily brief (2026-12-17): A Lean introduction to dependent types; Superintelligence Is Not a Useful Concept.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-17 日报】A Lean introduction to dependent types；Superintelligence Is Not a Useful Concept。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-17): A Lean introduction to dependent types; Superintelligence Is Not a Useful Concept. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-17）\n- A Lean introduction to dependent types\n- Superintelligence Is Not a Useful Concept\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/\n- https://borretti.me/article/superintelligence-is-not-a-useful-concept\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-17)\n- A Lean introduction to dependent types\n- Superintelligence Is Not a Useful Concept\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/\n- https://borretti.me/article/superintelligence-is-not-a-useful-concept\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：A Lean introduction to dependent types；Superintelligence Is Not a Useful Concept。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: A Lean introduction to dependent types; Superintelligence Is Not a Useful Concept.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "total": 15,
+      "feeds": [
+        "simonwillison.net (3)",
+        "daringfireball.net (2)",
+        "berthub.eu (1)",
+        "computer.rip (1)",
+        "dfarq.homeip.net (1)",
+        "jeffgeerling.com (1)"
+      ],
+      "highlights": [
+        "simonwillison.net · Datasette Enrichments (Datasette Advent Day 16)",
+        "daringfireball.net · Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
         "pluralistic.net · Pluralistic: More of something worse (16 Dec 2026)",
         "simonwillison.net · xkcd 3338: Internet Friends",
         "daringfireball.net · Apple + Micron, Sitting in a Tree",
-        "shkspr.mobi · Variable Tab Widths in Pure CSS",
-        "dfarq.homeip.net · What happened to 3dfx",
-        "nesbitt.io · This Week in Source Control: 16 December 2026"
+        "shkspr.mobi · Variable Tab Widths in Pure CSS"
       ],
       "key_points": [
+        "Datasette Enrichments (Datasette Advent Day 16)",
+        "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
         "Pluralistic: More of something worse (16 Dec 2026)",
-        "xkcd 3338: Internet Friends",
-        "Apple + Micron, Sitting in a Tree",
-        "Variable Tab Widths in Pure CSS"
+        "xkcd 3338: Internet Friends"
       ],
       "key_points_zh": [
+        "Datasette Enrichments (Datasette Advent Day 16)",
+        "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
         "Pluralistic: More of something worse (16 Dec 2026)",
-        "xkcd 3338: Internet Friends",
-        "Apple + Micron, Sitting in a Tree",
-        "Variable Tab Widths in Pure CSS"
+        "xkcd 3338: Internet Friends"
       ],
       "key_points_en": [
+        "Datasette Enrichments (Datasette Advent Day 16)",
+        "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
         "Pluralistic: More of something worse (16 Dec 2026)",
-        "xkcd 3338: Internet Friends",
-        "Apple + Micron, Sitting in a Tree",
-        "Variable Tab Widths in Pure CSS"
+        "xkcd 3338: Internet Friends"
       ],
       "tweet_drafts": [
-        "Pluralistic: More of something worse (16 Dec 2026)",
-        "xkcd 3338: Internet Friends",
-        "Apple + Micron, Sitting in a Tree"
+        "Datasette Enrichments (Datasette Advent Day 16)",
+        "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
+        "Pluralistic: More of something worse (16 Dec 2026)"
       ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Datasette Enrichments (Datasette Advent Day 16)",
+          "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+        },
+        {
+          "feed_title": "daringfireball.net",
+          "title": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+        },
         {
           "feed_title": "pluralistic.net",
           "title": "Pluralistic: More of something worse (16 Dec 2026)",
           "link": "https://pluralistic.net/2026/12/16/see-you-in-2027/"
-        },
-        {
-          "feed_title": "simonwillison.net",
-          "title": "xkcd 3338: Internet Friends",
-          "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "Apple + Micron, Sitting in a Tree",
-          "link": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
         }
       ],
-      "summary_zh": "2026-12-16 技术日报：Pluralistic: More of something worse (16 Dec 2026)；xkcd 3338: Internet Friends；Apple + Micron, Sitting in a Tree。",
-      "summary_en": "Daily brief (2026-12-16): Pluralistic: More of something worse (16 Dec 2026); xkcd 3338: Internet Friends; Apple + Micron, Sitting in a Tree.",
+      "summary_zh": "2026-12-16 技术日报：Datasette Enrichments (Datasette Advent Day 16)；Allison Johnson on What It’s Like Using ChatGPT’s Skydive；Pluralistic: More of something worse (16 Dec 2026)。",
+      "summary_en": "Daily brief (2026-12-16): Datasette Enrichments (Datasette Advent Day 16); Allison Johnson on What It’s Like Using ChatGPT’s Skydive; Pluralistic: More of something worse (16 Dec 2026).",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-16 日报】Pluralistic: More of something worse (16 Dec 2026)；xkcd 3338: Internet Friends；Apple + Micron, Sitting in a Tree。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-16): Pluralistic: More of something worse (16 Dec 2026); xkcd 3338: Internet Friends; Apple + Micron, Sitting in a Tree. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-16 日报】Datasette Enrichments (Datasette Advent Day 16)；Allison Johnson on What It’s Like Using ChatGPT’s Skydive；Pluralistic: More of something worse (16 Dec 2026)。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-16): Datasette Enrichments (Datasette Advent Day 16); Allison Johnson on What It’s Like Using ChatGPT’s Skydive; Pluralistic: More of something worse (16 Dec 2026). Actionable takeaways included. What would you ship next? #AI #Engineering"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-16）\n- Pluralistic: More of something worse (16 Dec 2026)\n- xkcd 3338: Internet Friends\n- Apple + Micron, Sitting in a Tree\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://pluralistic.net/2026/12/16/see-you-in-2027/\n- https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/\n- https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-16)\n- Pluralistic: More of something worse (16 Dec 2026)\n- xkcd 3338: Internet Friends\n- Apple + Micron, Sitting in a Tree\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://pluralistic.net/2026/12/16/see-you-in-2027/\n- https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/\n- https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-16）\n- Datasette Enrichments (Datasette Advent Day 16)\n- Allison Johnson on What It’s Like Using ChatGPT’s Skydive\n- Pluralistic: More of something worse (16 Dec 2026)\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/16/datasette-enrichments/\n- https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on\n- https://pluralistic.net/2026/12/16/see-you-in-2027/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-16)\n- Datasette Enrichments (Datasette Advent Day 16)\n- Allison Johnson on What It’s Like Using ChatGPT’s Skydive\n- Pluralistic: More of something worse (16 Dec 2026)\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/16/datasette-enrichments/\n- https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on\n- https://pluralistic.net/2026/12/16/see-you-in-2027/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Pluralistic: More of something worse (16 Dec 2026)；xkcd 3338: Internet Friends；Apple + Micron, Sitting in a Tree。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Pluralistic: More of something worse (16 Dec 2026); xkcd 3338: Internet Friends; Apple + Micron, Sitting in a Tree.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Datasette Enrichments (Datasette Advent Day 16)；Allison Johnson on What It’s Like Using ChatGPT’s Skydive；Pluralistic: More of something worse (16 Dec 2026)。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Datasette Enrichments (Datasette Advent Day 16); Allison Johnson on What It’s Like Using ChatGPT’s Skydive; Pluralistic: More of something worse (16 Dec 2026).\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -245,8 +301,8 @@
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
         "computer.rip · advent of places - sun sites",
-        "lucumr.pocoo.org · A Language For Nobody",
-        "xeiaso.net · Bullying works"
+        "seangoedecke.com · Software bugs are socially constructed",
+        "lucumr.pocoo.org · A Language For Nobody"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -396,27 +452,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "blog.jim-nielsen.com · re: Infecting",
         "idiallo.com · Loud",
+        "blog.jim-nielsen.com · re: Infecting",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -2202,82 +2258,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：llm-gemini 0.38；Unburden yourself of the backlog；Is Anthropic’s IPO a bad bet, both for investors and society?。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: llm-gemini 0.38; Unburden yourself of the backlog; Is Anthropic’s IPO a bad bet, both for investors and society?.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-17",
-      "total": 14,
-      "feeds": [
-        "simonwillison.net (3)",
-        "daringfireball.net (2)",
-        "devblogs.microsoft.com/oldnewthing (2)",
-        "dfarq.homeip.net (1)",
-        "geohot.github.io (1)",
-        "it-notes.dragas.net (1)"
-      ],
-      "highlights": [
-        "simonwillison.net · External sandboxes for coding agents",
-        "simonwillison.net · GPT‑6.2 Astra and GPT‑6.2 Sol",
-        "daringfireball.net · SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
-        "geohot.github.io · My Empire of Sunshine and Roses",
-        "wheresyoured.at · The NVIDIA Bubble",
-        "devblogs.microsoft.com/oldnewthing · In the Microsoft employee price list, why did the BASIC compiler cost less than the BASIC interpreter?"
-      ],
-      "key_points": [
-        "External sandboxes for coding agents",
-        "GPT‑6.2 Astra and GPT‑6.2 Sol",
-        "SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
-        "My Empire of Sunshine and Roses"
-      ],
-      "key_points_zh": [
-        "External sandboxes for coding agents",
-        "GPT‑6.2 Astra and GPT‑6.2 Sol",
-        "SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
-        "My Empire of Sunshine and Roses"
-      ],
-      "key_points_en": [
-        "External sandboxes for coding agents",
-        "GPT‑6.2 Astra and GPT‑6.2 Sol",
-        "SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
-        "My Empire of Sunshine and Roses"
-      ],
-      "tweet_drafts": [
-        "External sandboxes for coding agents",
-        "GPT‑6.2 Astra and GPT‑6.2 Sol",
-        "SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)"
-      ],
-      "sources": [
-        {
-          "feed_title": "simonwillison.net",
-          "title": "External sandboxes for coding agents",
-          "link": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
-        },
-        {
-          "feed_title": "simonwillison.net",
-          "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
-          "link": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)",
-          "link": "https://tidbits.com/2026/11/13/setshot-1-0-tracks-even-more-macos-settings/"
-        }
-      ],
-      "summary_zh": "2026-11-17 技术日报：External sandboxes for coding agents；GPT‑6.2 Astra and GPT‑6.2 Sol；SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)。",
-      "summary_en": "Daily brief (2026-11-17): External sandboxes for coding agents; GPT‑6.2 Astra and GPT‑6.2 Sol; SetShot 1.0 (and a Personal Tale of Defaults System Spelunking).",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-17 日报】External sandboxes for coding agents；GPT‑6.2 Astra and GPT‑6.2 Sol；SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-17): External sandboxes for coding agents; GPT‑6.2 Astra and GPT‑6.2 Sol; SetShot 1.0 (and a Personal Tale of Defaults System Spelunking). Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-17）\n- External sandboxes for coding agents\n- GPT‑6.2 Astra and GPT‑6.2 Sol\n- SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/\n- https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/\n- https://tidbits.com/2026/11/13/setshot-1-0-tracks-even-more-macos-settings/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-17)\n- External sandboxes for coding agents\n- GPT‑6.2 Astra and GPT‑6.2 Sol\n- SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/\n- https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/\n- https://tidbits.com/2026/11/13/setshot-1-0-tracks-even-more-macos-settings/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：External sandboxes for coding agents；GPT‑6.2 Astra and GPT‑6.2 Sol；SetShot 1.0 (and a Personal Tale of Defaults System Spelunking)。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: External sandboxes for coding agents; GPT‑6.2 Astra and GPT‑6.2 Sol; SetShot 1.0 (and a Personal Tale of Defaults System Spelunking).\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
