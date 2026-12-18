@@ -1,40 +1,49 @@
 {
-  "generated_at": "2026-12-18T01:02:50Z",
+  "generated_at": "2026-12-18T11:40:38Z",
   "days": [
     {
       "date": "2026-12-18",
-      "total": 3,
+      "total": 4,
       "feeds": [
+        "simonwillison.net (2)",
         "daringfireball.net (1)",
-        "seangoedecke.com (1)",
-        "simonwillison.net (1)"
+        "seangoedecke.com (1)"
       ],
       "highlights": [
+        "simonwillison.net · Quoting Hang Xu",
         "daringfireball.net · XKCD: ‘Internet Friends’",
         "simonwillison.net · Quoting Gilad Edelman",
         "seangoedecke.com · The internet didn't get worse, you just got old"
       ],
       "key_points": [
+        "Quoting Hang Xu",
         "XKCD: ‘Internet Friends’",
         "Quoting Gilad Edelman",
         "The internet didn't get worse, you just got old"
       ],
       "key_points_zh": [
+        "Quoting Hang Xu",
         "XKCD: ‘Internet Friends’",
         "Quoting Gilad Edelman",
         "The internet didn't get worse, you just got old"
       ],
       "key_points_en": [
+        "Quoting Hang Xu",
         "XKCD: ‘Internet Friends’",
         "Quoting Gilad Edelman",
         "The internet didn't get worse, you just got old"
       ],
       "tweet_drafts": [
+        "Quoting Hang Xu",
         "XKCD: ‘Internet Friends’",
-        "Quoting Gilad Edelman",
-        "The internet didn't get worse, you just got old"
+        "Quoting Gilad Edelman"
       ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Quoting Hang Xu",
+          "link": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+        },
         {
           "feed_title": "daringfireball.net",
           "title": "XKCD: ‘Internet Friends’",
@@ -44,71 +53,66 @@
           "feed_title": "simonwillison.net",
           "title": "Quoting Gilad Edelman",
           "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
-        },
-        {
-          "feed_title": "seangoedecke.com",
-          "title": "The internet didn't get worse, you just got old",
-          "link": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"
         }
       ],
-      "summary_zh": "2026-12-18 技术日报：XKCD: ‘Internet Friends’；Quoting Gilad Edelman；The internet didn't get worse, you just got old。",
-      "summary_en": "Daily brief (2026-12-18): XKCD: ‘Internet Friends’; Quoting Gilad Edelman; The internet didn't get worse, you just got old.",
+      "summary_zh": "2026-12-18 技术日报：Quoting Hang Xu；XKCD: ‘Internet Friends’；Quoting Gilad Edelman。",
+      "summary_en": "Daily brief (2026-12-18): Quoting Hang Xu; XKCD: ‘Internet Friends’; Quoting Gilad Edelman.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-18 日报】XKCD: ‘Internet Friends’；Quoting Gilad Edelman；The internet didn't get worse, you just got old。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-18): XKCD: ‘Internet Friends’; Quoting Gilad Edelman; The internet didn't get worse, you just got old. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-18 日报】Quoting Hang Xu；XKCD: ‘Internet Friends’；Quoting Gilad Edelman。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-18): Quoting Hang Xu; XKCD: ‘Internet Friends’; Quoting Gilad Edelman. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-18）\n- XKCD: ‘Internet Friends’\n- Quoting Gilad Edelman\n- The internet didn't get worse, you just got old\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://xkcd.com/3338/\n- https://simonwillison.net/2026/Dec/18/gilad-edelman/\n- https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-18)\n- XKCD: ‘Internet Friends’\n- Quoting Gilad Edelman\n- The internet didn't get worse, you just got old\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://xkcd.com/3338/\n- https://simonwillison.net/2026/Dec/18/gilad-edelman/\n- https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-18）\n- Quoting Hang Xu\n- XKCD: ‘Internet Friends’\n- Quoting Gilad Edelman\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/18/hang-xu/\n- https://xkcd.com/3338/\n- https://simonwillison.net/2026/Dec/18/gilad-edelman/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-18)\n- Quoting Hang Xu\n- XKCD: ‘Internet Friends’\n- Quoting Gilad Edelman\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/18/hang-xu/\n- https://xkcd.com/3338/\n- https://simonwillison.net/2026/Dec/18/gilad-edelman/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：XKCD: ‘Internet Friends’；Quoting Gilad Edelman；The internet didn't get worse, you just got old。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: XKCD: ‘Internet Friends’; Quoting Gilad Edelman; The internet didn't get worse, you just got old.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Quoting Hang Xu；XKCD: ‘Internet Friends’；Quoting Gilad Edelman。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Quoting Hang Xu; XKCD: ‘Internet Friends’; Quoting Gilad Edelman.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
     {
       "date": "2026-12-17",
-      "total": 9,
+      "total": 10,
       "feeds": [
+        "blog.jim-nielsen.com (1)",
         "borretti.me (1)",
         "computer.rip (1)",
         "daringfireball.net (1)",
         "dfarq.homeip.net (1)",
-        "eli.thegreenplace.net (1)",
-        "geohot.github.io (1)"
+        "eli.thegreenplace.net (1)"
       ],
       "highlights": [
         "simonwillison.net · Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
         "daringfireball.net · ★ Skydemo",
+        "blog.jim-nielsen.com · If We’re Not Being Honest, This Whole Thing Is Stupid",
         "johndcook.com · Pell’s equation and Chebyshev’s polynomials",
         "shkspr.mobi · Theatre Review: Choir of Man ★★☆☆☆",
-        "dfarq.homeip.net · IBM ends sales of OS/2, December 16, 2005",
-        "geohot.github.io · I’M COMING WITH YOU"
+        "dfarq.homeip.net · IBM ends sales of OS/2, December 16, 2005"
       ],
       "key_points": [
         "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
         "★ Skydemo",
-        "Pell’s equation and Chebyshev’s polynomials",
-        "Theatre Review: Choir of Man ★★☆☆☆"
+        "If We’re Not Being Honest, This Whole Thing Is Stupid",
+        "Pell’s equation and Chebyshev’s polynomials"
       ],
       "key_points_zh": [
         "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
         "★ Skydemo",
-        "Pell’s equation and Chebyshev’s polynomials",
-        "Theatre Review: Choir of Man ★★☆☆☆"
+        "If We’re Not Being Honest, This Whole Thing Is Stupid",
+        "Pell’s equation and Chebyshev’s polynomials"
       ],
       "key_points_en": [
         "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
         "★ Skydemo",
-        "Pell’s equation and Chebyshev’s polynomials",
-        "Theatre Review: Choir of Man ★★☆☆☆"
+        "If We’re Not Being Honest, This Whole Thing Is Stupid",
+        "Pell’s equation and Chebyshev’s polynomials"
       ],
       "tweet_drafts": [
         "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
         "★ Skydemo",
-        "Pell’s equation and Chebyshev’s polynomials"
+        "If We’re Not Being Honest, This Whole Thing Is Stupid"
       ],
       "sources": [
         {
@@ -122,25 +126,25 @@
           "link": "https://daringfireball.net/2026/12/skydemo"
         },
         {
-          "feed_title": "johndcook.com",
-          "title": "Pell’s equation and Chebyshev’s polynomials",
-          "link": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/"
+          "feed_title": "blog.jim-nielsen.com",
+          "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+          "link": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/"
         }
       ],
-      "summary_zh": "2026-12-17 技术日报：Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)；★ Skydemo；Pell’s equation and Chebyshev’s polynomials。",
-      "summary_en": "Daily brief (2026-12-17): Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17); ★ Skydemo; Pell’s equation and Chebyshev’s polynomials.",
+      "summary_zh": "2026-12-17 技术日报：Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)；★ Skydemo；If We’re Not Being Honest, This Whole Thing Is Stupid。",
+      "summary_en": "Daily brief (2026-12-17): Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17); ★ Skydemo; If We’re Not Being Honest, This Whole Thing Is Stupid.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-17 日报】Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)；★ Skydemo；Pell’s equation and Chebyshev’s polynomials。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-17): Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17); ★ Skydemo; Pell’s equation and Chebyshev’s polynomials. Actionable takeaways included. What would you ship next? #AI #Engineering #Build"
+          "zh": "【2026-12-17 日报】Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)；★ Skydemo；If We’re Not Being Honest, This Whole Thing Is Stupid。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-17): Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17); ★ Skydemo; If We’re Not Being Honest, This Whole Thing Is Stupid. Actionable takeaways included. What would you ship next? #AI #Engineer"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-17）\n- Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\n- ★ Skydemo\n- Pell’s equation and Chebyshev’s polynomials\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/17/datasette-paper/\n- https://daringfireball.net/2026/12/skydemo\n- https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-17)\n- Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\n- ★ Skydemo\n- Pell’s equation and Chebyshev’s polynomials\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/17/datasette-paper/\n- https://daringfireball.net/2026/12/skydemo\n- https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-17）\n- Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\n- ★ Skydemo\n- If We’re Not Being Honest, This Whole Thing Is Stupid\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/17/datasette-paper/\n- https://daringfireball.net/2026/12/skydemo\n- https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-17)\n- Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\n- ★ Skydemo\n- If We’re Not Being Honest, This Whole Thing Is Stupid\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/17/datasette-paper/\n- https://daringfireball.net/2026/12/skydemo\n- https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)；★ Skydemo；Pell’s equation and Chebyshev’s polynomials。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17); ★ Skydemo; Pell’s equation and Chebyshev’s polynomials.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)；★ Skydemo；If We’re Not Being Honest, This Whole Thing Is Stupid。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17); ★ Skydemo; If We’re Not Being Honest, This Whole Thing Is Stupid.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -387,27 +391,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "computer.rip · advent of places - sun sites",
         "seangoedecke.com · Software bugs are socially constructed",
+        "lucumr.pocoo.org · A Language For Nobody",
         "xeiaso.net · Bullying works"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "Software bugs are socially constructed"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "Software bugs are socially constructed"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "Software bugs are socially constructed"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
