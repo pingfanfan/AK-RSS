@@ -1,8 +1,6 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-18 20:55:04 UTC
+Generated at: 2026-12-18 23:57:39 UTC
 
-- [Ben Sandofsky’s iPhone Duo Camera Review](https://www.lux.camera/iphone-duo-camera-review/) (`daringfireball.net`)
-- [Crossing the unread book event horizon](https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/) (`shkspr.mobi`)
-- [Premium: The Hater's Guide to Supermicro](https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/) (`wheresyoured.at`)
-- [Baldur’s Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/) (`filfre.net`)
+- [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) (`simonwillison.net`)
+- [Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera](https://www.lux.camera/iphone-18-pro-review/) (`daringfireball.net`)
