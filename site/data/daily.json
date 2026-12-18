@@ -1,16 +1,83 @@
 {
-  "generated_at": "2026-12-17T21:33:52Z",
+  "generated_at": "2026-12-18T01:02:50Z",
   "days": [
     {
+      "date": "2026-12-18",
+      "total": 3,
+      "feeds": [
+        "daringfireball.net (1)",
+        "seangoedecke.com (1)",
+        "simonwillison.net (1)"
+      ],
+      "highlights": [
+        "daringfireball.net · XKCD: ‘Internet Friends’",
+        "simonwillison.net · Quoting Gilad Edelman",
+        "seangoedecke.com · The internet didn't get worse, you just got old"
+      ],
+      "key_points": [
+        "XKCD: ‘Internet Friends’",
+        "Quoting Gilad Edelman",
+        "The internet didn't get worse, you just got old"
+      ],
+      "key_points_zh": [
+        "XKCD: ‘Internet Friends’",
+        "Quoting Gilad Edelman",
+        "The internet didn't get worse, you just got old"
+      ],
+      "key_points_en": [
+        "XKCD: ‘Internet Friends’",
+        "Quoting Gilad Edelman",
+        "The internet didn't get worse, you just got old"
+      ],
+      "tweet_drafts": [
+        "XKCD: ‘Internet Friends’",
+        "Quoting Gilad Edelman",
+        "The internet didn't get worse, you just got old"
+      ],
+      "sources": [
+        {
+          "feed_title": "daringfireball.net",
+          "title": "XKCD: ‘Internet Friends’",
+          "link": "https://xkcd.com/3338/"
+        },
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Quoting Gilad Edelman",
+          "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+        },
+        {
+          "feed_title": "seangoedecke.com",
+          "title": "The internet didn't get worse, you just got old",
+          "link": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"
+        }
+      ],
+      "summary_zh": "2026-12-18 技术日报：XKCD: ‘Internet Friends’；Quoting Gilad Edelman；The internet didn't get worse, you just got old。",
+      "summary_en": "Daily brief (2026-12-18): XKCD: ‘Internet Friends’; Quoting Gilad Edelman; The internet didn't get worse, you just got old.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-18 日报】XKCD: ‘Internet Friends’；Quoting Gilad Edelman；The internet didn't get worse, you just got old。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-18): XKCD: ‘Internet Friends’; Quoting Gilad Edelman; The internet didn't get worse, you just got old. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-18）\n- XKCD: ‘Internet Friends’\n- Quoting Gilad Edelman\n- The internet didn't get worse, you just got old\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://xkcd.com/3338/\n- https://simonwillison.net/2026/Dec/18/gilad-edelman/\n- https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-18)\n- XKCD: ‘Internet Friends’\n- Quoting Gilad Edelman\n- The internet didn't get worse, you just got old\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://xkcd.com/3338/\n- https://simonwillison.net/2026/Dec/18/gilad-edelman/\n- https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：XKCD: ‘Internet Friends’；Quoting Gilad Edelman；The internet didn't get worse, you just got old。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: XKCD: ‘Internet Friends’; Quoting Gilad Edelman; The internet didn't get worse, you just got old.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
       "date": "2026-12-17",
-      "total": 8,
+      "total": 9,
       "feeds": [
         "borretti.me (1)",
+        "computer.rip (1)",
         "daringfireball.net (1)",
         "dfarq.homeip.net (1)",
         "eli.thegreenplace.net (1)",
-        "geohot.github.io (1)",
-        "johndcook.com (1)"
+        "geohot.github.io (1)"
       ],
       "highlights": [
         "simonwillison.net · Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
@@ -155,14 +222,14 @@
     },
     {
       "date": "2026-12-15",
-      "total": 11,
+      "total": 12,
       "feeds": [
         "blog.jim-nielsen.com (1)",
         "computer.rip (1)",
+        "danieldelaney.net (1)",
         "daringfireball.net (1)",
         "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)",
-        "geohot.github.io (1)"
+        "dfarq.homeip.net (1)"
       ],
       "highlights": [
         "simonwillison.net · Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -320,27 +387,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "xeiaso.net · Bullying works",
-        "lucumr.pocoo.org · A Language For Nobody",
-        "computer.rip · advent of places - sun sites"
+        "computer.rip · advent of places - sun sites",
+        "seangoedecke.com · Software bugs are socially constructed",
+        "xeiaso.net · Bullying works"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "advent of places - sun sites"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "advent of places - sun sites"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "advent of places - sun sites"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -2202,82 +2269,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：Another company I've never heard of lost my Data；★ Jon McCormack Retires From Apple；PostgreSQL 19 Released。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: Another company I've never heard of lost my Data; ★ Jon McCormack Retires From Apple; PostgreSQL 19 Released.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "total": 15,
-      "feeds": [
-        "simonwillison.net (3)",
-        "blog.jim-nielsen.com (1)",
-        "daringfireball.net (1)",
-        "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)",
-        "entropicthoughts.com (1)"
-      ],
-      "highlights": [
-        "simonwillison.net · llm-gemini 0.38",
-        "entropicthoughts.com · Unburden yourself of the backlog",
-        "garymarcus.substack.com · Is Anthropic’s IPO a bad bet, both for investors and society?",
-        "daringfireball.net · ★ The 50-Yard Line",
-        "blog.jim-nielsen.com · Email Dumpster Diving",
-        "simonwillison.net · datasette-arrows 0.1a0"
-      ],
-      "key_points": [
-        "llm-gemini 0.38",
-        "Unburden yourself of the backlog",
-        "Is Anthropic’s IPO a bad bet, both for investors and society?",
-        "★ The 50-Yard Line"
-      ],
-      "key_points_zh": [
-        "llm-gemini 0.38",
-        "Unburden yourself of the backlog",
-        "Is Anthropic’s IPO a bad bet, both for investors and society?",
-        "★ The 50-Yard Line"
-      ],
-      "key_points_en": [
-        "llm-gemini 0.38",
-        "Unburden yourself of the backlog",
-        "Is Anthropic’s IPO a bad bet, both for investors and society?",
-        "★ The 50-Yard Line"
-      ],
-      "tweet_drafts": [
-        "llm-gemini 0.38",
-        "Unburden yourself of the backlog",
-        "Is Anthropic’s IPO a bad bet, both for investors and society?"
-      ],
-      "sources": [
-        {
-          "feed_title": "simonwillison.net",
-          "title": "llm-gemini 0.38",
-          "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/"
-        },
-        {
-          "feed_title": "entropicthoughts.com",
-          "title": "Unburden yourself of the backlog",
-          "link": "https://entropicthoughts.com/unburden-yourself-of-the-backlog"
-        },
-        {
-          "feed_title": "garymarcus.substack.com",
-          "title": "Is Anthropic’s IPO a bad bet, both for investors and society?",
-          "link": "https://garymarcus.substack.com/p/is-anthropics-ipo-a-bad-bet-both"
-        }
-      ],
-      "summary_zh": "2026-11-18 技术日报：llm-gemini 0.38；Unburden yourself of the backlog；Is Anthropic’s IPO a bad bet, both for investors and society?。",
-      "summary_en": "Daily brief (2026-11-18): llm-gemini 0.38; Unburden yourself of the backlog; Is Anthropic’s IPO a bad bet, both for investors and society?.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-18 日报】llm-gemini 0.38；Unburden yourself of the backlog；Is Anthropic’s IPO a bad bet, both for investors and society?。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-18): llm-gemini 0.38; Unburden yourself of the backlog; Is Anthropic’s IPO a bad bet, both for investors and society?. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-18）\n- llm-gemini 0.38\n- Unburden yourself of the backlog\n- Is Anthropic’s IPO a bad bet, both for investors and society?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Nov/18/llm-gemini/\n- https://entropicthoughts.com/unburden-yourself-of-the-backlog\n- https://garymarcus.substack.com/p/is-anthropics-ipo-a-bad-bet-both\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-18)\n- llm-gemini 0.38\n- Unburden yourself of the backlog\n- Is Anthropic’s IPO a bad bet, both for investors and society?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Nov/18/llm-gemini/\n- https://entropicthoughts.com/unburden-yourself-of-the-backlog\n- https://garymarcus.substack.com/p/is-anthropics-ipo-a-bad-bet-both\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：llm-gemini 0.38；Unburden yourself of the backlog；Is Anthropic’s IPO a bad bet, both for investors and society?。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: llm-gemini 0.38; Unburden yourself of the backlog; Is Anthropic’s IPO a bad bet, both for investors and society?.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
