@@ -1,16 +1,72 @@
 {
-  "generated_at": "2026-12-18T23:57:45Z",
+  "generated_at": "2026-12-19T11:06:45Z",
   "days": [
     {
+      "date": "2026-12-19",
+      "total": 2,
+      "feeds": [
+        "daringfireball.net (1)",
+        "nesbitt.io (1)"
+      ],
+      "highlights": [
+        "nesbitt.io · This Week in Package Management: 19 December 2026",
+        "daringfireball.net · The Talk Show: ‘Scheme Theorists’"
+      ],
+      "key_points": [
+        "This Week in Package Management: 19 December 2026",
+        "The Talk Show: ‘Scheme Theorists’"
+      ],
+      "key_points_zh": [
+        "This Week in Package Management: 19 December 2026",
+        "The Talk Show: ‘Scheme Theorists’"
+      ],
+      "key_points_en": [
+        "This Week in Package Management: 19 December 2026",
+        "The Talk Show: ‘Scheme Theorists’"
+      ],
+      "tweet_drafts": [
+        "This Week in Package Management: 19 December 2026",
+        "The Talk Show: ‘Scheme Theorists’"
+      ],
+      "sources": [
+        {
+          "feed_title": "nesbitt.io",
+          "title": "This Week in Package Management: 19 December 2026",
+          "link": "https://nesbitt.io/2026/12/19/this-week-in-package-management.html"
+        },
+        {
+          "feed_title": "daringfireball.net",
+          "title": "The Talk Show: ‘Scheme Theorists’",
+          "link": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460"
+        }
+      ],
+      "summary_zh": "2026-12-19 技术日报：This Week in Package Management: 19 December 2026；The Talk Show: ‘Scheme Theorists’。",
+      "summary_en": "Daily brief (2026-12-19): This Week in Package Management: 19 December 2026; The Talk Show: ‘Scheme Theorists’.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-19 日报】This Week in Package Management: 19 December 2026；The Talk Show: ‘Scheme Theorists’。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-19): This Week in Package Management: 19 December 2026; The Talk Show: ‘Scheme Theorists’. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-19）\n- This Week in Package Management: 19 December 2026\n- The Talk Show: ‘Scheme Theorists’\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://nesbitt.io/2026/12/19/this-week-in-package-management.html\n- https://daringfireball.net/thetalkshow/2026/12/18/ep-460\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-19)\n- This Week in Package Management: 19 December 2026\n- The Talk Show: ‘Scheme Theorists’\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://nesbitt.io/2026/12/19/this-week-in-package-management.html\n- https://daringfireball.net/thetalkshow/2026/12/18/ep-460\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：This Week in Package Management: 19 December 2026；The Talk Show: ‘Scheme Theorists’。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: This Week in Package Management: 19 December 2026; The Talk Show: ‘Scheme Theorists’.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
       "date": "2026-12-18",
-      "total": 14,
+      "total": 15,
       "feeds": [
         "daringfireball.net (4)",
         "simonwillison.net (3)",
+        "computer.rip (1)",
         "dfarq.homeip.net (1)",
         "filfre.net (1)",
-        "johndcook.com (1)",
-        "matduggan.com (1)"
+        "johndcook.com (1)"
       ],
       "highlights": [
         "daringfireball.net · Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
@@ -396,27 +452,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
+        "lucumr.pocoo.org · A Language For Nobody",
         "computer.rip · advent of places - sun sites",
-        "xeiaso.net · Bullying works",
         "seangoedecke.com · Software bugs are socially constructed"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "A Language For Nobody"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "A Language For Nobody"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "A Language For Nobody"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -2202,82 +2258,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：The Talk Show: ‘A Whoopsie Treason’；Why Johnny Can’t Patch；Quoting Ravi Vakil。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: The Talk Show: ‘A Whoopsie Treason’; Why Johnny Can’t Patch; Quoting Ravi Vakil.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "total": 11,
-      "feeds": [
-        "idiallo.com (2)",
-        "buttondown.com/hillelwayne (1)",
-        "daringfireball.net (1)",
-        "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)",
-        "johndcook.com (1)"
-      ],
-      "highlights": [
-        "idiallo.com · Another company I've never heard of lost my Data",
-        "daringfireball.net · ★ Jon McCormack Retires From Apple",
-        "simonwillison.net · PostgreSQL 19 Released",
-        "tedium.co · Closing The Sandwich Shop",
-        "buttondown.com/hillelwayne · My Least Favorite Example in Software Engineering",
-        "devblogs.microsoft.com/oldnewthing · Why do I get inconsistent results when I ask for the icon for the .. parent folder?"
-      ],
-      "key_points": [
-        "Another company I've never heard of lost my Data",
-        "★ Jon McCormack Retires From Apple",
-        "PostgreSQL 19 Released",
-        "Closing The Sandwich Shop"
-      ],
-      "key_points_zh": [
-        "Another company I've never heard of lost my Data",
-        "★ Jon McCormack Retires From Apple",
-        "PostgreSQL 19 Released",
-        "Closing The Sandwich Shop"
-      ],
-      "key_points_en": [
-        "Another company I've never heard of lost my Data",
-        "★ Jon McCormack Retires From Apple",
-        "PostgreSQL 19 Released",
-        "Closing The Sandwich Shop"
-      ],
-      "tweet_drafts": [
-        "Another company I've never heard of lost my Data",
-        "★ Jon McCormack Retires From Apple",
-        "PostgreSQL 19 Released"
-      ],
-      "sources": [
-        {
-          "feed_title": "idiallo.com",
-          "title": "Another company I've never heard of lost my Data",
-          "link": "https://idiallo.com/byte-size/another-company-lost-my-data-and-free-credit-monitoring"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "★ Jon McCormack Retires From Apple",
-          "link": "https://daringfireball.net/2026/11/mccormack_retires_from_apple"
-        },
-        {
-          "feed_title": "simonwillison.net",
-          "title": "PostgreSQL 19 Released",
-          "link": "https://simonwillison.net/2026/Nov/19/postgresql-19/"
-        }
-      ],
-      "summary_zh": "2026-11-19 技术日报：Another company I've never heard of lost my Data；★ Jon McCormack Retires From Apple；PostgreSQL 19 Released。",
-      "summary_en": "Daily brief (2026-11-19): Another company I've never heard of lost my Data; ★ Jon McCormack Retires From Apple; PostgreSQL 19 Released.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-19 日报】Another company I've never heard of lost my Data；★ Jon McCormack Retires From Apple；PostgreSQL 19 Released。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-19): Another company I've never heard of lost my Data; ★ Jon McCormack Retires From Apple; PostgreSQL 19 Released. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-19）\n- Another company I've never heard of lost my Data\n- ★ Jon McCormack Retires From Apple\n- PostgreSQL 19 Released\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://idiallo.com/byte-size/another-company-lost-my-data-and-free-credit-monitoring\n- https://daringfireball.net/2026/11/mccormack_retires_from_apple\n- https://simonwillison.net/2026/Nov/19/postgresql-19/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-19)\n- Another company I've never heard of lost my Data\n- ★ Jon McCormack Retires From Apple\n- PostgreSQL 19 Released\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://idiallo.com/byte-size/another-company-lost-my-data-and-free-credit-monitoring\n- https://daringfireball.net/2026/11/mccormack_retires_from_apple\n- https://simonwillison.net/2026/Nov/19/postgresql-19/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：Another company I've never heard of lost my Data；★ Jon McCormack Retires From Apple；PostgreSQL 19 Released。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Another company I've never heard of lost my Data; ★ Jon McCormack Retires From Apple; PostgreSQL 19 Released.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
