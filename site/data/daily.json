@@ -1,49 +1,54 @@
 {
-  "generated_at": "2026-12-19T19:28:03Z",
+  "generated_at": "2026-12-19T22:25:31Z",
   "days": [
     {
       "date": "2026-12-19",
-      "total": 8,
+      "total": 11,
       "feeds": [
         "johndcook.com (2)",
+        "computer.rip (1)",
         "construction-physics.com (1)",
         "daringfireball.net (1)",
         "dfarq.homeip.net (1)",
-        "nesbitt.io (1)",
-        "righto.com (1)"
+        "lcamtuf.substack.com (1)"
       ],
       "highlights": [
+        "simonwillison.net · Quoting Maciej Cegłowski",
         "righto.com · Brilliant Computer Chip Diné Weaving",
         "johndcook.com · Fermat’s Latest Theorem",
         "johndcook.com · Connecting statistics and complex analysis",
         "construction-physics.com · Reading List 12/19/26",
-        "shkspr.mobi · Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
-        "dfarq.homeip.net · Actiplaque: Options for discolored Activision labels"
+        "shkspr.mobi · Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆"
       ],
       "key_points": [
-        "Brilliant Computer Chip Diné Weaving",
-        "Fermat’s Latest Theorem",
-        "Connecting statistics and complex analysis",
-        "Reading List 12/19/26"
-      ],
-      "key_points_zh": [
-        "Brilliant Computer Chip Diné Weaving",
-        "Fermat’s Latest Theorem",
-        "Connecting statistics and complex analysis",
-        "Reading List 12/19/26"
-      ],
-      "key_points_en": [
-        "Brilliant Computer Chip Diné Weaving",
-        "Fermat’s Latest Theorem",
-        "Connecting statistics and complex analysis",
-        "Reading List 12/19/26"
-      ],
-      "tweet_drafts": [
+        "Quoting Maciej Cegłowski",
         "Brilliant Computer Chip Diné Weaving",
         "Fermat’s Latest Theorem",
         "Connecting statistics and complex analysis"
       ],
+      "key_points_zh": [
+        "Quoting Maciej Cegłowski",
+        "Brilliant Computer Chip Diné Weaving",
+        "Fermat’s Latest Theorem",
+        "Connecting statistics and complex analysis"
+      ],
+      "key_points_en": [
+        "Quoting Maciej Cegłowski",
+        "Brilliant Computer Chip Diné Weaving",
+        "Fermat’s Latest Theorem",
+        "Connecting statistics and complex analysis"
+      ],
+      "tweet_drafts": [
+        "Quoting Maciej Cegłowski",
+        "Brilliant Computer Chip Diné Weaving",
+        "Fermat’s Latest Theorem"
+      ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Quoting Maciej Cegłowski",
+          "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+        },
         {
           "feed_title": "righto.com",
           "title": "Brilliant Computer Chip Diné Weaving",
@@ -53,27 +58,22 @@
           "feed_title": "johndcook.com",
           "title": "Fermat’s Latest Theorem",
           "link": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/"
-        },
-        {
-          "feed_title": "johndcook.com",
-          "title": "Connecting statistics and complex analysis",
-          "link": "https://www.johndcook.com/blog/2026/12/19/r-variance/"
         }
       ],
-      "summary_zh": "2026-12-19 技术日报：Brilliant Computer Chip Diné Weaving；Fermat’s Latest Theorem；Connecting statistics and complex analysis。",
-      "summary_en": "Daily brief (2026-12-19): Brilliant Computer Chip Diné Weaving; Fermat’s Latest Theorem; Connecting statistics and complex analysis.",
+      "summary_zh": "2026-12-19 技术日报：Quoting Maciej Cegłowski；Brilliant Computer Chip Diné Weaving；Fermat’s Latest Theorem。",
+      "summary_en": "Daily brief (2026-12-19): Quoting Maciej Cegłowski; Brilliant Computer Chip Diné Weaving; Fermat’s Latest Theorem.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-19 日报】Brilliant Computer Chip Diné Weaving；Fermat’s Latest Theorem；Connecting statistics and complex analysis。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-19): Brilliant Computer Chip Diné Weaving; Fermat’s Latest Theorem; Connecting statistics and complex analysis. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-19 日报】Quoting Maciej Cegłowski；Brilliant Computer Chip Diné Weaving；Fermat’s Latest Theorem。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-19): Quoting Maciej Cegłowski; Brilliant Computer Chip Diné Weaving; Fermat’s Latest Theorem. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-19）\n- Brilliant Computer Chip Diné Weaving\n- Fermat’s Latest Theorem\n- Connecting statistics and complex analysis\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\n- https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/\n- https://www.johndcook.com/blog/2026/12/19/r-variance/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-19)\n- Brilliant Computer Chip Diné Weaving\n- Fermat’s Latest Theorem\n- Connecting statistics and complex analysis\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\n- https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/\n- https://www.johndcook.com/blog/2026/12/19/r-variance/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-19）\n- Quoting Maciej Cegłowski\n- Brilliant Computer Chip Diné Weaving\n- Fermat’s Latest Theorem\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/19/maciej-ceglowski/\n- http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\n- https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-19)\n- Quoting Maciej Cegłowski\n- Brilliant Computer Chip Diné Weaving\n- Fermat’s Latest Theorem\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/19/maciej-ceglowski/\n- http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\n- https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Brilliant Computer Chip Diné Weaving；Fermat’s Latest Theorem；Connecting statistics and complex analysis。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Brilliant Computer Chip Diné Weaving; Fermat’s Latest Theorem; Connecting statistics and complex analysis.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Quoting Maciej Cegłowski；Brilliant Computer Chip Diné Weaving；Fermat’s Latest Theorem。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Quoting Maciej Cegłowski; Brilliant Computer Chip Diné Weaving; Fermat’s Latest Theorem.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -472,27 +472,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "xeiaso.net · Bullying works",
-        "seangoedecke.com · Software bugs are socially constructed",
-        "lucumr.pocoo.org · A Language For Nobody"
+        "computer.rip · advent of places - sun sites",
+        "lucumr.pocoo.org · A Language For Nobody",
+        "xeiaso.net · Bullying works"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "advent of places - sun sites"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "advent of places - sun sites"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "advent of places - sun sites"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -624,27 +624,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "blog.jim-nielsen.com · re: Infecting",
         "idiallo.com · Loud",
+        "blog.jim-nielsen.com · re: Infecting",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
