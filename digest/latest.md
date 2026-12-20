@@ -1,6 +1,7 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-20 11:16:06 UTC
+Generated at: 2026-12-20 16:14:49 UTC
 
-- [Finding hay in a haystack](https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/) (`johndcook.com`)
-- [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)](https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html) (`oldvcr.blogspot.com`)
+- [Winter solstice](https://www.johndcook.com/blog/2026/12/20/winter-solstice/) (`johndcook.com`)
+- [Two Years of FIRE - what's worked, what hasn't](https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/) (`shkspr.mobi`)
+- [How to use heat sinks](https://dfarq.homeip.net/how-to-use-heat-sinks/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-heat-sinks) (`dfarq.homeip.net`)
