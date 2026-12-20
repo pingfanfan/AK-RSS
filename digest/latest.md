@@ -1,7 +1,6 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-20 20:11:51 UTC
+Generated at: 2026-12-20 23:43:30 UTC
 
-- [WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) (`daringfireball.net`)
-- [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste) (`idiallo.com`)
-- [It’s already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) (`geohot.github.io`)
+- [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) (`simonwillison.net`)
+- [Nano Banana 3 can reliably generate images that are not “AI Slop”](https://minimaxir.com/2026/12/nano-banana-3/) (`minimaxir.com`)
