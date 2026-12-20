@@ -1,7 +1,7 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-20 16:14:49 UTC
+Generated at: 2026-12-20 20:11:51 UTC
 
-- [Winter solstice](https://www.johndcook.com/blog/2026/12/20/winter-solstice/) (`johndcook.com`)
-- [Two Years of FIRE - what's worked, what hasn't](https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/) (`shkspr.mobi`)
-- [How to use heat sinks](https://dfarq.homeip.net/how-to-use-heat-sinks/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-heat-sinks) (`dfarq.homeip.net`)
+- [WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) (`daringfireball.net`)
+- [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste) (`idiallo.com`)
+- [It’s already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) (`geohot.github.io`)
