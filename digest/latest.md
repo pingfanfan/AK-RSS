@@ -1,5 +1,6 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-20 01:11:35 UTC
+Generated at: 2026-12-20 11:16:06 UTC
 
-- [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/) (`simonwillison.net`)
+- [Finding hay in a haystack](https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/) (`johndcook.com`)
+- [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)](https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html) (`oldvcr.blogspot.com`)
