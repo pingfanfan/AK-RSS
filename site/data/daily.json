@@ -1,49 +1,54 @@
 {
-  "generated_at": "2026-12-19T22:25:31Z",
+  "generated_at": "2026-12-20T01:11:46Z",
   "days": [
     {
       "date": "2026-12-19",
-      "total": 11,
+      "total": 12,
       "feeds": [
         "johndcook.com (2)",
+        "simonwillison.net (2)",
         "computer.rip (1)",
         "construction-physics.com (1)",
         "daringfireball.net (1)",
-        "dfarq.homeip.net (1)",
-        "lcamtuf.substack.com (1)"
+        "dfarq.homeip.net (1)"
       ],
       "highlights": [
+        "simonwillison.net · How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
         "simonwillison.net · Quoting Maciej Cegłowski",
         "righto.com · Brilliant Computer Chip Diné Weaving",
         "johndcook.com · Fermat’s Latest Theorem",
         "johndcook.com · Connecting statistics and complex analysis",
-        "construction-physics.com · Reading List 12/19/26",
-        "shkspr.mobi · Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆"
+        "construction-physics.com · Reading List 12/19/26"
       ],
       "key_points": [
-        "Quoting Maciej Cegłowski",
-        "Brilliant Computer Chip Diné Weaving",
-        "Fermat’s Latest Theorem",
-        "Connecting statistics and complex analysis"
-      ],
-      "key_points_zh": [
-        "Quoting Maciej Cegłowski",
-        "Brilliant Computer Chip Diné Weaving",
-        "Fermat’s Latest Theorem",
-        "Connecting statistics and complex analysis"
-      ],
-      "key_points_en": [
-        "Quoting Maciej Cegłowski",
-        "Brilliant Computer Chip Diné Weaving",
-        "Fermat’s Latest Theorem",
-        "Connecting statistics and complex analysis"
-      ],
-      "tweet_drafts": [
+        "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
         "Quoting Maciej Cegłowski",
         "Brilliant Computer Chip Diné Weaving",
         "Fermat’s Latest Theorem"
       ],
+      "key_points_zh": [
+        "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "Quoting Maciej Cegłowski",
+        "Brilliant Computer Chip Diné Weaving",
+        "Fermat’s Latest Theorem"
+      ],
+      "key_points_en": [
+        "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "Quoting Maciej Cegłowski",
+        "Brilliant Computer Chip Diné Weaving",
+        "Fermat’s Latest Theorem"
+      ],
+      "tweet_drafts": [
+        "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "Quoting Maciej Cegłowski",
+        "Brilliant Computer Chip Diné Weaving"
+      ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "link": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+        },
         {
           "feed_title": "simonwillison.net",
           "title": "Quoting Maciej Cegłowski",
@@ -53,27 +58,22 @@
           "feed_title": "righto.com",
           "title": "Brilliant Computer Chip Diné Weaving",
           "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
-        },
-        {
-          "feed_title": "johndcook.com",
-          "title": "Fermat’s Latest Theorem",
-          "link": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/"
         }
       ],
-      "summary_zh": "2026-12-19 技术日报：Quoting Maciej Cegłowski；Brilliant Computer Chip Diné Weaving；Fermat’s Latest Theorem。",
-      "summary_en": "Daily brief (2026-12-19): Quoting Maciej Cegłowski; Brilliant Computer Chip Diné Weaving; Fermat’s Latest Theorem.",
+      "summary_zh": "2026-12-19 技术日报：How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)；Quoting Maciej Cegłowski；Brilliant Computer Chip Diné Weaving。",
+      "summary_en": "Daily brief (2026-12-19): How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19); Quoting Maciej Cegłowski; Brilliant Computer Chip Diné Weaving.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-19 日报】Quoting Maciej Cegłowski；Brilliant Computer Chip Diné Weaving；Fermat’s Latest Theorem。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-19): Quoting Maciej Cegłowski; Brilliant Computer Chip Diné Weaving; Fermat’s Latest Theorem. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-19 日报】How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)；Quoting Maciej Cegłowski；Brilliant Computer Chip Diné Weaving。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-19): How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19); Quoting Maciej Cegłowski; Brilliant Computer Chip Diné Weaving. Actionable takeaways included. What would you ship next? #AI #Enginee"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-19）\n- Quoting Maciej Cegłowski\n- Brilliant Computer Chip Diné Weaving\n- Fermat’s Latest Theorem\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/19/maciej-ceglowski/\n- http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\n- https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-19)\n- Quoting Maciej Cegłowski\n- Brilliant Computer Chip Diné Weaving\n- Fermat’s Latest Theorem\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/19/maciej-ceglowski/\n- http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\n- https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-19）\n- How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n- Quoting Maciej Cegłowski\n- Brilliant Computer Chip Diné Weaving\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/19/datasette-io/\n- https://simonwillison.net/2026/Dec/19/maciej-ceglowski/\n- http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-19)\n- How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n- Quoting Maciej Cegłowski\n- Brilliant Computer Chip Diné Weaving\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/19/datasette-io/\n- https://simonwillison.net/2026/Dec/19/maciej-ceglowski/\n- http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Quoting Maciej Cegłowski；Brilliant Computer Chip Diné Weaving；Fermat’s Latest Theorem。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Quoting Maciej Cegłowski; Brilliant Computer Chip Diné Weaving; Fermat’s Latest Theorem.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)；Quoting Maciej Cegłowski；Brilliant Computer Chip Diné Weaving。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19); Quoting Maciej Cegłowski; Brilliant Computer Chip Diné Weaving.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -472,27 +472,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "computer.rip · advent of places - sun sites",
+        "xeiaso.net · Bullying works",
         "lucumr.pocoo.org · A Language For Nobody",
-        "xeiaso.net · Bullying works"
+        "seangoedecke.com · Software bugs are socially constructed"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "Bullying works"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "Bullying works"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "Bullying works"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -624,27 +624,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "idiallo.com · Loud",
         "blog.jim-nielsen.com · re: Infecting",
+        "idiallo.com · Loud",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
