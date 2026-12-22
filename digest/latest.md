@@ -1,11 +1,9 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-22 02:55:34 UTC
+Generated at: 2026-12-22 13:02:13 UTC
 
-- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) (`simonwillison.net`)
-- [[Sponsor] Queue: Your New Contacts App](https://queue.community/?ref=df-post) (`daringfireball.net`)
-- [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) (`krebsonsecurity.com`)
-- [2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/) (`seangoedecke.com`)
-- [Pay me nine figures and nobody gets hurt](https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets) (`garymarcus.substack.com`)
-- [Nothing’s A Lost Cause](https://feed.tedium.co/link/15204/17574624/google-search-ftc-public-reaction) (`tedium.co`)
-- [advent of places - little devil's slide military reservation](https://computer.rip/2026-12-21-advent-21.html) (`computer.rip`)
+- [What's that file on your computer?](https://idiallo.com/blog/whats-that-file-on-your-computer) (`idiallo.com`)
+- [Post-quantum digital signatures](https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/) (`johndcook.com`)
+- [Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆](https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/) (`shkspr.mobi`)
+- [What happened to Maxtor hard drives](https://dfarq.homeip.net/what-happened-to-maxtor-hard-drives/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-maxtor-hard-drives) (`dfarq.homeip.net`)
+- [VC time travelling in Emacs](https://entropicthoughts.com/time-travelling-with-vc-mode) (`entropicthoughts.com`)
