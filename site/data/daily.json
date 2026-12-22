@@ -1,85 +1,130 @@
 {
-  "generated_at": "2026-12-21T21:52:36Z",
+  "generated_at": "2026-12-22T02:55:43Z",
   "days": [
     {
-      "date": "2026-12-21",
-      "total": 10,
+      "date": "2026-12-22",
+      "total": 1,
       "feeds": [
-        "blog.jim-nielsen.com (1)",
-        "borretti.me (1)",
-        "daringfireball.net (1)",
-        "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)",
-        "it-notes.dragas.net (1)"
+        "seangoedecke.com (1)"
       ],
       "highlights": [
-        "simonwillison.net · Datasette Files (Datasette Advent Day 21)",
-        "daringfireball.net · A Two-Minute Taste of Newsmax",
-        "blog.jim-nielsen.com · A Link To Links About Links",
-        "troyhunt.com · Weekly Update 535: Live From Oslo With Stefán",
-        "johndcook.com · Shape vs Position",
-        "devblogs.microsoft.com/oldnewthing · Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering"
+        "seangoedecke.com · 2026 was another great year for this blog"
       ],
       "key_points": [
-        "Datasette Files (Datasette Advent Day 21)",
-        "A Two-Minute Taste of Newsmax",
-        "A Link To Links About Links",
-        "Weekly Update 535: Live From Oslo With Stefán"
+        "2026 was another great year for this blog"
       ],
       "key_points_zh": [
-        "Datasette Files (Datasette Advent Day 21)",
-        "A Two-Minute Taste of Newsmax",
-        "A Link To Links About Links",
-        "Weekly Update 535: Live From Oslo With Stefán"
+        "2026 was another great year for this blog"
       ],
       "key_points_en": [
-        "Datasette Files (Datasette Advent Day 21)",
-        "A Two-Minute Taste of Newsmax",
-        "A Link To Links About Links",
-        "Weekly Update 535: Live From Oslo With Stefán"
+        "2026 was another great year for this blog"
       ],
       "tweet_drafts": [
-        "Datasette Files (Datasette Advent Day 21)",
-        "A Two-Minute Taste of Newsmax",
-        "A Link To Links About Links"
+        "2026 was another great year for this blog"
+      ],
+      "sources": [
+        {
+          "feed_title": "seangoedecke.com",
+          "title": "2026 was another great year for this blog",
+          "link": "https://seangoedecke.com/2026-wrapup/"
+        }
+      ],
+      "summary_zh": "2026-12-22 技术日报：2026 was another great year for this blog。",
+      "summary_en": "Daily brief (2026-12-22): 2026 was another great year for this blog.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-22 日报】2026 was another great year for this blog。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-22): 2026 was another great year for this blog. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-22）\n- 2026 was another great year for this blog\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://seangoedecke.com/2026-wrapup/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-22)\n- 2026 was another great year for this blog\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://seangoedecke.com/2026-wrapup/\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：2026 was another great year for this blog。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: 2026 was another great year for this blog.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "total": 15,
+      "feeds": [
+        "daringfireball.net (2)",
+        "simonwillison.net (2)",
+        "blog.jim-nielsen.com (1)",
+        "borretti.me (1)",
+        "computer.rip (1)",
+        "devblogs.microsoft.com/oldnewthing (1)"
+      ],
+      "highlights": [
+        "simonwillison.net · Quoting Artificial Analysis",
+        "daringfireball.net · [Sponsor] Queue: Your New Contacts App",
+        "krebsonsecurity.com · Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "simonwillison.net · Datasette Files (Datasette Advent Day 21)",
+        "daringfireball.net · A Two-Minute Taste of Newsmax",
+        "blog.jim-nielsen.com · A Link To Links About Links"
+      ],
+      "key_points": [
+        "Quoting Artificial Analysis",
+        "[Sponsor] Queue: Your New Contacts App",
+        "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "Datasette Files (Datasette Advent Day 21)"
+      ],
+      "key_points_zh": [
+        "Quoting Artificial Analysis",
+        "[Sponsor] Queue: Your New Contacts App",
+        "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "Datasette Files (Datasette Advent Day 21)"
+      ],
+      "key_points_en": [
+        "Quoting Artificial Analysis",
+        "[Sponsor] Queue: Your New Contacts App",
+        "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "Datasette Files (Datasette Advent Day 21)"
+      ],
+      "tweet_drafts": [
+        "Quoting Artificial Analysis",
+        "[Sponsor] Queue: Your New Contacts App",
+        "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge"
       ],
       "sources": [
         {
           "feed_title": "simonwillison.net",
-          "title": "Datasette Files (Datasette Advent Day 21)",
-          "link": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+          "title": "Quoting Artificial Analysis",
+          "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
         },
         {
           "feed_title": "daringfireball.net",
-          "title": "A Two-Minute Taste of Newsmax",
-          "link": "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c"
+          "title": "[Sponsor] Queue: Your New Contacts App",
+          "link": "https://queue.community/?ref=df-post"
         },
         {
-          "feed_title": "blog.jim-nielsen.com",
-          "title": "A Link To Links About Links",
-          "link": "https://blog.jim-nielsen.com/2026/links-links-links/"
+          "feed_title": "krebsonsecurity.com",
+          "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+          "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
         }
       ],
-      "summary_zh": "2026-12-21 技术日报：Datasette Files (Datasette Advent Day 21)；A Two-Minute Taste of Newsmax；A Link To Links About Links。",
-      "summary_en": "Daily brief (2026-12-21): Datasette Files (Datasette Advent Day 21); A Two-Minute Taste of Newsmax; A Link To Links About Links.",
+      "summary_zh": "2026-12-21 技术日报：Quoting Artificial Analysis；[Sponsor] Queue: Your New Contacts App；Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge。",
+      "summary_en": "Daily brief (2026-12-21): Quoting Artificial Analysis; [Sponsor] Queue: Your New Contacts App; Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-21 日报】Datasette Files (Datasette Advent Day 21)；A Two-Minute Taste of Newsmax；A Link To Links About Links。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-21): Datasette Files (Datasette Advent Day 21); A Two-Minute Taste of Newsmax; A Link To Links About Links. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-21 日报】Quoting Artificial Analysis；[Sponsor] Queue: Your New Contacts App；Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-21): Quoting Artificial Analysis; [Sponsor] Queue: Your New Contacts App; Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-21）\n- Datasette Files (Datasette Advent Day 21)\n- A Two-Minute Taste of Newsmax\n- A Link To Links About Links\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/21/datasette-files/\n- https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c\n- https://blog.jim-nielsen.com/2026/links-links-links/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-21)\n- Datasette Files (Datasette Advent Day 21)\n- A Two-Minute Taste of Newsmax\n- A Link To Links About Links\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/21/datasette-files/\n- https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c\n- https://blog.jim-nielsen.com/2026/links-links-links/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-21）\n- Quoting Artificial Analysis\n- [Sponsor] Queue: Your New Contacts App\n- Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/21/artificial-analysis/\n- https://queue.community/?ref=df-post\n- https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-21)\n- Quoting Artificial Analysis\n- [Sponsor] Queue: Your New Contacts App\n- Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/21/artificial-analysis/\n- https://queue.community/?ref=df-post\n- https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Datasette Files (Datasette Advent Day 21)；A Two-Minute Taste of Newsmax；A Link To Links About Links。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Datasette Files (Datasette Advent Day 21); A Two-Minute Taste of Newsmax; A Link To Links About Links.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Quoting Artificial Analysis；[Sponsor] Queue: Your New Contacts App；Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Quoting Artificial Analysis; [Sponsor] Queue: Your New Contacts App; Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
     {
       "date": "2026-12-20",
-      "total": 11,
+      "total": 12,
       "feeds": [
         "johndcook.com (2)",
         "computer.rip (1)",
@@ -624,27 +669,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "lucumr.pocoo.org · A Language For Nobody",
-        "xeiaso.net · Bullying works",
-        "computer.rip · advent of places - sun sites"
+        "computer.rip · advent of places - sun sites",
+        "seangoedecke.com · Software bugs are socially constructed",
+        "lucumr.pocoo.org · A Language For Nobody"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "A Language For Nobody"
+        "advent of places - sun sites"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "A Language For Nobody"
+        "advent of places - sun sites"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "A Language For Nobody"
+        "advent of places - sun sites"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -2202,82 +2247,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：Finite Projective Spaces；GLM-5.4: Toward Generalized Coding with Our First Loop Transformer；Do-it-yourself meta-analysis。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: Finite Projective Spaces; GLM-5.4: Toward Generalized Coding with Our First Loop Transformer; Do-it-yourself meta-analysis.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "total": 9,
-      "feeds": [
-        "computer.rip (1)",
-        "daringfireball.net (1)",
-        "dfarq.homeip.net (1)",
-        "garymarcus.substack.com (1)",
-        "geohot.github.io (1)",
-        "seangoedecke.com (1)"
-      ],
-      "highlights": [
-        "daringfireball.net · Ivy",
-        "simonwillison.net · Select Styling Specimens",
-        "garymarcus.substack.com · Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?",
-        "geohot.github.io · slopcore",
-        "shkspr.mobi · I don't enjoy being pampered",
-        "dfarq.homeip.net · Mouse for Tandy 1000"
-      ],
-      "key_points": [
-        "Ivy",
-        "Select Styling Specimens",
-        "Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?",
-        "slopcore"
-      ],
-      "key_points_zh": [
-        "Ivy",
-        "Select Styling Specimens",
-        "Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?",
-        "slopcore"
-      ],
-      "key_points_en": [
-        "Ivy",
-        "Select Styling Specimens",
-        "Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?",
-        "slopcore"
-      ],
-      "tweet_drafts": [
-        "Ivy",
-        "Select Styling Specimens",
-        "Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?"
-      ],
-      "sources": [
-        {
-          "feed_title": "daringfireball.net",
-          "title": "Ivy",
-          "link": "https://semantical.com/?utm_campaign=df-2026-12"
-        },
-        {
-          "feed_title": "simonwillison.net",
-          "title": "Select Styling Specimens",
-          "link": "https://simonwillison.net/2026/Nov/22/select-styling/"
-        },
-        {
-          "feed_title": "garymarcus.substack.com",
-          "title": "Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?",
-          "link": "https://garymarcus.substack.com/p/levent-alpoge-has-solved-the-riemann"
-        }
-      ],
-      "summary_zh": "2026-11-22 技术日报：Ivy；Select Styling Specimens；Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?。",
-      "summary_en": "Daily brief (2026-11-22): Ivy; Select Styling Specimens; Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-22 日报】Ivy；Select Styling Specimens；Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-22): Ivy; Select Styling Specimens; Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-22）\n- Ivy\n- Select Styling Specimens\n- Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://semantical.com/?utm_campaign=df-2026-12\n- https://simonwillison.net/2026/Nov/22/select-styling/\n- https://garymarcus.substack.com/p/levent-alpoge-has-solved-the-riemann\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-22)\n- Ivy\n- Select Styling Specimens\n- Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://semantical.com/?utm_campaign=df-2026-12\n- https://simonwillison.net/2026/Nov/22/select-styling/\n- https://garymarcus.substack.com/p/levent-alpoge-has-solved-the-riemann\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：Ivy；Select Styling Specimens；Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Ivy; Select Styling Specimens; Levent Alpöge has solved the Riemann Hypothesis with help of Claude! What does it mean?.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }

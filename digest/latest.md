@@ -1,10 +1,11 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-21 21:52:23 UTC
+Generated at: 2026-12-22 02:55:34 UTC
 
-- [Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/) (`simonwillison.net`)
-- [A Two-Minute Taste of Newsmax](https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c) (`daringfireball.net`)
-- [Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering](https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/) (`devblogs.microsoft.com/oldnewthing`)
-- [Shape vs Position](https://www.johndcook.com/blog/2026/12/21/shape-vs-position/) (`johndcook.com`)
-- [A Link To Links About Links](https://blog.jim-nielsen.com/2026/links-links-links/) (`blog.jim-nielsen.com`)
-- [Weekly Update 535: Live From Oslo With Stefán](https://www.troyhunt.com/weekly-update-535/) (`troyhunt.com`)
+- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) (`simonwillison.net`)
+- [[Sponsor] Queue: Your New Contacts App](https://queue.community/?ref=df-post) (`daringfireball.net`)
+- [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) (`krebsonsecurity.com`)
+- [2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/) (`seangoedecke.com`)
+- [Pay me nine figures and nobody gets hurt](https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets) (`garymarcus.substack.com`)
+- [Nothing’s A Lost Cause](https://feed.tedium.co/link/15204/17574624/google-search-ftc-public-reaction) (`tedium.co`)
+- [advent of places - little devil's slide military reservation](https://computer.rip/2026-12-21-advent-21.html) (`computer.rip`)
