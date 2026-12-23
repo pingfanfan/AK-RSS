@@ -1,9 +1,54 @@
 {
-  "generated_at": "2026-12-22T19:57:44Z",
+  "generated_at": "2026-12-23T00:05:16Z",
   "days": [
     {
+      "date": "2026-12-28",
+      "total": 1,
+      "feeds": [
+        "susam.net (1)"
+      ],
+      "highlights": [
+        "susam.net · Dec '26 Notes"
+      ],
+      "key_points": [
+        "Dec '26 Notes"
+      ],
+      "key_points_zh": [
+        "Dec '26 Notes"
+      ],
+      "key_points_en": [
+        "Dec '26 Notes"
+      ],
+      "tweet_drafts": [
+        "Dec '26 Notes"
+      ],
+      "sources": [
+        {
+          "feed_title": "susam.net",
+          "title": "Dec '26 Notes",
+          "link": "https://susam.net/26l.html"
+        }
+      ],
+      "summary_zh": "2026-12-28 技术日报：Dec '26 Notes。",
+      "summary_en": "Daily brief (2026-12-28): Dec '26 Notes.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-28 日报】Dec '26 Notes。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-28): Dec '26 Notes. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-28）\n- Dec '26 Notes\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://susam.net/26l.html\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-28)\n- Dec '26 Notes\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://susam.net/26l.html\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Dec '26 Notes。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Dec '26 Notes.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
       "date": "2026-12-22",
-      "total": 7,
+      "total": 8,
       "feeds": [
         "buttondown.com/hillelwayne (1)",
         "dfarq.homeip.net (1)",
@@ -13,37 +58,42 @@
         "seangoedecke.com (1)"
       ],
       "highlights": [
+        "simonwillison.net · datasette-export-database 0.3a3",
         "dwarkesh.com · Sergey Levine – Will we unlock general-purpose robotics in 2027?",
         "buttondown.com/hillelwayne · My challenge to everyone making TLA+ model checkers",
         "johndcook.com · Post-quantum digital signatures",
         "shkspr.mobi · Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
-        "dfarq.homeip.net · What happened to Maxtor hard drives",
-        "idiallo.com · What's that file on your computer?"
+        "dfarq.homeip.net · What happened to Maxtor hard drives"
       ],
       "key_points": [
-        "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
-        "My challenge to everyone making TLA+ model checkers",
-        "Post-quantum digital signatures",
-        "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆"
-      ],
-      "key_points_zh": [
-        "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
-        "My challenge to everyone making TLA+ model checkers",
-        "Post-quantum digital signatures",
-        "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆"
-      ],
-      "key_points_en": [
-        "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
-        "My challenge to everyone making TLA+ model checkers",
-        "Post-quantum digital signatures",
-        "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆"
-      ],
-      "tweet_drafts": [
+        "datasette-export-database 0.3a3",
         "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
         "My challenge to everyone making TLA+ model checkers",
         "Post-quantum digital signatures"
       ],
+      "key_points_zh": [
+        "datasette-export-database 0.3a3",
+        "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+        "My challenge to everyone making TLA+ model checkers",
+        "Post-quantum digital signatures"
+      ],
+      "key_points_en": [
+        "datasette-export-database 0.3a3",
+        "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+        "My challenge to everyone making TLA+ model checkers",
+        "Post-quantum digital signatures"
+      ],
+      "tweet_drafts": [
+        "datasette-export-database 0.3a3",
+        "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+        "My challenge to everyone making TLA+ model checkers"
+      ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "datasette-export-database 0.3a3",
+          "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+        },
         {
           "feed_title": "dwarkesh.com",
           "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
@@ -53,27 +103,22 @@
           "feed_title": "buttondown.com/hillelwayne",
           "title": "My challenge to everyone making TLA+ model checkers",
           "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/"
-        },
-        {
-          "feed_title": "johndcook.com",
-          "title": "Post-quantum digital signatures",
-          "link": "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/"
         }
       ],
-      "summary_zh": "2026-12-22 技术日报：Sergey Levine – Will we unlock general-purpose robotics in 2027?；My challenge to everyone making TLA+ model checkers；Post-quantum digital signatures。",
-      "summary_en": "Daily brief (2026-12-22): Sergey Levine – Will we unlock general-purpose robotics in 2027?; My challenge to everyone making TLA+ model checkers; Post-quantum digital signatures.",
+      "summary_zh": "2026-12-22 技术日报：datasette-export-database 0.3a3；Sergey Levine – Will we unlock general-purpose robotics in 2027?；My challenge to everyone making TLA+ model checkers。",
+      "summary_en": "Daily brief (2026-12-22): datasette-export-database 0.3a3; Sergey Levine – Will we unlock general-purpose robotics in 2027?; My challenge to everyone making TLA+ model checkers.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-22 日报】Sergey Levine – Will we unlock general-purpose robotics in 2027?；My challenge to everyone making TLA+ model checkers；Post-quantum digital signatures。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-22): Sergey Levine – Will we unlock general-purpose robotics in 2027?; My challenge to everyone making TLA+ model checkers; Post-quantum digital signatures. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildI"
+          "zh": "【2026-12-22 日报】datasette-export-database 0.3a3；Sergey Levine – Will we unlock general-purpose robotics in 2027?；My challenge to everyone making TLA+ model checkers。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-22): datasette-export-database 0.3a3; Sergey Levine – Will we unlock general-purpose robotics in 2027?; My challenge to everyone making TLA+ model checkers. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildI"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-22）\n- Sergey Levine – Will we unlock general-purpose robotics in 2027?\n- My challenge to everyone making TLA+ model checkers\n- Post-quantum digital signatures\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.dwarkesh.com/p/sergey-levine-2\n- https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/\n- https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-22)\n- Sergey Levine – Will we unlock general-purpose robotics in 2027?\n- My challenge to everyone making TLA+ model checkers\n- Post-quantum digital signatures\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.dwarkesh.com/p/sergey-levine-2\n- https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/\n- https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-22）\n- datasette-export-database 0.3a3\n- Sergey Levine – Will we unlock general-purpose robotics in 2027?\n- My challenge to everyone making TLA+ model checkers\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/22/datasette-export-database/\n- https://www.dwarkesh.com/p/sergey-levine-2\n- https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-22)\n- datasette-export-database 0.3a3\n- Sergey Levine – Will we unlock general-purpose robotics in 2027?\n- My challenge to everyone making TLA+ model checkers\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/22/datasette-export-database/\n- https://www.dwarkesh.com/p/sergey-levine-2\n- https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Sergey Levine – Will we unlock general-purpose robotics in 2027?；My challenge to everyone making TLA+ model checkers；Post-quantum digital signatures。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Sergey Levine – Will we unlock general-purpose robotics in 2027?; My challenge to everyone making TLA+ model checkers; Post-quantum digital signatures.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：datasette-export-database 0.3a3；Sergey Levine – Will we unlock general-purpose robotics in 2027?；My challenge to everyone making TLA+ model checkers。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: datasette-export-database 0.3a3; Sergey Levine – Will we unlock general-purpose robotics in 2027?; My challenge to everyone making TLA+ model checkers.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -701,7 +746,7 @@
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
         "computer.rip · advent of places - sun sites",
-        "lucumr.pocoo.org · A Language For Nobody",
+        "seangoedecke.com · Software bugs are socially constructed",
         "xeiaso.net · Bullying works"
       ],
       "key_points": [
@@ -2202,82 +2247,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：Engadget Scoop Claims iPhone 18e Will Have a Camera Plateau；Three LLM inflection points in twelve months；Responding to objections to recursive self-improvement。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: Engadget Scoop Claims iPhone 18e Will Have a Camera Plateau; Three LLM inflection points in twelve months; Responding to objections to recursive self-improvement.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "total": 14,
-      "feeds": [
-        "johndcook.com (2)",
-        "abortretry.fail (1)",
-        "blog.jim-nielsen.com (1)",
-        "daringfireball.net (1)",
-        "dfarq.homeip.net (1)",
-        "entropicthoughts.com (1)"
-      ],
-      "highlights": [
-        "johndcook.com · Finite Projective Spaces",
-        "simonwillison.net · GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-        "entropicthoughts.com · Do-it-yourself meta-analysis",
-        "blog.jim-nielsen.com · Am I A Design Engineer?",
-        "daringfireball.net · Semafor: ‘Hours Before Huang’s Reinstatement, Trump Called Nvidia’s Board to Argue for His Return’",
-        "pluralistic.net · Pluralistic: The Debt Trap (23 Nov 2026)"
-      ],
-      "key_points": [
-        "Finite Projective Spaces",
-        "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-        "Do-it-yourself meta-analysis",
-        "Am I A Design Engineer?"
-      ],
-      "key_points_zh": [
-        "Finite Projective Spaces",
-        "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-        "Do-it-yourself meta-analysis",
-        "Am I A Design Engineer?"
-      ],
-      "key_points_en": [
-        "Finite Projective Spaces",
-        "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-        "Do-it-yourself meta-analysis",
-        "Am I A Design Engineer?"
-      ],
-      "tweet_drafts": [
-        "Finite Projective Spaces",
-        "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-        "Do-it-yourself meta-analysis"
-      ],
-      "sources": [
-        {
-          "feed_title": "johndcook.com",
-          "title": "Finite Projective Spaces",
-          "link": "https://www.johndcook.com/blog/2026/11/23/finite-projective-spaces/"
-        },
-        {
-          "feed_title": "simonwillison.net",
-          "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-          "link": "https://simonwillison.net/2026/Nov/23/glm-54/"
-        },
-        {
-          "feed_title": "entropicthoughts.com",
-          "title": "Do-it-yourself meta-analysis",
-          "link": "https://entropicthoughts.com/diy-meta-analysis"
-        }
-      ],
-      "summary_zh": "2026-11-23 技术日报：Finite Projective Spaces；GLM-5.4: Toward Generalized Coding with Our First Loop Transformer；Do-it-yourself meta-analysis。",
-      "summary_en": "Daily brief (2026-11-23): Finite Projective Spaces; GLM-5.4: Toward Generalized Coding with Our First Loop Transformer; Do-it-yourself meta-analysis.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-23 日报】Finite Projective Spaces；GLM-5.4: Toward Generalized Coding with Our First Loop Transformer；Do-it-yourself meta-analysis。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-23): Finite Projective Spaces; GLM-5.4: Toward Generalized Coding with Our First Loop Transformer; Do-it-yourself meta-analysis. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-23）\n- Finite Projective Spaces\n- GLM-5.4: Toward Generalized Coding with Our First Loop Transformer\n- Do-it-yourself meta-analysis\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.johndcook.com/blog/2026/11/23/finite-projective-spaces/\n- https://simonwillison.net/2026/Nov/23/glm-54/\n- https://entropicthoughts.com/diy-meta-analysis\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-23)\n- Finite Projective Spaces\n- GLM-5.4: Toward Generalized Coding with Our First Loop Transformer\n- Do-it-yourself meta-analysis\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.johndcook.com/blog/2026/11/23/finite-projective-spaces/\n- https://simonwillison.net/2026/Nov/23/glm-54/\n- https://entropicthoughts.com/diy-meta-analysis\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：Finite Projective Spaces；GLM-5.4: Toward Generalized Coding with Our First Loop Transformer；Do-it-yourself meta-analysis。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Finite Projective Spaces; GLM-5.4: Toward Generalized Coding with Our First Loop Transformer; Do-it-yourself meta-analysis.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
