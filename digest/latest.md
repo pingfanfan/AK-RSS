@@ -1,7 +1,6 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-23 19:22:25 UTC
+Generated at: 2026-12-23 23:46:34 UTC
 
-- [Is Technological Stagnation Behind Construction’s Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind) (`construction-physics.com`)
-- [The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/) (`wheresyoured.at`)
-- [An overview of inference economics](https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&utm_medium=rss&utm_campaign=feed) (`martinalderson.com`)
+- [Mega Pebble software update!](https://repebble.com/blog/mega-pebble-software-update) (`ericmigi.com`)
+- [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT) (`daringfireball.net`)
