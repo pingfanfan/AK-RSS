@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:46:47Z",
+  "generated_at": "2026-12-24T12:52:21Z",
   "days": [
     {
       "date": "2026-12-28",
@@ -47,48 +47,109 @@
       }
     },
     {
-      "date": "2026-12-23",
-      "total": 9,
+      "date": "2026-12-24",
+      "total": 2,
       "feeds": [
+        "dfarq.homeip.net (1)",
+        "shkspr.mobi (1)"
+      ],
+      "highlights": [
+        "shkspr.mobi · Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+        "dfarq.homeip.net · The first web server"
+      ],
+      "key_points": [
+        "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+        "The first web server"
+      ],
+      "key_points_zh": [
+        "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+        "The first web server"
+      ],
+      "key_points_en": [
+        "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+        "The first web server"
+      ],
+      "tweet_drafts": [
+        "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+        "The first web server"
+      ],
+      "sources": [
+        {
+          "feed_title": "shkspr.mobi",
+          "title": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+          "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+        },
+        {
+          "feed_title": "dfarq.homeip.net",
+          "title": "The first web server",
+          "link": "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=the-first-web-server"
+        }
+      ],
+      "summary_zh": "2026-12-24 技术日报：Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆；The first web server。",
+      "summary_en": "Daily brief (2026-12-24): Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆; The first web server.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-24 日报】Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆；The first web server。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-24): Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆; The first web server. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-24）\n- Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆\n- The first web server\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/\n- https://dfarq.homeip.net/the-first-web-server/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=the-first-web-server\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-24)\n- Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆\n- The first web server\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/\n- https://dfarq.homeip.net/the-first-web-server/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=the-first-web-server\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆；The first web server。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆; The first web server.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "total": 11,
+      "feeds": [
+        "simonwillison.net (2)",
+        "computer.rip (1)",
         "construction-physics.com (1)",
         "daringfireball.net (1)",
         "dfarq.homeip.net (1)",
-        "ericmigi.com (1)",
-        "martinalderson.com (1)",
-        "nesbitt.io (1)"
+        "ericmigi.com (1)"
       ],
       "highlights": [
+        "simonwillison.net · Datasette Edit (Datasette Advent Day 23)",
         "daringfireball.net · Clint Eastwood Dies at 96",
         "wheresyoured.at · The 2026 Hater's Guide To The AI Bubble",
         "construction-physics.com · Is Technological Stagnation Behind Construction’s Poor Productivity?",
         "shkspr.mobi · Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆",
-        "dfarq.homeip.net · The Egghead breach of 2000",
-        "simonwillison.net · Quoting Boris Cherny"
+        "dfarq.homeip.net · The Egghead breach of 2000"
       ],
       "key_points": [
-        "Clint Eastwood Dies at 96",
-        "The 2026 Hater's Guide To The AI Bubble",
-        "Is Technological Stagnation Behind Construction’s Poor Productivity?",
-        "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆"
-      ],
-      "key_points_zh": [
-        "Clint Eastwood Dies at 96",
-        "The 2026 Hater's Guide To The AI Bubble",
-        "Is Technological Stagnation Behind Construction’s Poor Productivity?",
-        "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆"
-      ],
-      "key_points_en": [
-        "Clint Eastwood Dies at 96",
-        "The 2026 Hater's Guide To The AI Bubble",
-        "Is Technological Stagnation Behind Construction’s Poor Productivity?",
-        "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆"
-      ],
-      "tweet_drafts": [
+        "Datasette Edit (Datasette Advent Day 23)",
         "Clint Eastwood Dies at 96",
         "The 2026 Hater's Guide To The AI Bubble",
         "Is Technological Stagnation Behind Construction’s Poor Productivity?"
       ],
+      "key_points_zh": [
+        "Datasette Edit (Datasette Advent Day 23)",
+        "Clint Eastwood Dies at 96",
+        "The 2026 Hater's Guide To The AI Bubble",
+        "Is Technological Stagnation Behind Construction’s Poor Productivity?"
+      ],
+      "key_points_en": [
+        "Datasette Edit (Datasette Advent Day 23)",
+        "Clint Eastwood Dies at 96",
+        "The 2026 Hater's Guide To The AI Bubble",
+        "Is Technological Stagnation Behind Construction’s Poor Productivity?"
+      ],
+      "tweet_drafts": [
+        "Datasette Edit (Datasette Advent Day 23)",
+        "Clint Eastwood Dies at 96",
+        "The 2026 Hater's Guide To The AI Bubble"
+      ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Datasette Edit (Datasette Advent Day 23)",
+          "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+        },
         {
           "feed_title": "daringfireball.net",
           "title": "Clint Eastwood Dies at 96",
@@ -98,27 +159,22 @@
           "feed_title": "wheresyoured.at",
           "title": "The 2026 Hater's Guide To The AI Bubble",
           "link": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/"
-        },
-        {
-          "feed_title": "construction-physics.com",
-          "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
-          "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind"
         }
       ],
-      "summary_zh": "2026-12-23 技术日报：Clint Eastwood Dies at 96；The 2026 Hater's Guide To The AI Bubble；Is Technological Stagnation Behind Construction’s Poor Productivity?。",
-      "summary_en": "Daily brief (2026-12-23): Clint Eastwood Dies at 96; The 2026 Hater's Guide To The AI Bubble; Is Technological Stagnation Behind Construction’s Poor Productivity?.",
+      "summary_zh": "2026-12-23 技术日报：Datasette Edit (Datasette Advent Day 23)；Clint Eastwood Dies at 96；The 2026 Hater's Guide To The AI Bubble。",
+      "summary_en": "Daily brief (2026-12-23): Datasette Edit (Datasette Advent Day 23); Clint Eastwood Dies at 96; The 2026 Hater's Guide To The AI Bubble.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-23 日报】Clint Eastwood Dies at 96；The 2026 Hater's Guide To The AI Bubble；Is Technological Stagnation Behind Construction’s Poor Productivity?。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-23): Clint Eastwood Dies at 96; The 2026 Hater's Guide To The AI Bubble; Is Technological Stagnation Behind Construction’s Poor Productivity?. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-23 日报】Datasette Edit (Datasette Advent Day 23)；Clint Eastwood Dies at 96；The 2026 Hater's Guide To The AI Bubble。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-23): Datasette Edit (Datasette Advent Day 23); Clint Eastwood Dies at 96; The 2026 Hater's Guide To The AI Bubble. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-23）\n- Clint Eastwood Dies at 96\n- The 2026 Hater's Guide To The AI Bubble\n- Is Technological Stagnation Behind Construction’s Poor Productivity?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT\n- https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/\n- https://www.construction-physics.com/p/is-technological-stagnation-behind\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-23)\n- Clint Eastwood Dies at 96\n- The 2026 Hater's Guide To The AI Bubble\n- Is Technological Stagnation Behind Construction’s Poor Productivity?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT\n- https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/\n- https://www.construction-physics.com/p/is-technological-stagnation-behind\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-23）\n- Datasette Edit (Datasette Advent Day 23)\n- Clint Eastwood Dies at 96\n- The 2026 Hater's Guide To The AI Bubble\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/23/datasette-edit/\n- https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT\n- https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-23)\n- Datasette Edit (Datasette Advent Day 23)\n- Clint Eastwood Dies at 96\n- The 2026 Hater's Guide To The AI Bubble\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/23/datasette-edit/\n- https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT\n- https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Clint Eastwood Dies at 96；The 2026 Hater's Guide To The AI Bubble；Is Technological Stagnation Behind Construction’s Poor Productivity?。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Clint Eastwood Dies at 96; The 2026 Hater's Guide To The AI Bubble; Is Technological Stagnation Behind Construction’s Poor Productivity?.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Datasette Edit (Datasette Advent Day 23)；Clint Eastwood Dies at 96；The 2026 Hater's Guide To The AI Bubble。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Datasette Edit (Datasette Advent Day 23); Clint Eastwood Dies at 96; The 2026 Hater's Guide To The AI Bubble.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -821,27 +877,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "seangoedecke.com · Software bugs are socially constructed",
         "lucumr.pocoo.org · A Language For Nobody",
+        "computer.rip · advent of places - sun sites",
         "xeiaso.net · Bullying works"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Software bugs are socially constructed"
+        "A Language For Nobody"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Software bugs are socially constructed"
+        "A Language For Nobody"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Software bugs are socially constructed"
+        "A Language For Nobody"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -973,27 +1029,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "idiallo.com · Loud",
         "blog.jim-nielsen.com · re: Infecting",
+        "idiallo.com · Loud",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -2171,82 +2227,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：★ Obvious Affordances Are Due for a Comeback；Quoting Jack Despain Zhou；What happens when you put a non-agile object in the CoreApplication Properties?。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: ★ Obvious Affordances Are Due for a Comeback; Quoting Jack Despain Zhou; What happens when you put a non-agile object in the CoreApplication Properties?.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "total": 12,
-      "feeds": [
-        "blog.jim-nielsen.com (1)",
-        "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)",
-        "jeffgeerling.com (1)",
-        "johndcook.com (1)",
-        "lcamtuf.substack.com (1)"
-      ],
-      "highlights": [
-        "simonwillison.net · Quoting Scott Aaronson",
-        "jeffgeerling.com · Ansible Fails waiting for privilege escalation on Ubuntu 26",
-        "blog.jim-nielsen.com · Have You Tried Using Your Agent?",
-        "devblogs.microsoft.com/oldnewthing · Why did it seem that the entries in the CoreApplication Properties expired when the source application shut down?",
-        "johndcook.com · Covering a body with eight smaller copies of itself",
-        "pluralistic.net · Pluralistic: New York vs auto-enshittification (25 Nov 2026)"
-      ],
-      "key_points": [
-        "Quoting Scott Aaronson",
-        "Ansible Fails waiting for privilege escalation on Ubuntu 26",
-        "Have You Tried Using Your Agent?",
-        "Why did it seem that the entries in the CoreApplication Properties expired when the source application shut down?"
-      ],
-      "key_points_zh": [
-        "Quoting Scott Aaronson",
-        "Ansible Fails waiting for privilege escalation on Ubuntu 26",
-        "Have You Tried Using Your Agent?",
-        "Why did it seem that the entries in the CoreApplication Properties expired when the source application shut down?"
-      ],
-      "key_points_en": [
-        "Quoting Scott Aaronson",
-        "Ansible Fails waiting for privilege escalation on Ubuntu 26",
-        "Have You Tried Using Your Agent?",
-        "Why did it seem that the entries in the CoreApplication Properties expired when the source application shut down?"
-      ],
-      "tweet_drafts": [
-        "Quoting Scott Aaronson",
-        "Ansible Fails waiting for privilege escalation on Ubuntu 26",
-        "Have You Tried Using Your Agent?"
-      ],
-      "sources": [
-        {
-          "feed_title": "simonwillison.net",
-          "title": "Quoting Scott Aaronson",
-          "link": "https://simonwillison.net/2026/Nov/25/scott-aaronson/"
-        },
-        {
-          "feed_title": "jeffgeerling.com",
-          "title": "Ansible Fails waiting for privilege escalation on Ubuntu 26",
-          "link": "https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/"
-        },
-        {
-          "feed_title": "blog.jim-nielsen.com",
-          "title": "Have You Tried Using Your Agent?",
-          "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"
-        }
-      ],
-      "summary_zh": "2026-11-25 技术日报：Quoting Scott Aaronson；Ansible Fails waiting for privilege escalation on Ubuntu 26；Have You Tried Using Your Agent?。",
-      "summary_en": "Daily brief (2026-11-25): Quoting Scott Aaronson; Ansible Fails waiting for privilege escalation on Ubuntu 26; Have You Tried Using Your Agent?.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-25 日报】Quoting Scott Aaronson；Ansible Fails waiting for privilege escalation on Ubuntu 26；Have You Tried Using Your Agent?。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-25): Quoting Scott Aaronson; Ansible Fails waiting for privilege escalation on Ubuntu 26; Have You Tried Using Your Agent?. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-25）\n- Quoting Scott Aaronson\n- Ansible Fails waiting for privilege escalation on Ubuntu 26\n- Have You Tried Using Your Agent?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Nov/25/scott-aaronson/\n- https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/\n- https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-25)\n- Quoting Scott Aaronson\n- Ansible Fails waiting for privilege escalation on Ubuntu 26\n- Have You Tried Using Your Agent?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Nov/25/scott-aaronson/\n- https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/\n- https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：Quoting Scott Aaronson；Ansible Fails waiting for privilege escalation on Ubuntu 26；Have You Tried Using Your Agent?。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Quoting Scott Aaronson; Ansible Fails waiting for privilege escalation on Ubuntu 26; Have You Tried Using Your Agent?.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
