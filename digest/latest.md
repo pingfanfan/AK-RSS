@@ -1,7 +1,8 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-26 11:59:37 UTC
+Generated at: 2026-12-26 17:20:40 UTC
 
-- [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) (`simonwillison.net`)
-- [AI Videos are just like Six Seven](https://idiallo.com/blog/ai-videos-are-six-seven) (`idiallo.com`)
-- [This Week in Package Management: 26 December 2026](https://nesbitt.io/2026/12/26/this-week-in-package-management.html) (`nesbitt.io`)
+- [Watch the watch!](https://garymarcus.substack.com/p/watch-the-watch) (`garymarcus.substack.com`)
+- [Widest possible Möbius strip](https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/) (`johndcook.com`)
+- [Top Construction Physics Posts of 2026, and Suggest a Post Idea](https://www.construction-physics.com/p/top-construction-physics-posts-of) (`construction-physics.com`)
+- [Convert PS/2 to USB](https://dfarq.homeip.net/convert-ps-2-to-usb/?utm_source=rss&utm_medium=rss&utm_campaign=convert-ps-2-to-usb) (`dfarq.homeip.net`)
