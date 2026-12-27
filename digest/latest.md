@@ -1,8 +1,7 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-27 12:12:38 UTC
+Generated at: 2026-12-27 18:08:48 UTC
 
-- [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) (`simonwillison.net`)
-- [Managers, here's why you should still hire human engineers](https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/) (`seangoedecke.com`)
-- [Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/) (`lucumr.pocoo.org`)
-- [Should I take a pay cut for a new job?](https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job) (`dfarq.homeip.net`)
+- [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) (`simonwillison.net`)
+- [Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting](https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen) (`garymarcus.substack.com`)
+- ["Goodbye, World!" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) (`shkspr.mobi`)
