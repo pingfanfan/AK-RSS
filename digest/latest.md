@@ -1,5 +1,5 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-26 20:59:35 UTC
+Generated at: 2026-12-27 00:22:16 UTC
 
-- [Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆](https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/) (`shkspr.mobi`)
+- [★ Textism, Retooled and Rejoiced](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced) (`daringfireball.net`)
