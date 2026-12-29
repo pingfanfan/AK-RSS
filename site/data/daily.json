@@ -1,75 +1,79 @@
 {
-  "generated_at": "2026-12-29T14:03:58Z",
+  "generated_at": "2026-12-29T21:24:23Z",
   "days": [
     {
       "date": "2026-12-29",
-      "total": 4,
+      "total": 7,
       "feeds": [
-        "daringfireball.net (1)",
+        "daringfireball.net (2)",
         "dfarq.homeip.net (1)",
+        "johndcook.com (1)",
         "rakhim.exotext.com (1)",
-        "shkspr.mobi (1)"
+        "shkspr.mobi (1)",
+        "simonwillison.net (1)"
       ],
       "highlights": [
+        "simonwillison.net · Datasette video advent calendar retrospective",
+        "daringfireball.net · There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+        "johndcook.com · Site updates",
         "shkspr.mobi · Game Review: Split Fiction ★★★☆☆",
         "dfarq.homeip.net · What happened to Abit motherboards",
-        "daringfireball.net · In the Bunker With Larry David",
-        "rakhim.exotext.com · Simple VM isolation for agents on macOS"
+        "daringfireball.net · In the Bunker With Larry David"
       ],
       "key_points": [
-        "Game Review: Split Fiction ★★★☆☆",
-        "What happened to Abit motherboards",
-        "In the Bunker With Larry David",
-        "Simple VM isolation for agents on macOS"
+        "Datasette video advent calendar retrospective",
+        "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+        "Site updates",
+        "Game Review: Split Fiction ★★★☆☆"
       ],
       "key_points_zh": [
-        "Game Review: Split Fiction ★★★☆☆",
-        "What happened to Abit motherboards",
-        "In the Bunker With Larry David",
-        "Simple VM isolation for agents on macOS"
+        "Datasette video advent calendar retrospective",
+        "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+        "Site updates",
+        "Game Review: Split Fiction ★★★☆☆"
       ],
       "key_points_en": [
-        "Game Review: Split Fiction ★★★☆☆",
-        "What happened to Abit motherboards",
-        "In the Bunker With Larry David",
-        "Simple VM isolation for agents on macOS"
+        "Datasette video advent calendar retrospective",
+        "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+        "Site updates",
+        "Game Review: Split Fiction ★★★☆☆"
       ],
       "tweet_drafts": [
-        "Game Review: Split Fiction ★★★☆☆",
-        "What happened to Abit motherboards",
-        "In the Bunker With Larry David"
+        "Datasette video advent calendar retrospective",
+        "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+        "Site updates"
       ],
       "sources": [
         {
-          "feed_title": "shkspr.mobi",
-          "title": "Game Review: Split Fiction ★★★☆☆",
-          "link": "https://shkspr.mobi/blog/2026/12/game-review-split-fiction/"
-        },
-        {
-          "feed_title": "dfarq.homeip.net",
-          "title": "What happened to Abit motherboards",
-          "link": "https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=what-happened-to-abit-motherboards"
+          "feed_title": "simonwillison.net",
+          "title": "Datasette video advent calendar retrospective",
+          "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
         },
         {
           "feed_title": "daringfireball.net",
-          "title": "In the Bunker With Larry David",
-          "link": "https://new.life.com/stories-details/larry-david-golf"
+          "title": "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+          "link": "https://mbbischoff.com/radars/FB26086302/"
+        },
+        {
+          "feed_title": "johndcook.com",
+          "title": "Site updates",
+          "link": "https://www.johndcook.com/blog/2026/12/29/site-updates/"
         }
       ],
-      "summary_zh": "2026-12-29 技术日报：Game Review: Split Fiction ★★★☆☆；What happened to Abit motherboards；In the Bunker With Larry David。",
-      "summary_en": "Daily brief (2026-12-29): Game Review: Split Fiction ★★★☆☆; What happened to Abit motherboards; In the Bunker With Larry David.",
+      "summary_zh": "2026-12-29 技术日报：Datasette video advent calendar retrospective；There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be；Site updates。",
+      "summary_en": "Daily brief (2026-12-29): Datasette video advent calendar retrospective; There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be; Site updates.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-29 日报】Game Review: Split Fiction ★★★☆☆；What happened to Abit motherboards；In the Bunker With Larry David。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-29): Game Review: Split Fiction ★★★☆☆; What happened to Abit motherboards; In the Bunker With Larry David. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-29 日报】Datasette video advent calendar retrospective；There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be；Site updates。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-29): Datasette video advent calendar retrospective; There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be; Site updates. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-29）\n- Game Review: Split Fiction ★★★☆☆\n- What happened to Abit motherboards\n- In the Bunker With Larry David\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://shkspr.mobi/blog/2026/12/game-review-split-fiction/\n- https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=what-happened-to-abit-motherboards\n- https://new.life.com/stories-details/larry-david-golf\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-29)\n- Game Review: Split Fiction ★★★☆☆\n- What happened to Abit motherboards\n- In the Bunker With Larry David\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://shkspr.mobi/blog/2026/12/game-review-split-fiction/\n- https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=what-happened-to-abit-motherboards\n- https://new.life.com/stories-details/larry-david-golf\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-29）\n- Datasette video advent calendar retrospective\n- There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be\n- Site updates\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/\n- https://mbbischoff.com/radars/FB26086302/\n- https://www.johndcook.com/blog/2026/12/29/site-updates/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-29)\n- Datasette video advent calendar retrospective\n- There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be\n- Site updates\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/\n- https://mbbischoff.com/radars/FB26086302/\n- https://www.johndcook.com/blog/2026/12/29/site-updates/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Game Review: Split Fiction ★★★☆☆；What happened to Abit motherboards；In the Bunker With Larry David。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Game Review: Split Fiction ★★★☆☆; What happened to Abit motherboards; In the Bunker With Larry David.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：Datasette video advent calendar retrospective；There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be；Site updates。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Datasette video advent calendar retrospective; There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be; Site updates.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -1228,27 +1232,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "seangoedecke.com · Software bugs are socially constructed",
+        "xeiaso.net · Bullying works",
         "lucumr.pocoo.org · A Language For Nobody",
-        "xeiaso.net · Bullying works"
+        "seangoedecke.com · Software bugs are socially constructed"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Software bugs are socially constructed"
+        "Bullying works"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Software bugs are socially constructed"
+        "Bullying works"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Software bugs are socially constructed"
+        "Bullying works"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -1380,27 +1384,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "blog.jim-nielsen.com · re: Infecting",
         "idiallo.com · Loud",
+        "blog.jim-nielsen.com · re: Infecting",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
