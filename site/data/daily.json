@@ -1,49 +1,126 @@
 {
-  "generated_at": "2026-12-28T23:59:53Z",
+  "generated_at": "2026-12-29T14:03:58Z",
   "days": [
     {
-      "date": "2026-12-28",
-      "total": 8,
+      "date": "2026-12-29",
+      "total": 4,
       "feeds": [
         "daringfireball.net (1)",
         "dfarq.homeip.net (1)",
-        "garymarcus.substack.com (1)",
-        "idiallo.com (1)",
-        "it-notes.dragas.net (1)",
-        "johndcook.com (1)"
+        "rakhim.exotext.com (1)",
+        "shkspr.mobi (1)"
       ],
       "highlights": [
+        "shkspr.mobi · Game Review: Split Fiction ★★★☆☆",
+        "dfarq.homeip.net · What happened to Abit motherboards",
+        "daringfireball.net · In the Bunker With Larry David",
+        "rakhim.exotext.com · Simple VM isolation for agents on macOS"
+      ],
+      "key_points": [
+        "Game Review: Split Fiction ★★★☆☆",
+        "What happened to Abit motherboards",
+        "In the Bunker With Larry David",
+        "Simple VM isolation for agents on macOS"
+      ],
+      "key_points_zh": [
+        "Game Review: Split Fiction ★★★☆☆",
+        "What happened to Abit motherboards",
+        "In the Bunker With Larry David",
+        "Simple VM isolation for agents on macOS"
+      ],
+      "key_points_en": [
+        "Game Review: Split Fiction ★★★☆☆",
+        "What happened to Abit motherboards",
+        "In the Bunker With Larry David",
+        "Simple VM isolation for agents on macOS"
+      ],
+      "tweet_drafts": [
+        "Game Review: Split Fiction ★★★☆☆",
+        "What happened to Abit motherboards",
+        "In the Bunker With Larry David"
+      ],
+      "sources": [
+        {
+          "feed_title": "shkspr.mobi",
+          "title": "Game Review: Split Fiction ★★★☆☆",
+          "link": "https://shkspr.mobi/blog/2026/12/game-review-split-fiction/"
+        },
+        {
+          "feed_title": "dfarq.homeip.net",
+          "title": "What happened to Abit motherboards",
+          "link": "https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=what-happened-to-abit-motherboards"
+        },
+        {
+          "feed_title": "daringfireball.net",
+          "title": "In the Bunker With Larry David",
+          "link": "https://new.life.com/stories-details/larry-david-golf"
+        }
+      ],
+      "summary_zh": "2026-12-29 技术日报：Game Review: Split Fiction ★★★☆☆；What happened to Abit motherboards；In the Bunker With Larry David。",
+      "summary_en": "Daily brief (2026-12-29): Game Review: Split Fiction ★★★☆☆; What happened to Abit motherboards; In the Bunker With Larry David.",
+      "social_posts": {
+        "x": {
+          "zh": "【2026-12-29 日报】Game Review: Split Fiction ★★★☆☆；What happened to Abit motherboards；In the Bunker With Larry David。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-29): Game Review: Split Fiction ★★★☆☆; What happened to Abit motherboards; In the Bunker With Larry David. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2026-12-29）\n- Game Review: Split Fiction ★★★☆☆\n- What happened to Abit motherboards\n- In the Bunker With Larry David\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://shkspr.mobi/blog/2026/12/game-review-split-fiction/\n- https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=what-happened-to-abit-motherboards\n- https://new.life.com/stories-details/larry-david-golf\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-29)\n- Game Review: Split Fiction ★★★☆☆\n- What happened to Abit motherboards\n- In the Bunker With Larry David\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://shkspr.mobi/blog/2026/12/game-review-split-fiction/\n- https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss\u0026utm_medium=rss\u0026utm_campaign=what-happened-to-abit-motherboards\n- https://new.life.com/stories-details/larry-david-golf\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Game Review: Split Fiction ★★★☆☆；What happened to Abit motherboards；In the Bunker With Larry David。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Game Review: Split Fiction ★★★☆☆; What happened to Abit motherboards; In the Bunker With Larry David.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "total": 9,
+      "feeds": [
+        "daringfireball.net (1)",
+        "dfarq.homeip.net (1)",
+        "entropicthoughts.com (1)",
+        "garymarcus.substack.com (1)",
+        "idiallo.com (1)",
+        "it-notes.dragas.net (1)"
+      ],
+      "highlights": [
+        "entropicthoughts.com · One-liner for percentile annotations",
         "daringfireball.net · [Sponsor] Copilot Money",
         "johndcook.com · Top 10 posts of 2026",
         "shkspr.mobi · Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
         "garymarcus.substack.com · Anthropic has lost the plot",
-        "dfarq.homeip.net · How Stewart Cheifet introduced computers to the USA",
-        "it-notes.dragas.net · I Already Had tmux"
+        "dfarq.homeip.net · How Stewart Cheifet introduced computers to the USA"
       ],
       "key_points": [
-        "[Sponsor] Copilot Money",
-        "Top 10 posts of 2026",
-        "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
-        "Anthropic has lost the plot"
-      ],
-      "key_points_zh": [
-        "[Sponsor] Copilot Money",
-        "Top 10 posts of 2026",
-        "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
-        "Anthropic has lost the plot"
-      ],
-      "key_points_en": [
-        "[Sponsor] Copilot Money",
-        "Top 10 posts of 2026",
-        "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
-        "Anthropic has lost the plot"
-      ],
-      "tweet_drafts": [
+        "One-liner for percentile annotations",
         "[Sponsor] Copilot Money",
         "Top 10 posts of 2026",
         "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪"
       ],
+      "key_points_zh": [
+        "One-liner for percentile annotations",
+        "[Sponsor] Copilot Money",
+        "Top 10 posts of 2026",
+        "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪"
+      ],
+      "key_points_en": [
+        "One-liner for percentile annotations",
+        "[Sponsor] Copilot Money",
+        "Top 10 posts of 2026",
+        "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪"
+      ],
+      "tweet_drafts": [
+        "One-liner for percentile annotations",
+        "[Sponsor] Copilot Money",
+        "Top 10 posts of 2026"
+      ],
       "sources": [
+        {
+          "feed_title": "entropicthoughts.com",
+          "title": "One-liner for percentile annotations",
+          "link": "https://entropicthoughts.com/percentile-annotations-oneliner"
+        },
         {
           "feed_title": "daringfireball.net",
           "title": "[Sponsor] Copilot Money",
@@ -53,27 +130,22 @@
           "feed_title": "johndcook.com",
           "title": "Top 10 posts of 2026",
           "link": "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/"
-        },
-        {
-          "feed_title": "shkspr.mobi",
-          "title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
-          "link": "https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/"
         }
       ],
-      "summary_zh": "2026-12-28 技术日报：[Sponsor] Copilot Money；Top 10 posts of 2026；Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪。",
-      "summary_en": "Daily brief (2026-12-28): [Sponsor] Copilot Money; Top 10 posts of 2026; Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪.",
+      "summary_zh": "2026-12-28 技术日报：One-liner for percentile annotations；[Sponsor] Copilot Money；Top 10 posts of 2026。",
+      "summary_en": "Daily brief (2026-12-28): One-liner for percentile annotations; [Sponsor] Copilot Money; Top 10 posts of 2026.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-28 日报】[Sponsor] Copilot Money；Top 10 posts of 2026；Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-28): [Sponsor] Copilot Money; Top 10 posts of 2026; Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-28 日报】One-liner for percentile annotations；[Sponsor] Copilot Money；Top 10 posts of 2026。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-28): One-liner for percentile annotations; [Sponsor] Copilot Money; Top 10 posts of 2026. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-28）\n- [Sponsor] Copilot Money\n- Top 10 posts of 2026\n- Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://www.copilot.money/download?utm_source=daringfireball\u0026utm_medium=editorial\u0026utm_campaign=daringfireball_122826\u0026promo=DARING\n- https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/\n- https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-28)\n- [Sponsor] Copilot Money\n- Top 10 posts of 2026\n- Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://www.copilot.money/download?utm_source=daringfireball\u0026utm_medium=editorial\u0026utm_campaign=daringfireball_122826\u0026promo=DARING\n- https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/\n- https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-28）\n- One-liner for percentile annotations\n- [Sponsor] Copilot Money\n- Top 10 posts of 2026\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://entropicthoughts.com/percentile-annotations-oneliner\n- https://www.copilot.money/download?utm_source=daringfireball\u0026utm_medium=editorial\u0026utm_campaign=daringfireball_122826\u0026promo=DARING\n- https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-28)\n- One-liner for percentile annotations\n- [Sponsor] Copilot Money\n- Top 10 posts of 2026\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://entropicthoughts.com/percentile-annotations-oneliner\n- https://www.copilot.money/download?utm_source=daringfireball\u0026utm_medium=editorial\u0026utm_campaign=daringfireball_122826\u0026promo=DARING\n- https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：[Sponsor] Copilot Money；Top 10 posts of 2026；Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: [Sponsor] Copilot Money; Top 10 posts of 2026; Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：One-liner for percentile annotations；[Sponsor] Copilot Money；Top 10 posts of 2026。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: One-liner for percentile annotations; [Sponsor] Copilot Money; Top 10 posts of 2026.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -1156,27 +1228,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "lucumr.pocoo.org · A Language For Nobody",
         "seangoedecke.com · Software bugs are socially constructed",
+        "lucumr.pocoo.org · A Language For Nobody",
         "xeiaso.net · Bullying works"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "A Language For Nobody"
+        "Software bugs are socially constructed"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "A Language For Nobody"
+        "Software bugs are socially constructed"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "A Language For Nobody"
+        "Software bugs are socially constructed"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -1308,27 +1380,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "idiallo.com · Loud",
         "blog.jim-nielsen.com · re: Infecting",
+        "idiallo.com · Loud",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -2202,82 +2274,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：Killed any mutants lately?；Not all frontiers are worth pacing；Get in losers, we’re building AI。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: Killed any mutants lately?; Not all frontiers are worth pacing; Get in losers, we’re building AI.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "total": 7,
-      "feeds": [
-        "daringfireball.net (1)",
-        "dfarq.homeip.net (1)",
-        "geohot.github.io (1)",
-        "jayd.ml (1)",
-        "johndcook.com (1)",
-        "shkspr.mobi (1)"
-      ],
-      "highlights": [
-        "simonwillison.net · Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-        "geohot.github.io · AI is Now Smarter than Me",
-        "johndcook.com · Block designs as matrices",
-        "daringfireball.net · Ladybird Is Now in Alpha",
-        "shkspr.mobi · Your family should have a shared two-factor authentication code",
-        "dfarq.homeip.net · Piracy on the Amiga: a memoir"
-      ],
-      "key_points": [
-        "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-        "AI is Now Smarter than Me",
-        "Block designs as matrices",
-        "Ladybird Is Now in Alpha"
-      ],
-      "key_points_zh": [
-        "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-        "AI is Now Smarter than Me",
-        "Block designs as matrices",
-        "Ladybird Is Now in Alpha"
-      ],
-      "key_points_en": [
-        "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-        "AI is Now Smarter than Me",
-        "Block designs as matrices",
-        "Ladybird Is Now in Alpha"
-      ],
-      "tweet_drafts": [
-        "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-        "AI is Now Smarter than Me",
-        "Block designs as matrices"
-      ],
-      "sources": [
-        {
-          "feed_title": "simonwillison.net",
-          "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-          "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
-        },
-        {
-          "feed_title": "geohot.github.io",
-          "title": "AI is Now Smarter than Me",
-          "link": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
-        },
-        {
-          "feed_title": "johndcook.com",
-          "title": "Block designs as matrices",
-          "link": "https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/"
-        }
-      ],
-      "summary_zh": "2026-11-29 技术日报：Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison；AI is Now Smarter than Me；Block designs as matrices。",
-      "summary_en": "Daily brief (2026-11-29): Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison; AI is Now Smarter than Me; Block designs as matrices.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-11-29 日报】Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison；AI is Now Smarter than Me；Block designs as matrices。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-11-29): Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison; AI is Now Smarter than Me; Block designs as matrices. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-11-29）\n- Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison\n- AI is Now Smarter than Me\n- Block designs as matrices\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Nov/29/lennys-podcast/\n- https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html\n- https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-11-29)\n- Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison\n- AI is Now Smarter than Me\n- Block designs as matrices\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Nov/29/lennys-podcast/\n- https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html\n- https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison；AI is Now Smarter than Me；Block designs as matrices。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison; AI is Now Smarter than Me; Block designs as matrices.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }

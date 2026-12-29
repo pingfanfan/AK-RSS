@@ -1,7 +1,9 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-28 23:59:44 UTC
+Generated at: 2026-12-29 14:03:50 UTC
 
-- [[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING) (`daringfireball.net`)
-- [Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) (`garymarcus.substack.com`)
-- [Top 10 posts of 2026](https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/) (`johndcook.com`)
+- [In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf) (`daringfireball.net`)
+- [Game Review: Split Fiction ★★★☆☆](https://shkspr.mobi/blog/2026/12/game-review-split-fiction/) (`shkspr.mobi`)
+- [Simple VM isolation for agents on macOS](https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos) (`rakhim.exotext.com`)
+- [One-liner for percentile annotations](https://entropicthoughts.com/percentile-annotations-oneliner) (`entropicthoughts.com`)
+- [What happened to Abit motherboards](https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-abit-motherboards) (`dfarq.homeip.net`)
