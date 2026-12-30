@@ -1,70 +1,79 @@
 {
-  "generated_at": "2026-12-30T01:59:04Z",
+  "generated_at": "2026-12-30T13:15:42Z",
   "days": [
     {
       "date": "2026-12-30",
-      "total": 3,
+      "total": 8,
       "feeds": [
+        "simonwillison.net (2)",
+        "blog.jim-nielsen.com (1)",
         "daringfireball.net (1)",
+        "dfarq.homeip.net (1)",
         "matklad.github.io (1)",
-        "simonwillison.net (1)"
+        "nesbitt.io (1)"
       ],
       "highlights": [
-        "simonwillison.net · Jarvis",
-        "daringfireball.net · I Agree With This Part: ‘Humans Are So Stupid’",
-        "matklad.github.io · A Brief History of Human Condition"
+        "blog.jim-nielsen.com · LLM vs. MP3 Player",
+        "simonwillison.net · Quoting Helen Toner",
+        "shkspr.mobi · Why can't you buy eBooks with National Book Tokens?",
+        "dfarq.homeip.net · Windows for Workgroups 3.11",
+        "nesbitt.io · This Week in Source Control: 30 December 2026",
+        "simonwillison.net · Jarvis"
       ],
       "key_points": [
-        "Jarvis",
-        "I Agree With This Part: ‘Humans Are So Stupid’",
-        "A Brief History of Human Condition"
+        "LLM vs. MP3 Player",
+        "Quoting Helen Toner",
+        "Why can't you buy eBooks with National Book Tokens?",
+        "Windows for Workgroups 3.11"
       ],
       "key_points_zh": [
-        "Jarvis",
-        "I Agree With This Part: ‘Humans Are So Stupid’",
-        "A Brief History of Human Condition"
+        "LLM vs. MP3 Player",
+        "Quoting Helen Toner",
+        "Why can't you buy eBooks with National Book Tokens?",
+        "Windows for Workgroups 3.11"
       ],
       "key_points_en": [
-        "Jarvis",
-        "I Agree With This Part: ‘Humans Are So Stupid’",
-        "A Brief History of Human Condition"
+        "LLM vs. MP3 Player",
+        "Quoting Helen Toner",
+        "Why can't you buy eBooks with National Book Tokens?",
+        "Windows for Workgroups 3.11"
       ],
       "tweet_drafts": [
-        "Jarvis",
-        "I Agree With This Part: ‘Humans Are So Stupid’",
-        "A Brief History of Human Condition"
+        "LLM vs. MP3 Player",
+        "Quoting Helen Toner",
+        "Why can't you buy eBooks with National Book Tokens?"
       ],
       "sources": [
         {
+          "feed_title": "blog.jim-nielsen.com",
+          "title": "LLM vs. MP3 Player",
+          "link": "https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/"
+        },
+        {
           "feed_title": "simonwillison.net",
-          "title": "Jarvis",
-          "link": "https://simonwillison.net/2026/Dec/30/jarvis/"
+          "title": "Quoting Helen Toner",
+          "link": "https://simonwillison.net/2026/Dec/30/helen-toner/"
         },
         {
-          "feed_title": "daringfireball.net",
-          "title": "I Agree With This Part: ‘Humans Are So Stupid’",
-          "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd"
-        },
-        {
-          "feed_title": "matklad.github.io",
-          "title": "A Brief History of Human Condition",
-          "link": "https://matklad.github.io/2026/12/30/history-of-human-condition.html"
+          "feed_title": "shkspr.mobi",
+          "title": "Why can't you buy eBooks with National Book Tokens?",
+          "link": "https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/"
         }
       ],
-      "summary_zh": "2026-12-30 技术日报：Jarvis；I Agree With This Part: ‘Humans Are So Stupid’；A Brief History of Human Condition。",
-      "summary_en": "Daily brief (2026-12-30): Jarvis; I Agree With This Part: ‘Humans Are So Stupid’; A Brief History of Human Condition.",
+      "summary_zh": "2026-12-30 技术日报：LLM vs. MP3 Player；Quoting Helen Toner；Why can't you buy eBooks with National Book Tokens?。",
+      "summary_en": "Daily brief (2026-12-30): LLM vs. MP3 Player; Quoting Helen Toner; Why can't you buy eBooks with National Book Tokens?.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-30 日报】Jarvis；I Agree With This Part: ‘Humans Are So Stupid’；A Brief History of Human Condition。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-30): Jarvis; I Agree With This Part: ‘Humans Are So Stupid’; A Brief History of Human Condition. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-30 日报】LLM vs. MP3 Player；Quoting Helen Toner；Why can't you buy eBooks with National Book Tokens?。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-30): LLM vs. MP3 Player; Quoting Helen Toner; Why can't you buy eBooks with National Book Tokens?. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-30）\n- Jarvis\n- I Agree With This Part: ‘Humans Are So Stupid’\n- A Brief History of Human Condition\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/30/jarvis/\n- https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd\n- https://matklad.github.io/2026/12/30/history-of-human-condition.html\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-30)\n- Jarvis\n- I Agree With This Part: ‘Humans Are So Stupid’\n- A Brief History of Human Condition\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/30/jarvis/\n- https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd\n- https://matklad.github.io/2026/12/30/history-of-human-condition.html\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-30）\n- LLM vs. MP3 Player\n- Quoting Helen Toner\n- Why can't you buy eBooks with National Book Tokens?\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/\n- https://simonwillison.net/2026/Dec/30/helen-toner/\n- https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-30)\n- LLM vs. MP3 Player\n- Quoting Helen Toner\n- Why can't you buy eBooks with National Book Tokens?\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/\n- https://simonwillison.net/2026/Dec/30/helen-toner/\n- https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：Jarvis；I Agree With This Part: ‘Humans Are So Stupid’；A Brief History of Human Condition。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Jarvis; I Agree With This Part: ‘Humans Are So Stupid’; A Brief History of Human Condition.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：LLM vs. MP3 Player；Quoting Helen Toner；Why can't you buy eBooks with National Book Tokens?。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: LLM vs. MP3 Player; Quoting Helen Toner; Why can't you buy eBooks with National Book Tokens?.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -1451,27 +1460,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "idiallo.com · Loud",
         "blog.jim-nielsen.com · re: Infecting",
+        "idiallo.com · Loud",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
