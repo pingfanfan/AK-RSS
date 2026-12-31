@@ -1,92 +1,92 @@
 {
-  "generated_at": "2026-12-30T20:19:57Z",
+  "generated_at": "2026-12-31T01:09:54Z",
   "days": [
     {
       "date": "2026-12-30",
-      "total": 11,
+      "total": 13,
       "feeds": [
-        "daringfireball.net (2)",
+        "daringfireball.net (3)",
         "simonwillison.net (2)",
         "blog.jim-nielsen.com (1)",
         "dfarq.homeip.net (1)",
         "garymarcus.substack.com (1)",
-        "matklad.github.io (1)"
+        "idiallo.com (1)"
       ],
       "highlights": [
+        "idiallo.com · I was about to delete Ladybird, but they added extensions",
+        "daringfireball.net · The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
         "blog.jim-nielsen.com · LLM vs. MP3 Player",
         "daringfireball.net · ‘Clear and Present Danger: The AI Broligarchy’",
         "garymarcus.substack.com · Power and (ir)responsibility, versus results",
-        "simonwillison.net · Quoting Helen Toner",
-        "shkspr.mobi · Why can't you buy eBooks with National Book Tokens?",
-        "dfarq.homeip.net · Windows for Workgroups 3.11"
+        "simonwillison.net · Quoting Helen Toner"
       ],
       "key_points": [
+        "I was about to delete Ladybird, but they added extensions",
+        "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
         "LLM vs. MP3 Player",
-        "‘Clear and Present Danger: The AI Broligarchy’",
-        "Power and (ir)responsibility, versus results",
-        "Quoting Helen Toner"
+        "‘Clear and Present Danger: The AI Broligarchy’"
       ],
       "key_points_zh": [
+        "I was about to delete Ladybird, but they added extensions",
+        "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
         "LLM vs. MP3 Player",
-        "‘Clear and Present Danger: The AI Broligarchy’",
-        "Power and (ir)responsibility, versus results",
-        "Quoting Helen Toner"
+        "‘Clear and Present Danger: The AI Broligarchy’"
       ],
       "key_points_en": [
+        "I was about to delete Ladybird, but they added extensions",
+        "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
         "LLM vs. MP3 Player",
-        "‘Clear and Present Danger: The AI Broligarchy’",
-        "Power and (ir)responsibility, versus results",
-        "Quoting Helen Toner"
+        "‘Clear and Present Danger: The AI Broligarchy’"
       ],
       "tweet_drafts": [
-        "LLM vs. MP3 Player",
-        "‘Clear and Present Danger: The AI Broligarchy’",
-        "Power and (ir)responsibility, versus results"
+        "I was about to delete Ladybird, but they added extensions",
+        "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
+        "LLM vs. MP3 Player"
       ],
       "sources": [
+        {
+          "feed_title": "idiallo.com",
+          "title": "I was about to delete Ladybird, but they added extensions",
+          "link": "https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions"
+        },
+        {
+          "feed_title": "daringfireball.net",
+          "title": "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
+          "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3"
+        },
         {
           "feed_title": "blog.jim-nielsen.com",
           "title": "LLM vs. MP3 Player",
           "link": "https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "‘Clear and Present Danger: The AI Broligarchy’",
-          "link": "https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a"
-        },
-        {
-          "feed_title": "garymarcus.substack.com",
-          "title": "Power and (ir)responsibility, versus results",
-          "link": "https://garymarcus.substack.com/p/power-and-irresponsibility-versus"
         }
       ],
-      "summary_zh": "2026-12-30 技术日报：LLM vs. MP3 Player；‘Clear and Present Danger: The AI Broligarchy’；Power and (ir)responsibility, versus results。",
-      "summary_en": "Daily brief (2026-12-30): LLM vs. MP3 Player; ‘Clear and Present Danger: The AI Broligarchy’; Power and (ir)responsibility, versus results.",
+      "summary_zh": "2026-12-30 技术日报：I was about to delete Ladybird, but they added extensions；The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks；LLM vs. MP3 Player。",
+      "summary_en": "Daily brief (2026-12-30): I was about to delete Ladybird, but they added extensions; The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks; LLM vs. MP3 Player.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-30 日报】LLM vs. MP3 Player；‘Clear and Present Danger: The AI Broligarchy’；Power and (ir)responsibility, versus results。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-30): LLM vs. MP3 Player; ‘Clear and Present Danger: The AI Broligarchy’; Power and (ir)responsibility, versus results. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2026-12-30 日报】I was about to delete Ladybird, but they added extensions；The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks；LLM vs. MP3 Player。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-30): I was about to delete Ladybird, but they added extensions; The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks; LLM vs. MP3 Player. Actionable takeaways included. What would you ship next? #AI #Engineeri"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-30）\n- LLM vs. MP3 Player\n- ‘Clear and Present Danger: The AI Broligarchy’\n- Power and (ir)responsibility, versus results\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/\n- https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a\n- https://garymarcus.substack.com/p/power-and-irresponsibility-versus\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-30)\n- LLM vs. MP3 Player\n- ‘Clear and Present Danger: The AI Broligarchy’\n- Power and (ir)responsibility, versus results\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/\n- https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a\n- https://garymarcus.substack.com/p/power-and-irresponsibility-versus\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-30）\n- I was about to delete Ladybird, but they added extensions\n- The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks\n- LLM vs. MP3 Player\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions\n- https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3\n- https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-30)\n- I was about to delete Ladybird, but they added extensions\n- The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks\n- LLM vs. MP3 Player\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions\n- https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3\n- https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：LLM vs. MP3 Player；‘Clear and Present Danger: The AI Broligarchy’；Power and (ir)responsibility, versus results。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: LLM vs. MP3 Player; ‘Clear and Present Danger: The AI Broligarchy’; Power and (ir)responsibility, versus results.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：I was about to delete Ladybird, but they added extensions；The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks；LLM vs. MP3 Player。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: I was about to delete Ladybird, but they added extensions; The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks; LLM vs. MP3 Player.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
     {
       "date": "2026-12-29",
-      "total": 8,
+      "total": 9,
       "feeds": [
         "daringfireball.net (2)",
         "dfarq.homeip.net (1)",
         "johndcook.com (1)",
         "krebsonsecurity.com (1)",
-        "rakhim.exotext.com (1)",
-        "shkspr.mobi (1)"
+        "maurycyz.com (1)",
+        "rakhim.exotext.com (1)"
       ],
       "highlights": [
         "krebsonsecurity.com · Happy 17th Birthday to KrebsOnSecurity.com",
@@ -1308,27 +1308,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
+        "seangoedecke.com · Software bugs are socially constructed",
         "computer.rip · advent of places - sun sites",
-        "xeiaso.net · Bullying works",
-        "lucumr.pocoo.org · A Language For Nobody"
+        "xeiaso.net · Bullying works"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "Software bugs are socially constructed"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "Software bugs are socially constructed"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "advent of places - sun sites"
+        "Software bugs are socially constructed"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -1460,27 +1460,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "blog.jim-nielsen.com · re: Infecting",
         "idiallo.com · Loud",
+        "blog.jim-nielsen.com · re: Infecting",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "re: Infecting"
+        "Loud"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",

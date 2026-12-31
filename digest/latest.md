@@ -1,7 +1,8 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-30 20:19:46 UTC
+Generated at: 2026-12-31 01:09:41 UTC
 
-- [‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a) (`daringfireball.net`)
-- [Power and (ir)responsibility, versus results](https://garymarcus.substack.com/p/power-and-irresponsibility-versus) (`garymarcus.substack.com`)
-- [How They Stuff The Animals](https://feed.tedium.co/link/15204/17578902/stuffed-animal-history) (`tedium.co`)
+- [I was about to delete Ladybird, but they added extensions](https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions) (`idiallo.com`)
+- [The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3) (`daringfireball.net`)
+- [Barnard 33: The Horsehead nebula](https://maurycyz.com/astro/b33_2/) (`maurycyz.com`)
+- [Why do OpenAI's GPT-2 weights beat mine?  Part four: digging into dropout](https://www.gilesthomas.com/2026/08/why-do-openai-gpt2-weights-beat-mine-4-ift-dropout) (`gilesthomas.com`)
