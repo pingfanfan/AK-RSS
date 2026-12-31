@@ -1,7 +1,9 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-31 13:33:25 UTC
+Generated at: 2026-12-31 20:43:16 UTC
 
-- [Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆](https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/) (`shkspr.mobi`)
-- [The Federal Government Should Do Cost-Benefit Analysis of Building Codes](https://www.construction-physics.com/p/the-federal-government-should-do) (`construction-physics.com`)
-- [Apple II+ discontinued December 31, 1982](https://dfarq.homeip.net/apple-ii-discontinued-december-31-1982/?utm_source=rss&utm_medium=rss&utm_campaign=apple-ii-discontinued-december-31-1982) (`dfarq.homeip.net`)
+- [Wake-on-LAN on a Raspberry Pi 5 (macOS only)](https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/) (`jeffgeerling.com`)
+- [★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments) (`daringfireball.net`)
+- [Notes from December 2026](https://evanhahn.com/notes-from-december-2026/) (`evanhahn.com`)
+- [Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains](https://www.troyhunt.com/weekly-update-536/) (`troyhunt.com`)
+- [How software development lost its way, and how we can continue to make serious software](https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/) (`berthub.eu`)
