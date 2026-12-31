@@ -1,8 +1,7 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-31 01:09:41 UTC
+Generated at: 2026-12-31 13:33:25 UTC
 
-- [I was about to delete Ladybird, but they added extensions](https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions) (`idiallo.com`)
-- [The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3) (`daringfireball.net`)
-- [Barnard 33: The Horsehead nebula](https://maurycyz.com/astro/b33_2/) (`maurycyz.com`)
-- [Why do OpenAI's GPT-2 weights beat mine?  Part four: digging into dropout](https://www.gilesthomas.com/2026/08/why-do-openai-gpt2-weights-beat-mine-4-ift-dropout) (`gilesthomas.com`)
+- [Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆](https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/) (`shkspr.mobi`)
+- [The Federal Government Should Do Cost-Benefit Analysis of Building Codes](https://www.construction-physics.com/p/the-federal-government-should-do) (`construction-physics.com`)
+- [Apple II+ discontinued December 31, 1982](https://dfarq.homeip.net/apple-ii-discontinued-december-31-1982/?utm_source=rss&utm_medium=rss&utm_campaign=apple-ii-discontinued-december-31-1982) (`dfarq.homeip.net`)
