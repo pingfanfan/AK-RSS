@@ -1,9 +1,8 @@
 # OPMLWatch Digest
 
-Generated at: 2026-12-31 20:43:16 UTC
+Generated at: 2027-01-01 01:43:04 UTC
 
-- [Wake-on-LAN on a Raspberry Pi 5 (macOS only)](https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/) (`jeffgeerling.com`)
-- [★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments) (`daringfireball.net`)
-- [Notes from December 2026](https://evanhahn.com/notes-from-december-2026/) (`evanhahn.com`)
-- [Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains](https://www.troyhunt.com/weekly-update-536/) (`troyhunt.com`)
-- [How software development lost its way, and how we can continue to make serious software](https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/) (`berthub.eu`)
+- [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) (`simonwillison.net`)
+- [You Were Never Getting That Job](https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job) (`idiallo.com`)
+- [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2) (`borretti.me`)
+- [Summary of reading: October - December 2026](https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/) (`eli.thegreenplace.net`)

@@ -1,49 +1,121 @@
 {
-  "generated_at": "2026-12-31T20:43:20Z",
+  "generated_at": "2027-01-01T01:43:12Z",
   "days": [
     {
+      "date": "2027-01-01",
+      "total": 3,
+      "feeds": [
+        "borretti.me (1)",
+        "eli.thegreenplace.net (1)",
+        "simonwillison.net (1)"
+      ],
+      "highlights": [
+        "simonwillison.net · Quoting Ben Collins",
+        "eli.thegreenplace.net · Summary of reading: October - December 2026",
+        "borretti.me · Books I Enjoyed In 2026H2"
+      ],
+      "key_points": [
+        "Quoting Ben Collins",
+        "Summary of reading: October - December 2026",
+        "Books I Enjoyed In 2026H2"
+      ],
+      "key_points_zh": [
+        "Quoting Ben Collins",
+        "Summary of reading: October - December 2026",
+        "Books I Enjoyed In 2026H2"
+      ],
+      "key_points_en": [
+        "Quoting Ben Collins",
+        "Summary of reading: October - December 2026",
+        "Books I Enjoyed In 2026H2"
+      ],
+      "tweet_drafts": [
+        "Quoting Ben Collins",
+        "Summary of reading: October - December 2026",
+        "Books I Enjoyed In 2026H2"
+      ],
+      "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "Quoting Ben Collins",
+          "link": "https://simonwillison.net/2027/Jan/1/ben-collins/"
+        },
+        {
+          "feed_title": "eli.thegreenplace.net",
+          "title": "Summary of reading: October - December 2026",
+          "link": "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/"
+        },
+        {
+          "feed_title": "borretti.me",
+          "title": "Books I Enjoyed In 2026H2",
+          "link": "https://borretti.me/article/books-i-enjoyed-in-2026h2"
+        }
+      ],
+      "summary_zh": "2027-01-01 技术日报：Quoting Ben Collins；Summary of reading: October - December 2026；Books I Enjoyed In 2026H2。",
+      "summary_en": "Daily brief (2027-01-01): Quoting Ben Collins; Summary of reading: October - December 2026; Books I Enjoyed In 2026H2.",
+      "social_posts": {
+        "x": {
+          "zh": "【2027-01-01 日报】Quoting Ben Collins；Summary of reading: October - December 2026；Books I Enjoyed In 2026H2。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2027-01-01): Quoting Ben Collins; Summary of reading: October - December 2026; Books I Enjoyed In 2026H2. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2027-01-01）\n- Quoting Ben Collins\n- Summary of reading: October - December 2026\n- Books I Enjoyed In 2026H2\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2027/Jan/1/ben-collins/\n- https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/\n- https://borretti.me/article/books-i-enjoyed-in-2026h2\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2027-01-01)\n- Quoting Ben Collins\n- Summary of reading: October - December 2026\n- Books I Enjoyed In 2026H2\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2027/Jan/1/ben-collins/\n- https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/\n- https://borretti.me/article/books-i-enjoyed-in-2026h2\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Quoting Ben Collins；Summary of reading: October - December 2026；Books I Enjoyed In 2026H2。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Quoting Ben Collins; Summary of reading: October - December 2026; Books I Enjoyed In 2026H2.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
       "date": "2026-12-31",
-      "total": 8,
+      "total": 9,
       "feeds": [
         "berthub.eu (1)",
         "construction-physics.com (1)",
         "daringfireball.net (1)",
         "dfarq.homeip.net (1)",
         "evanhahn.com (1)",
-        "jeffgeerling.com (1)"
+        "idiallo.com (1)"
       ],
       "highlights": [
+        "idiallo.com · You Were Never Getting That Job",
         "daringfireball.net · ★ The Ten Badge Commandments",
         "troyhunt.com · Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
         "jeffgeerling.com · Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
         "berthub.eu · How software development lost its way, and how we can continue to make serious software",
-        "construction-physics.com · The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
-        "shkspr.mobi · Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆"
+        "construction-physics.com · The Federal Government Should Do Cost-Benefit Analysis of Building Codes"
       ],
       "key_points": [
-        "★ The Ten Badge Commandments",
-        "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
-        "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
-        "How software development lost its way, and how we can continue to make serious software"
-      ],
-      "key_points_zh": [
-        "★ The Ten Badge Commandments",
-        "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
-        "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
-        "How software development lost its way, and how we can continue to make serious software"
-      ],
-      "key_points_en": [
-        "★ The Ten Badge Commandments",
-        "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
-        "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
-        "How software development lost its way, and how we can continue to make serious software"
-      ],
-      "tweet_drafts": [
+        "You Were Never Getting That Job",
         "★ The Ten Badge Commandments",
         "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
         "Wake-on-LAN on a Raspberry Pi 5 (macOS only)"
       ],
+      "key_points_zh": [
+        "You Were Never Getting That Job",
+        "★ The Ten Badge Commandments",
+        "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+        "Wake-on-LAN on a Raspberry Pi 5 (macOS only)"
+      ],
+      "key_points_en": [
+        "You Were Never Getting That Job",
+        "★ The Ten Badge Commandments",
+        "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+        "Wake-on-LAN on a Raspberry Pi 5 (macOS only)"
+      ],
+      "tweet_drafts": [
+        "You Were Never Getting That Job",
+        "★ The Ten Badge Commandments",
+        "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains"
+      ],
       "sources": [
+        {
+          "feed_title": "idiallo.com",
+          "title": "You Were Never Getting That Job",
+          "link": "https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job"
+        },
         {
           "feed_title": "daringfireball.net",
           "title": "★ The Ten Badge Commandments",
@@ -53,27 +125,22 @@
           "feed_title": "troyhunt.com",
           "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
           "link": "https://www.troyhunt.com/weekly-update-536/"
-        },
-        {
-          "feed_title": "jeffgeerling.com",
-          "title": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
-          "link": "https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/"
         }
       ],
-      "summary_zh": "2026-12-31 技术日报：★ The Ten Badge Commandments；Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains；Wake-on-LAN on a Raspberry Pi 5 (macOS only)。",
-      "summary_en": "Daily brief (2026-12-31): ★ The Ten Badge Commandments; Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains; Wake-on-LAN on a Raspberry Pi 5 (macOS only).",
+      "summary_zh": "2026-12-31 技术日报：You Were Never Getting That Job；★ The Ten Badge Commandments；Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains。",
+      "summary_en": "Daily brief (2026-12-31): You Were Never Getting That Job; ★ The Ten Badge Commandments; Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains.",
       "social_posts": {
         "x": {
-          "zh": "【2026-12-31 日报】★ The Ten Badge Commandments；Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains；Wake-on-LAN on a Raspberry Pi 5 (macOS only)。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-31): ★ The Ten Badge Commandments; Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains; Wake-on-LAN on a Raspberry Pi 5 (macOS only). Actionable takeaways included. What would you ship next? #AI #Engineering #"
+          "zh": "【2026-12-31 日报】You Were Never Getting That Job；★ The Ten Badge Commandments；Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2026-12-31): You Were Never Getting That Job; ★ The Ten Badge Commandments; Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2026-12-31）\n- ★ The Ten Badge Commandments\n- Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains\n- Wake-on-LAN on a Raspberry Pi 5 (macOS only)\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://daringfireball.net/2026/12/the_ten_badge_commandments\n- https://www.troyhunt.com/weekly-update-536/\n- https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-31)\n- ★ The Ten Badge Commandments\n- Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains\n- Wake-on-LAN on a Raspberry Pi 5 (macOS only)\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://daringfireball.net/2026/12/the_ten_badge_commandments\n- https://www.troyhunt.com/weekly-update-536/\n- https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2026-12-31）\n- You Were Never Getting That Job\n- ★ The Ten Badge Commandments\n- Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job\n- https://daringfireball.net/2026/12/the_ten_badge_commandments\n- https://www.troyhunt.com/weekly-update-536/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2026-12-31)\n- You Were Never Getting That Job\n- ★ The Ten Badge Commandments\n- Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job\n- https://daringfireball.net/2026/12/the_ten_badge_commandments\n- https://www.troyhunt.com/weekly-update-536/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：★ The Ten Badge Commandments；Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains；Wake-on-LAN on a Raspberry Pi 5 (macOS only)。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: ★ The Ten Badge Commandments; Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains; Wake-on-LAN on a Raspberry Pi 5 (macOS only).\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：You Were Never Getting That Job；★ The Ten Badge Commandments；Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: You Were Never Getting That Job; ★ The Ten Badge Commandments; Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -1384,27 +1451,27 @@
         "simonwillison.net · shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
-        "xeiaso.net · Bullying works",
+        "seangoedecke.com · Software bugs are socially constructed",
         "lucumr.pocoo.org · A Language For Nobody",
-        "computer.rip · advent of places - sun sites"
+        "xeiaso.net · Bullying works"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "Software bugs are socially constructed"
       ],
       "key_points_zh": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "Software bugs are socially constructed"
       ],
       "key_points_en": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
         "RSS to LinkedIn",
         "Connect electric train track easily with simple tools",
-        "Bullying works"
+        "Software bugs are socially constructed"
       ],
       "tweet_drafts": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -2202,82 +2269,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：Creating tables and data entry in Datasette (Datasette Advent Day 3)；Jensen Huang’s timeline may be falling apart；Joint Statement on Transition to Post-Quantum Cryptography。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: Creating tables and data entry in Datasette (Datasette Advent Day 3); Jensen Huang’s timeline may be falling apart; Joint Statement on Transition to Post-Quantum Cryptography.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "total": 10,
-      "feeds": [
-        "blog.jim-nielsen.com (1)",
-        "devblogs.microsoft.com/oldnewthing (1)",
-        "dfarq.homeip.net (1)",
-        "dwarkesh.com (1)",
-        "entropicthoughts.com (1)",
-        "evanhahn.com (1)"
-      ],
-      "highlights": [
-        "entropicthoughts.com · Stable element ids in blog article lists",
-        "dwarkesh.com · Anthropic \u0026 OpenAI should release their secret internal models",
-        "blog.jim-nielsen.com · A(I)rt-Directed Blog Posts",
-        "krebsonsecurity.com · Lawmakers Probe Data Security at ID Verification Firms",
-        "devblogs.microsoft.com/oldnewthing · The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs",
-        "shkspr.mobi · "
-      ],
-      "key_points": [
-        "Stable element ids in blog article lists",
-        "Anthropic \u0026 OpenAI should release their secret internal models",
-        "A(I)rt-Directed Blog Posts",
-        "Lawmakers Probe Data Security at ID Verification Firms"
-      ],
-      "key_points_zh": [
-        "Stable element ids in blog article lists",
-        "Anthropic \u0026 OpenAI should release their secret internal models",
-        "A(I)rt-Directed Blog Posts",
-        "Lawmakers Probe Data Security at ID Verification Firms"
-      ],
-      "key_points_en": [
-        "Stable element ids in blog article lists",
-        "Anthropic \u0026 OpenAI should release their secret internal models",
-        "A(I)rt-Directed Blog Posts",
-        "Lawmakers Probe Data Security at ID Verification Firms"
-      ],
-      "tweet_drafts": [
-        "Stable element ids in blog article lists",
-        "Anthropic \u0026 OpenAI should release their secret internal models",
-        "A(I)rt-Directed Blog Posts"
-      ],
-      "sources": [
-        {
-          "feed_title": "entropicthoughts.com",
-          "title": "Stable element ids in blog article lists",
-          "link": "https://entropicthoughts.com/stable-element-ids-in-article-list"
-        },
-        {
-          "feed_title": "dwarkesh.com",
-          "title": "Anthropic \u0026 OpenAI should release their secret internal models",
-          "link": "https://www.dwarkesh.com/p/no-internal-external-gap"
-        },
-        {
-          "feed_title": "blog.jim-nielsen.com",
-          "title": "A(I)rt-Directed Blog Posts",
-          "link": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/"
-        }
-      ],
-      "summary_zh": "2026-12-02 技术日报：Stable element ids in blog article lists；Anthropic \u0026 OpenAI should release their secret internal models；A(I)rt-Directed Blog Posts。",
-      "summary_en": "Daily brief (2026-12-02): Stable element ids in blog article lists; Anthropic \u0026 OpenAI should release their secret internal models; A(I)rt-Directed Blog Posts.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-12-02 日报】Stable element ids in blog article lists；Anthropic \u0026 OpenAI should release their secret internal models；A(I)rt-Directed Blog Posts。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-02): Stable element ids in blog article lists; Anthropic \u0026 OpenAI should release their secret internal models; A(I)rt-Directed Blog Posts. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-12-02）\n- Stable element ids in blog article lists\n- Anthropic \u0026 OpenAI should release their secret internal models\n- A(I)rt-Directed Blog Posts\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://entropicthoughts.com/stable-element-ids-in-article-list\n- https://www.dwarkesh.com/p/no-internal-external-gap\n- https://blog.jim-nielsen.com/2026/art-directed-blog-posts/\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-02)\n- Stable element ids in blog article lists\n- Anthropic \u0026 OpenAI should release their secret internal models\n- A(I)rt-Directed Blog Posts\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://entropicthoughts.com/stable-element-ids-in-article-list\n- https://www.dwarkesh.com/p/no-internal-external-gap\n- https://blog.jim-nielsen.com/2026/art-directed-blog-posts/\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：Stable element ids in blog article lists；Anthropic \u0026 OpenAI should release their secret internal models；A(I)rt-Directed Blog Posts。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Stable element ids in blog article lists; Anthropic \u0026 OpenAI should release their secret internal models; A(I)rt-Directed Blog Posts.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
