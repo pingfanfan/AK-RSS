@@ -1,8 +1,10 @@
 # OPMLWatch Digest
 
-Generated at: 2027-01-01 01:43:04 UTC
+Generated at: 2027-01-01 14:00:52 UTC
 
-- [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) (`simonwillison.net`)
-- [You Were Never Getting That Job](https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job) (`idiallo.com`)
-- [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2) (`borretti.me`)
-- [Summary of reading: October - December 2026](https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/) (`eli.thegreenplace.net`)
+- [Moral mazes in big tech companies](https://seangoedecke.com/moral-mazes/) (`seangoedecke.com`)
+- [Agents Don’t Hallucinate](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/) (`lucumr.pocoo.org`)
+- [My 2026 Web Traffic](https://idiallo.com/blog/my-2026-web-traffic) (`idiallo.com`)
+- [Introducing OoOpsie](http://xania.org/202701/introducing-ooopsie?utm_source=feed&utm_medium=rss) (`xania.org`)
+- [My ears are getting worse and disk space is getting more expensive](https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/) (`shkspr.mobi`)
+- [Al Alcorn born January 1, 1948](https://dfarq.homeip.net/al-alcorn-born-january-1-1948/?utm_source=rss&utm_medium=rss&utm_campaign=al-alcorn-born-january-1-1948) (`dfarq.homeip.net`)
