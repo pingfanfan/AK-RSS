@@ -1,79 +1,124 @@
 {
-  "generated_at": "2027-01-01T21:24:07Z",
+  "generated_at": "2027-01-02T02:04:06Z",
   "days": [
     {
-      "date": "2027-01-01",
-      "total": 11,
+      "date": "2027-01-02",
+      "total": 1,
       "feeds": [
-        "borretti.me (1)",
-        "daringfireball.net (1)",
-        "dfarq.homeip.net (1)",
-        "eli.thegreenplace.net (1)",
-        "idiallo.com (1)",
-        "lucumr.pocoo.org (1)"
+        "seangoedecke.com (1)"
       ],
       "highlights": [
+        "seangoedecke.com · Ten reasons to be optimistic about software engineering and AI"
+      ],
+      "key_points": [
+        "Ten reasons to be optimistic about software engineering and AI"
+      ],
+      "key_points_zh": [
+        "Ten reasons to be optimistic about software engineering and AI"
+      ],
+      "key_points_en": [
+        "Ten reasons to be optimistic about software engineering and AI"
+      ],
+      "tweet_drafts": [
+        "Ten reasons to be optimistic about software engineering and AI"
+      ],
+      "sources": [
+        {
+          "feed_title": "seangoedecke.com",
+          "title": "Ten reasons to be optimistic about software engineering and AI",
+          "link": "https://seangoedecke.com/reasons-to-be-optimistic/"
+        }
+      ],
+      "summary_zh": "2027-01-02 技术日报：Ten reasons to be optimistic about software engineering and AI。",
+      "summary_en": "Daily brief (2027-01-02): Ten reasons to be optimistic about software engineering and AI.",
+      "social_posts": {
+        "x": {
+          "zh": "【2027-01-02 日报】Ten reasons to be optimistic about software engineering and AI。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2027-01-02): Ten reasons to be optimistic about software engineering and AI. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+        },
+        "linkedin": {
+          "zh": "今天的技术情报（2027-01-02）\n- Ten reasons to be optimistic about software engineering and AI\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://seangoedecke.com/reasons-to-be-optimistic/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2027-01-02)\n- Ten reasons to be optimistic about software engineering and AI\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://seangoedecke.com/reasons-to-be-optimistic/\n#AI #Engineering #Product"
+        },
+        "threads": {
+          "zh": "今天最值得看的 3 个点：Ten reasons to be optimistic about software engineering and AI。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: Ten reasons to be optimistic about software engineering and AI.\nI turned them into an action-ready daily brief you can use right away."
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "total": 13,
+      "feeds": [
+        "daringfireball.net (2)",
+        "simonwillison.net (2)",
+        "borretti.me (1)",
+        "dfarq.homeip.net (1)",
+        "eli.thegreenplace.net (1)",
+        "idiallo.com (1)"
+      ],
+      "highlights": [
+        "simonwillison.net · 2026 in LLMs: The year of tools in a loop",
+        "daringfireball.net · Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’",
         "daringfireball.net · ‘Will We All Go Together When We Go?’",
         "miguelgrinberg.com · Flask in 2026",
         "xania.org · Introducing OoOpsie",
-        "shkspr.mobi · My ears are getting worse and disk space is getting more expensive",
-        "dfarq.homeip.net · Al Alcorn born January 1, 1948",
-        "simonwillison.net · Quoting Ben Collins"
+        "shkspr.mobi · My ears are getting worse and disk space is getting more expensive"
       ],
       "key_points": [
+        "2026 in LLMs: The year of tools in a loop",
+        "Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’",
         "‘Will We All Go Together When We Go?’",
-        "Flask in 2026",
-        "Introducing OoOpsie",
-        "My ears are getting worse and disk space is getting more expensive"
+        "Flask in 2026"
       ],
       "key_points_zh": [
+        "2026 in LLMs: The year of tools in a loop",
+        "Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’",
         "‘Will We All Go Together When We Go?’",
-        "Flask in 2026",
-        "Introducing OoOpsie",
-        "My ears are getting worse and disk space is getting more expensive"
+        "Flask in 2026"
       ],
       "key_points_en": [
+        "2026 in LLMs: The year of tools in a loop",
+        "Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’",
         "‘Will We All Go Together When We Go?’",
-        "Flask in 2026",
-        "Introducing OoOpsie",
-        "My ears are getting worse and disk space is getting more expensive"
+        "Flask in 2026"
       ],
       "tweet_drafts": [
-        "‘Will We All Go Together When We Go?’",
-        "Flask in 2026",
-        "Introducing OoOpsie"
+        "2026 in LLMs: The year of tools in a loop",
+        "Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’",
+        "‘Will We All Go Together When We Go?’"
       ],
       "sources": [
+        {
+          "feed_title": "simonwillison.net",
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+        },
+        {
+          "feed_title": "daringfireball.net",
+          "title": "Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’",
+          "link": "https://matthewbutterick.com/chron/domination.html"
+        },
         {
           "feed_title": "daringfireball.net",
           "title": "‘Will We All Go Together When We Go?’",
           "link": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/"
-        },
-        {
-          "feed_title": "miguelgrinberg.com",
-          "title": "Flask in 2026",
-          "link": "https://blog.miguelgrinberg.com/post/flask-in-2026"
-        },
-        {
-          "feed_title": "xania.org",
-          "title": "Introducing OoOpsie",
-          "link": "http://xania.org/202701/introducing-ooopsie?utm_source=feed\u0026utm_medium=rss"
         }
       ],
-      "summary_zh": "2027-01-01 技术日报：‘Will We All Go Together When We Go?’；Flask in 2026；Introducing OoOpsie。",
-      "summary_en": "Daily brief (2027-01-01): ‘Will We All Go Together When We Go?’; Flask in 2026; Introducing OoOpsie.",
+      "summary_zh": "2027-01-01 技术日报：2026 in LLMs: The year of tools in a loop；Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’；‘Will We All Go Together When We Go?’。",
+      "summary_en": "Daily brief (2027-01-01): 2026 in LLMs: The year of tools in a loop; Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’; ‘Will We All Go Together When We Go?’.",
       "social_posts": {
         "x": {
-          "zh": "【2027-01-01 日报】‘Will We All Go Together When We Go?’；Flask in 2026；Introducing OoOpsie。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2027-01-01): ‘Will We All Go Together When We Go?’; Flask in 2026; Introducing OoOpsie. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
+          "zh": "【2027-01-01 日报】2026 in LLMs: The year of tools in a loop；Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’；‘Will We All Go Together When We Go?’。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
+          "en": "AK-RSS Daily (2027-01-01): 2026 in LLMs: The year of tools in a loop; Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’; ‘Will We All Go Together When We Go?’. Actionable takeaways included. What would you ship next? #AI #Engineering #BuildInPublic"
         },
         "linkedin": {
-          "zh": "今天的技术情报（2027-01-01）\n- ‘Will We All Go Together When We Go?’\n- Flask in 2026\n- Introducing OoOpsie\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/\n- https://blog.miguelgrinberg.com/post/flask-in-2026\n- http://xania.org/202701/introducing-ooopsie?utm_source=feed\u0026utm_medium=rss\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2027-01-01)\n- ‘Will We All Go Together When We Go?’\n- Flask in 2026\n- Introducing OoOpsie\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/\n- https://blog.miguelgrinberg.com/post/flask-in-2026\n- http://xania.org/202701/introducing-ooopsie?utm_source=feed\u0026utm_medium=rss\n#AI #Engineering #Product"
+          "zh": "今天的技术情报（2027-01-01）\n- 2026 in LLMs: The year of tools in a loop\n- Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’\n- ‘Will We All Go Together When We Go?’\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2027/Jan/1/2026-in-llms/\n- https://matthewbutterick.com/chron/domination.html\n- https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/\n#AI #工程实践 #产品洞察",
+          "en": "Tech signal brief (2027-01-01)\n- 2026 in LLMs: The year of tools in a loop\n- Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’\n- ‘Will We All Go Together When We Go?’\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2027/Jan/1/2026-in-llms/\n- https://matthewbutterick.com/chron/domination.html\n- https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/\n#AI #Engineering #Product"
         },
         "threads": {
-          "zh": "今天最值得看的 3 个点：‘Will We All Go Together When We Go?’；Flask in 2026；Introducing OoOpsie。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: ‘Will We All Go Together When We Go?’; Flask in 2026; Introducing OoOpsie.\nI turned them into an action-ready daily brief you can use right away."
+          "zh": "今天最值得看的 3 个点：2026 in LLMs: The year of tools in a loop；Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’；‘Will We All Go Together When We Go?’。\n我把行动建议做成日报了，可以直接拿去用。",
+          "en": "Three signals worth your attention today: 2026 in LLMs: The year of tools in a loop; Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’; ‘Will We All Go Together When We Go?’.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     },
@@ -1461,8 +1506,8 @@
         "shkspr.mobi · RSS to LinkedIn",
         "dfarq.homeip.net · Connect electric train track easily with simple tools",
         "xeiaso.net · Bullying works",
-        "seangoedecke.com · Software bugs are socially constructed",
-        "computer.rip · advent of places - sun sites"
+        "lucumr.pocoo.org · A Language For Nobody",
+        "seangoedecke.com · Software bugs are socially constructed"
       ],
       "key_points": [
         "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -1612,27 +1657,27 @@
         "simonwillison.net · Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "jeffgeerling.com · Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "daringfireball.net · ‘Rebuild What, Exactly?’",
-        "idiallo.com · Loud",
         "blog.jim-nielsen.com · re: Infecting",
+        "idiallo.com · Loud",
         "wheresyoured.at · Premium: Did SoftBank Work With Alice Huang?"
       ],
       "key_points": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_zh": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "key_points_en": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
         "‘Rebuild What, Exactly?’",
-        "Loud"
+        "re: Infecting"
       ],
       "tweet_drafts": [
         "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -2202,82 +2247,6 @@
         "threads": {
           "zh": "今天最值得看的 3 个点：November sponsors-only newsletter；Icewind Dale；Visualizing post-quantum key sizes。\n我把行动建议做成日报了，可以直接拿去用。",
           "en": "Three signals worth your attention today: November sponsors-only newsletter; Icewind Dale; Visualizing post-quantum key sizes.\nI turned them into an action-ready daily brief you can use right away."
-        }
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "total": 14,
-      "feeds": [
-        "daringfireball.net (2)",
-        "johndcook.com (2)",
-        "simonwillison.net (2)",
-        "borretti.me (1)",
-        "computer.rip (1)",
-        "devblogs.microsoft.com/oldnewthing (1)"
-      ],
-      "highlights": [
-        "simonwillison.net · Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-        "garymarcus.substack.com · Jensen Huang’s timeline may be falling apart",
-        "daringfireball.net · Joint Statement on Transition to Post-Quantum Cryptography",
-        "devblogs.microsoft.com/oldnewthing · What does Windows “posix-style delete” mean, and how do I get it?",
-        "johndcook.com · The rehabilitation of a curve",
-        "borretti.me · The LessWrong House Style"
-      ],
-      "key_points": [
-        "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-        "Jensen Huang’s timeline may be falling apart",
-        "Joint Statement on Transition to Post-Quantum Cryptography",
-        "What does Windows “posix-style delete” mean, and how do I get it?"
-      ],
-      "key_points_zh": [
-        "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-        "Jensen Huang’s timeline may be falling apart",
-        "Joint Statement on Transition to Post-Quantum Cryptography",
-        "What does Windows “posix-style delete” mean, and how do I get it?"
-      ],
-      "key_points_en": [
-        "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-        "Jensen Huang’s timeline may be falling apart",
-        "Joint Statement on Transition to Post-Quantum Cryptography",
-        "What does Windows “posix-style delete” mean, and how do I get it?"
-      ],
-      "tweet_drafts": [
-        "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-        "Jensen Huang’s timeline may be falling apart",
-        "Joint Statement on Transition to Post-Quantum Cryptography"
-      ],
-      "sources": [
-        {
-          "feed_title": "simonwillison.net",
-          "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-          "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
-        },
-        {
-          "feed_title": "garymarcus.substack.com",
-          "title": "Jensen Huang’s timeline may be falling apart",
-          "link": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling"
-        },
-        {
-          "feed_title": "daringfireball.net",
-          "title": "Joint Statement on Transition to Post-Quantum Cryptography",
-          "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-        }
-      ],
-      "summary_zh": "2026-12-03 技术日报：Creating tables and data entry in Datasette (Datasette Advent Day 3)；Jensen Huang’s timeline may be falling apart；Joint Statement on Transition to Post-Quantum Cryptography。",
-      "summary_en": "Daily brief (2026-12-03): Creating tables and data entry in Datasette (Datasette Advent Day 3); Jensen Huang’s timeline may be falling apart; Joint Statement on Transition to Post-Quantum Cryptography.",
-      "social_posts": {
-        "x": {
-          "zh": "【2026-12-03 日报】Creating tables and data entry in Datasette (Datasette Advent Day 3)；Jensen Huang’s timeline may be falling apart；Joint Statement on Transition to Post-Quantum Cryptography。我把可执行建议整理好了，欢迎转发讨论。#技术趋势 #AI #工程实践",
-          "en": "AK-RSS Daily (2026-12-03): Creating tables and data entry in Datasette (Datasette Advent Day 3); Jensen Huang’s timeline may be falling apart; Joint Statement on Transition to Post-Quantum Cryptography. Actionable takeaways included. What would you ship next?"
-        },
-        "linkedin": {
-          "zh": "今天的技术情报（2026-12-03）\n- Creating tables and data entry in Datasette (Datasette Advent Day 3)\n- Jensen Huang’s timeline may be falling apart\n- Joint Statement on Transition to Post-Quantum Cryptography\n\n我整理了可执行动作与原文链接，适合团队同步或选题参考。\n来源:\n- https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/\n- https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n#AI #工程实践 #产品洞察",
-          "en": "Tech signal brief (2026-12-03)\n- Creating tables and data entry in Datasette (Datasette Advent Day 3)\n- Jensen Huang’s timeline may be falling apart\n- Joint Statement on Transition to Post-Quantum Cryptography\n\nI compiled actionable next steps and source links for team sync and content planning.\nSources:\n- https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/\n- https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling\n- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n#AI #Engineering #Product"
-        },
-        "threads": {
-          "zh": "今天最值得看的 3 个点：Creating tables and data entry in Datasette (Datasette Advent Day 3)；Jensen Huang’s timeline may be falling apart；Joint Statement on Transition to Post-Quantum Cryptography。\n我把行动建议做成日报了，可以直接拿去用。",
-          "en": "Three signals worth your attention today: Creating tables and data entry in Datasette (Datasette Advent Day 3); Jensen Huang’s timeline may be falling apart; Joint Statement on Transition to Post-Quantum Cryptography.\nI turned them into an action-ready daily brief you can use right away."
         }
       }
     }
